@@ -2,7 +2,7 @@
   "meta": {
     "title": "Auxite | Die digitale Form der Tradition",
     "description": "Kaufen, verkaufen und staken Sie physisch allokierte Gold-, Silber-, Platin- und Palladium-Token — vollständig on-chain.",
-    "keywords": "tokenisiertes Gold, tokenisiertes Silber, Edelmetalle, Blockchain, DeFi, Krypto"
+    "keywords": "tokenisiertes Gold, tokenisiertes Silber, Edelmetalle, Blockchain, institutionelle Rendite, physische Deckung, zugeordnete Metalle"
   },
   "nav": {
     "metals": "Metalle",
@@ -35,7 +35,7 @@
     "hero": {
       "headline": "Vier Edelmetalle. Ein Konto.",
       "line1": "Kaufen Sie Gold, Silber, Platin und Palladium schon mit kleinen Beträgen.",
-      "line2": "Allokiertes Metall, verwahrt in einem Banktresor in Istanbul.",
+      "line2": "Zugeordnetes Metall, verwahrt in versicherten Banktresoren.",
       "line3": "Alle Bestände sind in Ihrem Konto sichtbar.",
       "ctaPrimary": "Plattform betreten",
       "ctaSecondary": "Mit einem Spezialisten sprechen"
@@ -64,7 +64,7 @@
     "metals": {
       "headline": "Verfügbare Metalle",
       "subtitle": "Jedes Metall einzeln erhältlich, alles in einem Konto.",
-      "lbma": "LBMA / LPPM Sourced",
+      "lbma": "Gold aus LBMA-zertifizierten Raffinerien",
       "allocated": "Allokiert & Segregiert",
       "execution": "Transparente Preise"
     },
@@ -114,17 +114,17 @@
     "badge": "1 Token = 1 Gramm physisches Metall",
     "title": "Tokenisierte",
     "titleHighlight": "Metalle",
-    "subtitle": "Jeder Token repräsentiert genau 1 Gramm physisch allokiertes Metall, gelagert in LBMA-zertifizierten Tresoren weltweit.",
+    "subtitle": "Jeder Token repräsentiert genau 1 Gramm physisch zugeordnetes Metall, verwahrt in versicherten Banktresoren.",
     "gold": "Gold",
     "silver": "Silber",
     "platinum": "Platin",
     "palladium": "Palladium",
-    "goldDesc": "Das am weitesten verbreitete Edelmetall. Jeder Token = 1 Gramm Gold aus einer LBMA-zugelassenen Raffinerie, gelagert in einem LBMA-akkreditierten Tresor.",
+    "goldDesc": "Das am weitesten verbreitete Edelmetall. Jeder Token = 1 Gramm Gold aus einer LBMA-zertifizierten Raffinerie, verwahrt in einem versicherten Banktresor.",
     "silverDesc": "Einzigartige Kombination aus Geldwert und industrieller Nachfrage. Jeder Token = 1 Gramm Silber in sicheren Tresoren.",
     "platinumDesc": "30x seltener als Gold, geschätzt für industrielle Anwendungen. Jeder Token = 1 Gramm Platin.",
     "palladiumDesc": "Kritische Rolle in Katalysatoren treibt die Nachfrage. Jeder Token = 1 Gramm Palladium.",
     "infoTitle": "Physische Deckung",
-    "infoDesc": "Jeder Token ist 1:1 durch physisches Metall in LBMA-akkreditierten Tresoren gedeckt. Jederzeit on-chain verifizierbar.",
+    "infoDesc": "Jeder Token ist 1:1 durch physisches Metall in versicherten Banktresoren gedeckt. Jederzeit on-chain überprüfbar.",
     "cta": "Handel starten"
   },
   "metalDetail": {
@@ -277,9 +277,9 @@
   },
   "vaults": {
     "badge": "Sichere Verwahrung",
-    "title": "Globales",
-    "titleHighlight": "Tresor-Netzwerk",
-    "subtitle": "Ihre Metalle werden in LBMA-akkreditierten Tresoren an strategischen globalen Standorten gelagert.",
+    "title": "Versicherte",
+    "titleHighlight": "Banktresore",
+    "subtitle": "Ihre Metalle sind Ihnen zugeordnet und werden in versicherten Banktresoren verwahrt.",
     "securityTitle": "Sicherheitsmerkmale",
     "security1Title": "24/7 Überwachung",
     "security1Desc": "Rund-um-die-Uhr-Überwachung und bewaffnete Sicherheit",
@@ -296,11 +296,11 @@
     "subtitle": "Finden Sie Antworten auf häufige Fragen zu Auxite.",
     "generalTitle": "Allgemein",
     "q1": "Was ist Auxite?",
-    "a1": "Auxite ist eine Plattform für den Kauf, Verkauf und das Staking von tokenisierten Edelmetallen.",
+    "a1": "Auxite ist eine institutionelle Edelmetallplattform zum Kaufen, Verkaufen und Einsetzen tokenisierter Metalle in Renditeprogramme. Jeder Token repräsentiert 1 Gramm physisches Metall in versicherten Banktresoren.",
     "q2": "Wie funktioniert Tokenisierung?",
     "a2": "Beim Kauf von Token wird eine äquivalente Menge physisches Metall in unserem Tresor-Netzwerk allokiert.",
     "q3": "Ist meine Investition sicher?",
-    "a3": "Ja. Alle Metalle werden in einem LBMA-akkreditierten Banktresor gelagert, der durch die Versicherung der Bank gedeckt ist. Sie können die Reserven jederzeit on-chain prüfen.",
+    "a3": "Ja. Alle Metalle werden in einem Banktresor verwahrt und sind durch die Versicherung der Bank abgedeckt. Sie können die Reserven jederzeit on-chain überprüfen.",
     "tradingTitle": "Handel",
     "q4": "Wie kaufe ich Token?",
     "a4": "Erstellen Sie ein Konto, schließen Sie die Verifizierung ab und kaufen Sie Token direkt auf unserer Plattform.",
@@ -310,7 +310,7 @@
     "a6": "Ja, Sie können physische Einlösung für größere Bestände anfordern.",
     "securityTitle": "Sicherheit",
     "q7": "Wie sind die Tresore gesichert?",
-    "a7": "Unsere Metalle werden in einem LBMA-akkreditierten Banktresor in Istanbul mit 24/7-Überwachung verwahrt, gedeckt durch die Versicherung der Bank.",
+    "a7": "Unsere Metalle werden in einem rund um die Uhr überwachten Banktresor verwahrt und sind durch die Versicherung der Bank abgedeckt. Das Metall jedes Inhabers ist ihm zugeordnet.",
     "q8": "Wie kann ich meine Bestände verifizieren?",
     "a8": "Alle Reserven sind on-chain verifizierbar. Besuchen Sie unser Transparenzzentrum.",
     "q9": "Was passiert, wenn Auxite schließt?",
@@ -435,7 +435,7 @@
     "section3Title": "Regulatorisches Risiko",
     "section3Content": "Vorschriften zu digitalen Vermögenswerten entwickeln sich weiter.",
     "section4Title": "Verwahrungsrisiko",
-    "section4Content": "Die Verwahrung physischer Vermögenswerte birgt inhärente Risiken."
+    "section4Content": "Auch wenn unsere Metalle in versicherten Banktresoren verwahrt werden, birgt die Verwahrung physischer Vermögenswerte inhärente Risiken."
   },
   "trustCenter": {
     "badge": "Verwahrung & Transparenz",
@@ -471,7 +471,7 @@
     "diagramClient": "Kundeneigentum",
     "diagramPlatform": "Auxite-Plattform",
     "diagramCustody": "Unabhängige Verwahrungsstruktur",
-    "diagramVault": "LBMA-akkreditierter Tresor",
+    "diagramVault": "Versicherter Banktresor",
     "diagramCaption": "Kundenmetalle bleiben jederzeit vollständig allokiert und rechtlich segregiert.",
     "allocatedTitle": "Vollständig allokiertes Eigentum",
     "allocatedDesc": "Jeder Kunde hält das direkte wirtschaftliche Eigentum an spezifisch allokiertem Metall.",
@@ -479,17 +479,8 @@
     "bankruptcyDesc": "Kundenvermögen ist vor Ansprüchen gegen operative Gesellschaften geschützt.",
     "noRehypTitle": "Keine Weiterverpfändung",
     "noRehypDesc": "Kundenmetalle werden niemals verliehen, verpfändet oder als Sicherheit verwendet.",
-    "multiJurisdictionTitle": "Tresorstandorte",
-    "london": "London",
-    "zurich": "Zürich",
-    "dubai": "Dubai",
-    "singapore": "Singapur",
-    "multiJurisdictionDesc": "Die Metalle werden derzeit in Istanbul verwahrt. London, Zürich, Dubai und Singapur sind geplant.",
     "ctaPrimary": "Mit unserem institutionellen Desk sprechen",
-    "ctaSecondary": "Reservenverifizierung ansehen",
-    "istanbul": "Istanbul",
-    "active": "Aktiv",
-    "planned": "Geplant"
+    "ctaSecondary": "Reservenverifizierung ansehen"
   },
   "reserveVerification": {
     "backToTrustCenter": "Zurück zum Transparenzzentrum",
@@ -501,12 +492,12 @@
     "thirdPartyTitle": "Regelmäßige Drittpartei-Prüfungen",
     "thirdPartyDesc": "Die Bestände werden mit den Aufzeichnungen des Banktresors abgeglichen. Eine unabhängige Prüfung durch Dritte ist geplant.",
     "vaultTitle": "Abgleich mit Tresorauszügen",
-    "vaultDesc": "Abstimmung gegen physische Tresorauszüge von LBMA-akkreditierten Verwahrern.",
+    "vaultDesc": "Abgleich mit den physischen Tresorauszügen der Verwahrbank.",
     "reserveRatioTitle": "Reservenverhältnis",
     "reserveRatioValue": "1,00x",
     "reserveRatioDesc": "Wird über alle allokierten Metalle aufrechterhalten.",
     "supplyTitle": "Bestandsverifizierung",
-    "supplySubtitle": "Echtzeit-Verifizierung der Bestände gegen physisch allokierte Metalle in LBMA-akkreditierten Tresoren.",
+    "supplySubtitle": "Echtzeit-Überprüfung der Bestände gegen physisch zugeordnete Metalle in versicherten Banktresoren.",
     "systemStatus": "Systemstatus",
     "allAssetsFullyBacked": "Alle Vermögenswerte vollständig gedeckt",
     "verified": "Verifiziert",
@@ -528,7 +519,7 @@
     "messageSettlementPending": "Geringfügige Abweichung aufgrund des Abwicklungszeitpunkts. Löst sich innerhalb von 24 Stunden.",
     "messageCoverageAlert": "Deckung unter Schwellenwert. Notfallkontrollen können aktiviert werden.",
     "howVerificationWorksTitle": "So funktioniert die Verifizierung",
-    "howVerificationWorksDesc": "Die Bestände werden mit den Verwahrungsaufzeichnungen des LBMA-akkreditierten Banktresors in Istanbul abgeglichen.",
+    "howVerificationWorksDesc": "Die Bestände werden mit den Verwahrungsunterlagen des Banktresors abgeglichen.",
     "ctaPrimary": "Mit unserem institutionellen Desk sprechen"
   },
   "riskFramework": {
@@ -577,7 +568,7 @@
     "q3": "Was passiert, wenn Auxite ausfällt?",
     "a3": "Kundenvermögen bleibt in unabhängigen Verwahrungsstrukturen geschützt. Bestände sind rechtlich segregiert und insolvenzgeschützt.",
     "q4": "Wo wird das Metall gelagert?",
-    "a4": "Die Metalle werden in einem LBMA-akkreditierten Banktresor in Istanbul verwahrt. Weitere Standorte — London, Zürich, Dubai und Singapur — sind geplant.",
+    "a4": "Die Metalle werden in versicherten Banktresoren verwahrt und jedem Inhaber zugeordnet.",
     "q5": "Wie wird die Preisbildung vorgenommen?",
     "a5": "Über institutionelle OTC-Liquiditätsanbieter und weltweit anerkannte Bullion-Marktteilnehmer.",
     "q6": "Ist die Verwahrung unabhängig?",
@@ -640,7 +631,7 @@
     "backToTrustCenter": "Zurück zum Transparenzzentrum",
     "title": "Reserven-",
     "titleHighlight": "daten",
-    "subtitle": "Echtzeit-Verifizierung der Bestände gegen physisch allokierte Metalle in LBMA-akkreditierten Tresoren.",
+    "subtitle": "Echtzeit-Überprüfung der Bestände gegen physisch zugeordnete Metalle in versicherten Banktresoren.",
     "systemStatus": "Systemstatus",
     "allAssetsFullyBacked": "Alle Vermögenswerte vollständig gedeckt",
     "verified": "Verifiziert",
@@ -662,7 +653,7 @@
     "messageSettlementPending": "Geringfügige Abweichung aufgrund des Abwicklungszeitpunkts. Löst sich innerhalb von 24 Stunden.",
     "messageCoverageAlert": "Deckung unter Schwellenwert. Notfallkontrollen können aktiviert werden.",
     "howVerificationWorksTitle": "So funktioniert die Verifizierung",
-    "howVerificationWorksDesc": "Die Bestände werden mit den Verwahrungsaufzeichnungen des LBMA-akkreditierten Banktresors in Istanbul abgeglichen.",
+    "howVerificationWorksDesc": "Die Bestände werden mit den Verwahrungsunterlagen des Banktresors abgeglichen.",
     "smartContracts": "Verifizierte Aufzeichnungen",
     "viewOnEtherscan": "Auf Etherscan ansehen"
   },

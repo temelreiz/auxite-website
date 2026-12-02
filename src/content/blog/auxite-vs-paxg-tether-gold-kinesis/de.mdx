@@ -24,7 +24,7 @@ Unten finden Sie den Vergleich, den wir uns gewünscht hätten, als wir Auxite z
 - **PAXG** ist am stärksten reguliert und am liquidesten an zentralisierten Börsen, aber nur Gold, und der On-Chain-Footprint ist Ethereum Mainnet — Gebühren und Finalität spiegeln das wider.
 - **XAUT** ist operativ ähnlich PAXG mit einer größeren, aber weniger unabhängigen Verwahrungsgeschichte; die Rückgabe ist für die meisten Privatanleger theoretisch.
 - **KAU** lebt innerhalb des Kinesis Monetary System-Ökosystems und zahlt eine Rendite aus Netzwerkgebühren, aber nur in diesem Ökosystem; die Portabilität ist begrenzt.
-- **AUXG** (und seine Geschwister AUXS, AUXPT, AUXPD) deckt alle vier monetären Metalle ab, settled auf Base zu niedrigen Gebühren und kombiniert jede Emission mit einem täglichen NAV-Feed auf rwa.xyz plus einem Drittparteien-Attestation-Rhythmus.
+- **AUXG** (und seine Geschwister AUXS, AUXPT, AUXPD) deckt alle vier monetären Metalle ab, settled auf Base zu niedrigen Gebühren und kombiniert jede Emission mit einem täglichen NAV-Feed auf rwa.xyz und einem On-Chain-Bestand, den man mit den Tresorunterlagen abgleichen kann.
 
 Der Rest dieses Beitrags ist die lange Fassung.
 
@@ -46,12 +46,12 @@ Alles, was eines dieser Kriterien vermissen lässt, ist ein goldgeschmackter Sch
 | Emittent | Aurum Ledger Ltd (Hongkong) | Paxos Trust Company (US, NYDFS-reguliert) | TG Commodities Ltd (BVI) | Kinesis Money Ltd (Cayman / Liechtenstein) |
 | Recheneinheit | 1 Token = 1 Gramm | 1 Token = 1 Feinunze | 1 Token = 1 Feinunze | 1 KAU = 1 Gramm |
 | Andere Metalle auf gleicher Plattform | Silber, Platin, Palladium (AUXS / AUXPT / AUXPD) | Nur Gold | Nur Gold | Nur Silber (KAG) |
-| Vault-Standort | Singapur (Silver Bullion SG) | London (Brink's) | Schweiz | Schweiz, UK, US |
+| Vault-Standort | Versicherter Banktresor | London (Brink's) | Schweiz | Schweiz, UK, US |
 | Verwahrungsmodell | Alloziert, segregiert, insolvenzfern | Alloziert, insolvenzfern | Alloziert, segregiert | Alloziert, segregiert |
-| Attestation | The Network Firm (monatlich) | WithumSmith+Brown (monatlich) | BDO (halbjährlich) | Bureau Veritas / Inventar-Audits |
+| Attestation | Noch keine Drittparteien-Attestation; On-Chain-Bestand mit Tresorunterlagen abgeglichen | WithumSmith+Brown (monatlich) | BDO (halbjährlich) | Bureau Veritas / Inventar-Audits |
 | Settlement-Chain | Base (L2) | Ethereum L1 | Ethereum L1, Tron | Kinesis Blockchain (Stellar-Fork) |
 | Typische Transaktionskosten | ~$0,01 | $2–$20 (gasabhängig) | $2–$20 ETH / ~$1 Tron | <$0,01 intern |
-| Emissionsgebühr | 0,35% Handelsgebühr | 0,02% Creation / 1,49% Kauf via Paxos | Nicht offengelegt; im Spread enthalten | 0,22% Mint, 0,45% Transfer |
+| Emissionsgebühr | Spread über Spot, vor jedem Trade angezeigt | 0,02% Creation / 1,49% Kauf via Paxos | Nicht offengelegt; im Spread enthalten | 0,22% Mint, 0,45% Transfer |
 | Rückgabe zu physisch | Über institutionellen Partner, ab 100g | Nur 430-oz London Good Delivery Barren | 1-kg-Barren, 4–7 Tage Vorlauf | 1g+ via Kinesis Direct |
 | Rendite auf Bestände | Optionales strukturiertes Leasing (90 / 180 / 365 Tage) | Keine nativ | Keine | Halter + Minter Rendite aus Netzwerkgebühren |
 | Öffentlicher NAV-Feed | rwa.xyz, täglich | Paxos-Site | Tether-Reservesseite | Kinesis-Dashboard |
@@ -80,15 +80,16 @@ Wenn Sie sich darauf festgelegt haben, Kinesis als täglich ausgegebene metallge
 
 Wir werden über unsere eigenen Lücken direkt sein, denn nichts hier ist näher an Magie als die anderen:
 
-- **Verwahrungs-Konzentration**: AUXG-Metall liegt derzeit bei einem Verwahrer (Silver Bullion Pte Ltd, Singapur). Wir haben eine Zweit-Vault-Zusage auf der Roadmap, aber Stand jetzt sind wir bei einem Verwahrer.
+- **Verwahrungs-Konzentration**: AUXG-Metall liegt derzeit in einem einzigen versicherten Banktresor. Ein zweiter Tresor ist auf der Roadmap, aber Stand jetzt ist es ein einziger Tresor.
 - **Emittenten-Geographie**: Aurum Ledger Ltd ist eine Hongkong-Limited-Gesellschaft. Hongkong ist ein glaubwürdiger Handelsstandort, aber keine chartered Trust-Jurisdiktion wie New York für Paxos.
-- **Attestation-Reife**: Wir veröffentlichen monatliche Attestations von The Network Firm, aber unsere öffentliche Attestation-Historie ist kurz im Vergleich zu PAXGs mehrjähriger Kadenz.
+- **Attestation**: Wir haben noch keine Drittparteien-Attestation. Reserven werden als On-Chain-Bestand gezeigt, der mit den Tresorunterlagen abgeglichen wird – schwächer als PAXGs mehrjährige unabhängige Attestations.
+- **Barrenbezogene Zuordnung**: Bestände werden aus Tresor-Pools zugeordnet; eine veröffentlichte Barrenliste mit Seriennummern gibt es noch nicht.
 
 Was wir glauben, besser zu machen:
 
 - **Alle vier monetären Metalle auf einer Schiene.** AUXG, AUXS, AUXPT, AUXPD teilen sich Verwahrung, Settlement und Reporting. Reallokation zwischen Gold und Silber ist eine einzige On-Chain-Transaktion, kein Sell-Buy-Round-Trip.
 - **Base, nicht Ethereum L1.** Eine echte Übertragung kostet etwa einen Cent, also ist der Token nutzbar, nicht nur haltbar.
-- **Tägliches NAV auf rwa.xyz veröffentlicht**, mit dem Renditesatz aus unserem öffentlichen Lease-Rates-Endpoint. Das Verwahrer-Feld auf rwa.xyz sagt "Silver Bullion SG"; das Attestation-Feld sagt "The Network Firm." Keine anonymisierten Vermittler.
+- **Tägliches NAV auf rwa.xyz veröffentlicht**, mit dem Renditesatz aus unserem öffentlichen Lease-Rates-Endpoint.
 - **Optionale strukturierte Rendite**, 90 / 180 / 365 Tage Leases, Opt-in, nicht standardmäßig aktiv. Bestände werden nicht verliehen, es sei denn, der Halter geht ausdrücklich einen Lease ein.
 
 ## Was "voll alloziert" wirklich verlangt

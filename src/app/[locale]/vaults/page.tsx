@@ -8,47 +8,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return pageMetadata('vaults', locale);
 }
 
-export default async function VaultsPage() {
-  const t = await getTranslations('vaults');
+export default async function VaultsPage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: 'vaults' });
 
-  const vaults = [
-    { 
-      city: 'Zurich', 
-      country: 'Switzerland', 
-      flag: '🇨🇭',
-      operator: 'Loomis International',
-      certification: 'LBMA Good Delivery',
-      metals: ['AUXG', 'AUXS', 'AUXPT', 'AUXPD'],
-      status: 'active'
-    },
-    { 
-      city: 'Singapore', 
-      country: 'Singapore', 
-      flag: '🇸🇬',
-      operator: 'Brink\'s Singapore',
-      certification: 'LBMA Good Delivery',
-      metals: ['AUXG', 'AUXS'],
-      status: 'active'
-    },
-    { 
-      city: 'London', 
-      country: 'United Kingdom', 
-      flag: '🇬🇧',
-      operator: 'Malca-Amit',
-      certification: 'LBMA Good Delivery',
-      metals: ['AUXG', 'AUXPT'],
-      status: 'active'
-    },
-    {
-      city: 'Dubai',
-      country: 'UAE',
-      flag: '🇦🇪',
-      operator: 'Brink\'s Dubai',
-      certification: 'DMCC Approved',
-      metals: ['AUXG'],
-      status: 'on-hold'
-    },
-  ];
 
   return (
     <div style={{ background: 'var(--bg-primary)', minHeight: '100vh' }}>
@@ -83,96 +46,6 @@ export default async function VaultsPage() {
             <p style={{ color: 'var(--text-muted)', fontSize: '17px', maxWidth: '600px', margin: '0 auto', lineHeight: 1.7 }}>
               {t('subtitle')}
             </p>
-          </div>
-
-          {/* Vault Cards */}
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', marginBottom: '48px' }}>
-            {vaults.map((vault) => (
-              <div 
-                key={vault.city}
-                className="card"
-                style={{ padding: '24px' }}
-              >
-                <div style={{ display: 'flex', alignItems: 'center', gap: '20px', flexWrap: 'wrap' }}>
-                  {/* Location */}
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '12px', minWidth: '200px' }}>
-                    <span style={{ fontSize: '32px' }}>{vault.flag}</span>
-                    <div>
-                      <h3 style={{ 
-                        fontFamily: "'Inter', sans-serif",
-                        fontSize: '18px', 
-                        fontWeight: 600, 
-                        color: 'var(--text-primary)', 
-                        margin: 0 
-                      }}>
-                        {vault.city}
-                      </h3>
-                      <p style={{ fontSize: '13px', color: 'var(--text-muted)', margin: 0 }}>{vault.country}</p>
-                    </div>
-                  </div>
-
-                  {/* Operator */}
-                  <div style={{ flex: 1, minWidth: '150px' }}>
-                    <p style={{ fontSize: '12px', color: 'var(--text-muted)', marginBottom: '2px' }}>Operator</p>
-                    <p style={{ fontSize: '14px', color: 'var(--text-primary)', margin: 0, fontWeight: 500 }}>{vault.operator}</p>
-                  </div>
-
-                  {/* Certification */}
-                  <div style={{ minWidth: '140px' }}>
-                    <p style={{ fontSize: '12px', color: 'var(--text-muted)', marginBottom: '2px' }}>Certification</p>
-                    <span className="badge badge-success" style={{ fontSize: '11px' }}>{vault.certification}</span>
-                  </div>
-
-                  {/* Metals */}
-                  <div style={{ minWidth: '120px' }}>
-                    <p style={{ fontSize: '12px', color: 'var(--text-muted)', marginBottom: '4px' }}>Metals</p>
-                    <div style={{ display: 'flex', gap: '4px', flexWrap: 'wrap' }}>
-                      {vault.metals.map((metal) => (
-                        <span 
-                          key={metal}
-                          style={{ 
-                            fontSize: '11px', 
-                            padding: '2px 6px', 
-                            background: 'var(--bg-tertiary)',
-                            borderRadius: '4px',
-                            color: 'var(--text-secondary)'
-                          }}
-                        >
-                          {metal}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-
-                  {/* Status */}
-                  <div>
-                    {vault.status === 'active' ? (
-                      <span className="badge badge-success">
-                        <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: 'currentColor' }}></span>
-                        Active
-                      </span>
-                    ) : vault.status === 'on-hold' ? (
-                      <span style={{
-                        display: 'inline-flex',
-                        alignItems: 'center',
-                        gap: '4px',
-                        fontSize: '11px',
-                        padding: '4px 10px',
-                        background: 'rgba(245,158,11,0.15)',
-                        color: '#f59e0b',
-                        border: '1px solid rgba(245,158,11,0.3)',
-                        borderRadius: '6px',
-                        fontWeight: 600
-                      }}>
-                        ⏸ On Hold
-                      </span>
-                    ) : (
-                      <span className="badge badge-info">Coming Soon</span>
-                    )}
-                  </div>
-                </div>
-              </div>
-            ))}
           </div>
 
           {/* Security Features */}
