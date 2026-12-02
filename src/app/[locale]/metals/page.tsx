@@ -10,8 +10,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return pageMetadata('metals', locale);
 }
 
-export default async function MetalsPage() {
-  const t = await getTranslations('metals');
+export default async function MetalsPage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: 'metals' });
+  const tp = await getTranslations({ locale, namespace: 'prices' });
 
   const metals = [
     { 
@@ -81,6 +83,9 @@ export default async function MetalsPage() {
             <p style={{ color: 'var(--text-muted)', fontSize: '17px', maxWidth: '600px', margin: '0 auto', lineHeight: 1.7 }}>
               {t('subtitle')}
             </p>
+            <Link href="/prices" className="btn-tertiary" style={{ display: 'inline-flex', marginTop: '20px' }}>
+              {tp('allPrices')} →
+            </Link>
           </div>
 
           {/* Metal Cards */}

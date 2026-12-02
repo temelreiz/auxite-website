@@ -810,5 +810,91 @@
     "ctaTitle": "Kıymetli madenleri Auxite ile tutun",
     "ctaDesc": "Altın, gümüş, platin ve paladyum almak için hesap açın — tek tek ya da dördü birden sepet olarak.",
     "cta": "Hesap aç"
+  },
+  "prices": {
+    "badge": "Canlı fiyatlar",
+    "breadcrumbPrices": "Fiyatlar",
+    "hubTitle": "Değerli metal gram fiyatları",
+    "hubSubtitle": "Altın, gümüş, platin ve paladyumun altı para biriminde canlı spot fiyatı ve Auxite'te ödeyeceğiniz fiyat.",
+    "hubMetaTitle": "Altın, Gümüş, Platin ve Paladyum Gram Fiyatı",
+    "hubMetaDescription": "Altın, gümüş, platin ve paladyumun USD, EUR, TRY, AED, SAR ve RUB cinsinden canlı gram fiyatı. Auxite'te 1 gramdan başlayın.",
+    "metalTitle": "{priceOf} gram fiyatı",
+    "metalSubtitle": "Altı para biriminde gram, ons ve kilogram spot fiyatı ile Auxite alış ve satış fiyatı.",
+    "metalMetaTitle": "{priceOf} Gram Fiyatı, Canlı",
+    "metalMetaDescription": "{priceOf} gram fiyatı USD, EUR, TRY, AED, SAR ve RUB cinsinden, birkaç dakikada bir güncellenir. Auxite'te 1 gramdan alın.",
+    "spokeTitle": "{priceOf} gram fiyatı ({code})",
+    "spokeMetaTitle": "{priceOf} Gram Fiyatı ({code}), Canlı",
+    "spokeMetaDescription": "{priceOf} gram fiyatı {currencyIn}, canlı: {price}. Ağırlığa göre fiyat, 30 günlük aralık ve Auxite alış fiyatı.",
+    "spot": "Gram başına spot fiyat",
+    "auxiteBuy": "Auxite alış fiyatı",
+    "auxiteSell": "Auxite satış fiyatı",
+    "spreadNote": "Auxite fiyatları spot üzerine bir fark (spread) içerir. Kesin fiyat her işlemden önce gösterilir.",
+    "updated": "Güncelleme: {time} UTC",
+    "unavailable": "Fiyat geçici olarak alınamıyor",
+    "weightTitle": "Ağırlığa göre fiyat",
+    "colWeight": "Ağırlık",
+    "colPrice": "Spot fiyat",
+    "karatTitle": "Ayara göre altın fiyatı (gram)",
+    "colKarat": "Ayar",
+    "colPurity": "Saflık",
+    "karat": "{k} ayar",
+    "historyTitle": "Son 30 gün",
+    "high": "En yüksek",
+    "low": "En düşük",
+    "average": "Ortalama",
+    "collecting": "Günlük fiyatlar kaydediliyor. Yeterli gün biriktiğinde 30 günlük aralık burada görünecek.",
+    "rateTitle": "Kullanılan kur",
+    "rateUsd": "Doğrudan ABD doları cinsinden.",
+    "ratePeg": "ABD dolarına sabit: 1 dolar = {rate}.",
+    "rateEcb": "Avrupa Merkez Bankası'nın {date} tarihli referans kuru.",
+    "rateCbr": "Rusya Merkez Bankası'nın {date} tarihli resmi kuru.",
+    "ctaTitle": "1 gramdan başlayarak fiziksel metal sahibi olun",
+    "ctaBody": "Her Auxite token, size tahsis edilen ve sigortalı banka kasalarında saklanan 1 gram fiziksel metaldir.",
+    "ctaButton": "Auxite'te başlayın",
+    "otherCurrencies": "Diğer para birimlerinde",
+    "otherMetals": "Diğer metaller {currencyIn}",
+    "allPrices": "Tüm metal fiyatları",
+    "colMetal": "Metal",
+    "perGramIn": "gram başına",
+    "disclaimer": "Spot fiyatlar gösterge niteliğinde piyasa referanslarıdır (GoldAPI), alım satım teklifi değildir. Kurlar resmi referans kurlardır ve bankanızın kurundan farklı olabilir.",
+    "weights": {
+      "g1": "1 gram",
+      "g10": "10 gram",
+      "oz": "1 troy ons (31,1035 g)",
+      "g100": "100 gram",
+      "kg": "1 kilogram"
+    },
+    "metal": {
+      "gold": "Altın",
+      "silver": "Gümüş",
+      "platinum": "Platin",
+      "palladium": "Paladyum"
+    },
+    "currency": {
+      "usd": {
+        "name": "ABD doları",
+        "in": "dolar cinsinden"
+      },
+      "eur": {
+        "name": "Euro",
+        "in": "euro cinsinden"
+      },
+      "try": {
+        "name": "Türk lirası",
+        "in": "TL cinsinden"
+      },
+      "aed": {
+        "name": "BAE dirhemi",
+        "in": "dirhem cinsinden"
+      },
+      "sar": {
+        "name": "Suudi riyali",
+        "in": "riyal cinsinden"
+      },
+      "rub": {
+        "name": "Rus rublesi",
+        "in": "ruble cinsinden"
+      }
+    }
   }
 }
