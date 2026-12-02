@@ -8,18 +8,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return pageMetadata('custodyArchitecture', locale);
 }
 
-export default async function CustodyArchitecturePage() {
-  const t = await getTranslations('custodyArchitecture');
+export default async function CustodyArchitecturePage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: 'custodyArchitecture' });
 
-  // Metals are held in Istanbul today; the other locations are planned and
-  // must not be presented as live vaults.
-  const jurisdictions = [
-    { name: t('istanbul'), flag: '🇹🇷', active: true },
-    { name: t('london'), flag: '🇬🇧', active: false },
-    { name: t('zurich'), flag: '🇨🇭', active: false },
-    { name: t('dubai'), flag: '🇦🇪', active: false },
-    { name: t('singapore'), flag: '🇸🇬', active: false },
-  ];
 
   return (
     <div style={{ background: 'var(--bg-primary)', minHeight: '100vh' }}>
@@ -131,27 +123,6 @@ export default async function CustodyArchitecturePage() {
               <p style={{ fontSize: '16px', color: 'var(--text-muted)', lineHeight: 1.8, margin: 0 }}>
                 {t('noRehypDesc')}
               </p>
-            </div>
-          </div>
-
-          {/* Multi-Jurisdiction Vaulting */}
-          <div style={{ marginBottom: '80px' }}>
-            <h2 style={{ fontFamily: "'Inter', sans-serif", fontSize: '24px', fontWeight: 600, color: 'var(--text-primary)', marginBottom: '12px', textAlign: 'center' }}>
-              {t('multiJurisdictionTitle')}
-            </h2>
-            <p style={{ fontSize: '15px', color: 'var(--text-muted)', marginBottom: '32px', textAlign: 'center', lineHeight: 1.7 }}>
-              {t('multiJurisdictionDesc')}
-            </p>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))', gap: '16px' }}>
-              {jurisdictions.map((j) => (
-                <div key={j.name} className="card" style={{ padding: '28px 20px', textAlign: 'center', opacity: j.active ? 1 : 0.6 }}>
-                  <div style={{ fontSize: '32px', marginBottom: '12px' }}>{j.flag}</div>
-                  <p style={{ fontSize: '15px', fontWeight: 600, color: 'var(--text-primary)', margin: 0 }}>{j.name}</p>
-                  <p style={{ fontSize: '12px', fontWeight: 600, margin: '8px 0 0', color: j.active ? 'var(--gold, #C9A245)' : 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '1px' }}>
-                    {j.active ? t('active') : t('planned')}
-                  </p>
-                </div>
-              ))}
             </div>
           </div>
 

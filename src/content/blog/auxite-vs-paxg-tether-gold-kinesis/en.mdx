@@ -24,7 +24,7 @@ Below is the comparison we wish someone had handed us when we started building A
 - **PAXG** is the most regulated and the most liquid on centralised exchanges, but it's gold-only and the on-chain footprint is Ethereum mainnet — fees and finality reflect that.
 - **XAUT** is operationally similar to PAXG with a larger but less independent custody story; redemption is theoretical for most retail holders.
 - **KAU** lives inside the Kinesis Monetary System ecosystem and pays a yield from network fees, but only inside that ecosystem; portability is limited.
-- **AUXG** (and its siblings AUXS, AUXPT, AUXPD) covers all four monetary metals, settles on Base for low fees, and pairs each issuance with a daily NAV feed on rwa.xyz plus a third-party attestation rhythm.
+- **AUXG** (and its siblings AUXS, AUXPT, AUXPD) covers all four monetary metals, settles on Base for low fees, and pairs each issuance with a daily NAV feed on rwa.xyz and on-chain supply you can check against vault records.
 
 The rest of this post is the long version.
 
@@ -46,12 +46,12 @@ Anything missing one of these is a gold-flavoured IOU, not allocated metal.
 | Issuer | Aurum Ledger Ltd (Hong Kong) | Paxos Trust Company (US, NYDFS-regulated) | TG Commodities Ltd (BVI) | Kinesis Money Ltd (Cayman / Liechtenstein) |
 | Unit of account | 1 token = 1 gram | 1 token = 1 troy ounce | 1 token = 1 troy ounce | 1 KAU = 1 gram |
 | Other metals on same platform | Silver, platinum, palladium (AUXS / AUXPT / AUXPD) | Gold only | Gold only | Silver (KAG) only |
-| Vault location | Singapore (Silver Bullion SG) | London (Brink's) | Switzerland | Switzerland, UK, US |
+| Vault location | Insured bank vault | London (Brink's) | Switzerland | Switzerland, UK, US |
 | Custody model | Allocated, segregated, bankruptcy-remote | Allocated, bankruptcy-remote | Allocated, segregated | Allocated, segregated |
-| Attestation | The Network Firm (monthly) | WithumSmith+Brown (monthly) | BDO (semiannual) | Bureau Veritas / inventory audits |
+| Attestation | No third-party attestation yet; on-chain supply reconciled with vault records | WithumSmith+Brown (monthly) | BDO (semiannual) | Bureau Veritas / inventory audits |
 | Settlement chain | Base (L2) | Ethereum L1 | Ethereum L1, Tron | Kinesis Blockchain (Stellar fork) |
 | Transaction cost (typical) | ~$0.01 | $2–$20 (gas-dependent) | $2–$20 ETH / ~$1 Tron | <$0.01 internal |
-| Issuance fee | 0.35% trading fee | 0.02% creation / 1.49% buy via Paxos | None disclosed; built into spread | 0.22% mint, 0.45% transfer |
+| Issuance fee | Spread over spot, shown before each trade | 0.02% creation / 1.49% buy via Paxos | None disclosed; built into spread | 0.22% mint, 0.45% transfer |
 | Redemption to physical | Through institutional partner, 100g+ allocations | 430-oz London Good Delivery bars only | 1 kg bars, 4–7 day notice | 1g+ via Kinesis Direct |
 | Yield on holdings | Optional structured lease (90 / 180 / 365 day) | None native | None | Holder + minter yield from network fees |
 | Public NAV feed | rwa.xyz, daily | Paxos site | Tether reserves page | Kinesis dashboard |
@@ -80,15 +80,16 @@ If you're committed to using Kinesis as a daily-spend metal-backed currency, the
 
 We'll be direct about our own gaps because nothing here is closer to magic than the others:
 
-- **Custody concentration**: AUXG metal currently sits with one custodian (Silver Bullion Pte Ltd, Singapore). We have a second-vault commitment on the roadmap, but as of this writing it's single-custodian.
+- **Custody concentration**: AUXG metal currently sits in a single insured bank vault. A second vault is on the roadmap, but as of this writing it's single-vault.
 - **Issuer geography**: Aurum Ledger Ltd is a Hong Kong limited company. Hong Kong is a credible commercial jurisdiction but is not a chartered trust jurisdiction the way New York is for Paxos.
-- **Attestation maturity**: We publish monthly attestations from The Network Firm, but our public attestation history is short relative to PAXG's multi-year cadence.
+- **Attestation**: We don't have a third-party attestation yet. Reserves are shown as on-chain supply reconciled against vault records, which is weaker than PAXG's multi-year independent attestations.
+- **Bar-level allocation**: holdings are allocated from vault pools; a published serial-numbered bar list is not available yet.
 
 What we believe we do better:
 
 - **All four monetary metals on one rail.** AUXG, AUXS, AUXPT, AUXPD share custody, settlement, and reporting. Reallocating between gold and silver is a single on-chain transaction, not a sell-buy round trip.
 - **Base, not Ethereum L1.** A real transfer costs about a cent, so the token is usable, not just holdable.
-- **Daily NAV published to rwa.xyz**, with the yield rate sourced from our public lease-rates endpoint. The custodian field on rwa.xyz says "Silver Bullion SG"; the attestation field says "The Network Firm." No anonymised intermediaries.
+- **Daily NAV published to rwa.xyz**, with the yield rate sourced from our public lease-rates endpoint.
 - **Optional structured yield**, 90 / 180 / 365 day leases, opt-in, not on by default. Holdings are not lent unless the holder explicitly enters a lease.
 
 ## What "fully allocated" actually requires

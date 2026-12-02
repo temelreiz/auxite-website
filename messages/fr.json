@@ -2,7 +2,7 @@
   "meta": {
     "title": "Auxite | La forme numérique de la tradition",
     "description": "Achetez, vendez et stakez des tokens d'or, d'argent, de platine et de palladium physiquement alloués — entièrement on-chain.",
-    "keywords": "or tokenisé, argent tokenisé, métaux précieux, blockchain, DeFi, crypto"
+    "keywords": "or tokenisé, argent tokenisé, métaux précieux, blockchain, rendement institutionnel, adossement physique, métaux alloués"
   },
   "nav": {
     "metals": "Métaux",
@@ -35,7 +35,7 @@
     "hero": {
       "headline": "Quatre métaux précieux. Un seul compte.",
       "line1": "Achetez de l'or, de l'argent, du platine et du palladium dès de petits montants.",
-      "line2": "Métal alloué, conservé dans un coffre bancaire à Istanbul.",
+      "line2": "Métal alloué, conservé dans des coffres bancaires assurés.",
       "line3": "Tous vos avoirs sont visibles dans votre compte.",
       "ctaPrimary": "Accéder à la plateforme",
       "ctaSecondary": "Parler à un spécialiste"
@@ -64,7 +64,7 @@
     "metals": {
       "headline": "Métaux disponibles",
       "subtitle": "Chaque métal vendu séparément, le tout dans un seul compte.",
-      "lbma": "Source LBMA / LPPM",
+      "lbma": "Or issu de raffineries agréées LBMA",
       "allocated": "Alloué & Ségrégé",
       "execution": "Prix transparents"
     },
@@ -114,17 +114,17 @@
     "badge": "1 Token = 1 Gramme de métal physique",
     "title": "Métaux",
     "titleHighlight": "Tokenisés",
-    "subtitle": "Chaque token représente exactement 1 gramme de métal physiquement alloué, stocké dans des coffres certifiés LBMA dans le monde entier.",
+    "subtitle": "Chaque token représente exactement 1 gramme de métal physiquement alloué, conservé dans des coffres bancaires assurés.",
     "gold": "Or",
     "silver": "Argent",
     "platinum": "Platine",
     "palladium": "Palladium",
-    "goldDesc": "Le métal précieux le plus largement détenu. Chaque token = 1 gramme d'or issu d'une raffinerie agréée LBMA, stocké dans un coffre accrédité LBMA.",
+    "goldDesc": "Le métal précieux le plus détenu. Chaque token = 1 gramme d'or issu d'une raffinerie agréée LBMA, conservé dans un coffre bancaire assuré.",
     "silverDesc": "Combinaison unique de valeur monétaire et de demande industrielle. Chaque token = 1 gramme d'argent dans des coffres sécurisés.",
     "platinumDesc": "30 fois plus rare que l'or, prisé pour les applications industrielles. Chaque token = 1 gramme de platine.",
     "palladiumDesc": "Rôle critique dans les convertisseurs catalytiques. Chaque token = 1 gramme de palladium.",
     "infoTitle": "Adossement physique",
-    "infoDesc": "Chaque token est adossé 1:1 par du métal physique stocké dans des coffres accrédités LBMA. Vérifiable on-chain à tout moment.",
+    "infoDesc": "Chaque token est adossé 1:1 à du métal physique conservé dans des coffres bancaires assurés. Vérifiable à tout moment on-chain.",
     "cta": "Commencer le trading"
   },
   "metalDetail": {
@@ -277,9 +277,9 @@
   },
   "vaults": {
     "badge": "Garde sécurisée",
-    "title": "Réseau mondial",
-    "titleHighlight": "de coffres",
-    "subtitle": "Vos métaux sont stockés dans des coffres accrédités LBMA à travers des emplacements stratégiques mondiaux.",
+    "title": "Coffres",
+    "titleHighlight": "bancaires assurés",
+    "subtitle": "Vos métaux vous sont alloués et conservés dans des coffres bancaires assurés.",
     "securityTitle": "Caractéristiques de sécurité",
     "security1Title": "Surveillance 24/7",
     "security1Desc": "Surveillance permanente et sécurité armée",
@@ -296,11 +296,11 @@
     "subtitle": "Trouvez des réponses aux questions courantes sur Auxite.",
     "generalTitle": "Général",
     "q1": "Qu'est-ce qu'Auxite ?",
-    "a1": "Auxite est une plateforme pour acheter, vendre et staker des métaux précieux tokenisés.",
+    "a1": "Auxite est une plateforme institutionnelle de métaux précieux pour acheter, vendre et placer des métaux tokenisés dans des programmes de rendement. Chaque token représente 1 gramme de métal physique conservé dans des coffres bancaires assurés.",
     "q2": "Comment fonctionne la tokenisation ?",
     "a2": "Lorsque vous achetez des tokens, une quantité équivalente de métal physique est allouée dans notre réseau de coffres.",
     "q3": "Mon investissement est-il sécurisé ?",
-    "a3": "Oui. Tous les métaux sont stockés dans un coffre bancaire accrédité LBMA, couvert par l'assurance de la banque. Vous pouvez vérifier les réserves on-chain à tout moment.",
+    "a3": "Oui. Tous les métaux sont conservés dans un coffre bancaire couvert par l'assurance de la banque. Vous pouvez vérifier les réserves on-chain à tout moment.",
     "tradingTitle": "Trading",
     "q4": "Comment acheter des tokens ?",
     "a4": "Créez un compte, complétez la vérification et achetez des tokens directement sur notre plateforme.",
@@ -310,7 +310,7 @@
     "a6": "Oui, vous pouvez demander un rachat physique pour des avoirs plus importants.",
     "securityTitle": "Sécurité",
     "q7": "Comment les coffres sont-ils sécurisés ?",
-    "a7": "Nos métaux sont détenus dans un coffre bancaire accrédité LBMA à Istanbul, sous surveillance 24/7, couvert par l'assurance de la banque.",
+    "a7": "Nos métaux sont conservés dans un coffre bancaire sous surveillance 24h/24, couvert par l'assurance de la banque. Le métal de chaque détenteur lui est alloué.",
     "q8": "Comment puis-je vérifier mes avoirs ?",
     "a8": "Toutes les réserves sont vérifiables on-chain. Visitez notre Centre de transparence.",
     "q9": "Que se passe-t-il si Auxite ferme ?",
@@ -435,7 +435,7 @@
     "section3Title": "Risque réglementaire",
     "section3Content": "Les réglementations sur les actifs numériques évoluent.",
     "section4Title": "Risque de garde",
-    "section4Content": "La garde d'actifs physiques comporte des risques inhérents."
+    "section4Content": "Bien que nos métaux soient conservés dans des coffres bancaires assurés, la garde d'actifs physiques comporte des risques inhérents."
   },
   "trustCenter": {
     "badge": "Garde & Transparence",
@@ -471,7 +471,7 @@
     "diagramClient": "Propriété du client",
     "diagramPlatform": "Plateforme Auxite",
     "diagramCustody": "Structure de garde indépendante",
-    "diagramVault": "Coffre accrédité LBMA",
+    "diagramVault": "Coffre bancaire assuré",
     "diagramCaption": "Les métaux des clients restent entièrement alloués et juridiquement ségrégés en tout temps.",
     "allocatedTitle": "Propriété entièrement allouée",
     "allocatedDesc": "Chaque client détient la propriété effective directe de métaux spécifiquement alloués.",
@@ -479,17 +479,8 @@
     "bankruptcyDesc": "Les actifs des clients sont protégés contre les créances sur les entités opérationnelles.",
     "noRehypTitle": "Aucun réhypothécage",
     "noRehypDesc": "Les métaux des clients ne sont jamais prêtés, gagés ou utilisés comme collatéral.",
-    "multiJurisdictionTitle": "Emplacements des coffres",
-    "london": "Londres",
-    "zurich": "Zurich",
-    "dubai": "Dubaï",
-    "singapore": "Singapour",
-    "multiJurisdictionDesc": "Les métaux sont actuellement détenus à Istanbul. Londres, Zurich, Dubaï et Singapour sont prévus.",
     "ctaPrimary": "Contacter notre desk institutionnel",
-    "ctaSecondary": "Voir la vérification des réserves",
-    "istanbul": "Istanbul",
-    "active": "Actif",
-    "planned": "Prévu"
+    "ctaSecondary": "Voir la vérification des réserves"
   },
   "reserveVerification": {
     "backToTrustCenter": "Retour au Centre de transparence",
@@ -501,12 +492,12 @@
     "thirdPartyTitle": "Examens périodiques par des tiers",
     "thirdPartyDesc": "Les avoirs sont rapprochés des registres du coffre bancaire. Une vérification indépendante par un tiers est prévue.",
     "vaultTitle": "Concordance des relevés de coffre",
-    "vaultDesc": "Rapprochement avec les relevés physiques des coffres des dépositaires accrédités LBMA.",
+    "vaultDesc": "Rapprochement avec les relevés physiques du coffre de la banque dépositaire.",
     "reserveRatioTitle": "Ratio de réserve",
     "reserveRatioValue": "1,00x",
     "reserveRatioDesc": "Maintenu pour l'ensemble des métaux alloués.",
     "supplyTitle": "Vérification de l'offre",
-    "supplySubtitle": "Vérification en temps réel des avoirs par rapport aux métaux physiquement alloués dans les coffres accrédités LBMA.",
+    "supplySubtitle": "Vérification en temps réel des avoirs par rapport aux métaux physiquement alloués dans des coffres bancaires assurés.",
     "systemStatus": "État du système",
     "allAssetsFullyBacked": "Tous les actifs entièrement adossés",
     "verified": "Vérifié",
@@ -528,7 +519,7 @@
     "messageSettlementPending": "Écart mineur lié au calendrier de règlement. Résolution sous 24 h.",
     "messageCoverageAlert": "Couverture en dessous du seuil. Les contrôles d'urgence peuvent être activés.",
     "howVerificationWorksTitle": "Comment fonctionne la vérification",
-    "howVerificationWorksDesc": "Les avoirs sont rapprochés des registres de garde du coffre bancaire accrédité LBMA à Istanbul.",
+    "howVerificationWorksDesc": "Les avoirs sont rapprochés des registres de garde du coffre bancaire.",
     "ctaPrimary": "Contacter notre desk institutionnel"
   },
   "riskFramework": {
@@ -577,7 +568,7 @@
     "q3": "Que se passe-t-il si Auxite fait défaut ?",
     "a3": "Les actifs des clients restent protégés au sein de structures de garde indépendantes. Les avoirs sont juridiquement ségrégés et protégés contre la faillite.",
     "q4": "Où le métal est-il stocké ?",
-    "a4": "Les métaux sont détenus dans un coffre bancaire accrédité LBMA à Istanbul. D'autres emplacements — Londres, Zurich, Dubaï et Singapour — sont prévus.",
+    "a4": "Les métaux sont conservés dans des coffres bancaires assurés et alloués à chaque détenteur.",
     "q5": "Comment les prix sont-ils établis ?",
     "a5": "Par l'intermédiaire de fournisseurs de liquidité institutionnels OTC et de participants reconnus des marchés mondiaux de lingots.",
     "q6": "La garde est-elle indépendante ?",
@@ -640,7 +631,7 @@
     "backToTrustCenter": "Retour au Centre de transparence",
     "title": "Données",
     "titleHighlight": "de réserve",
-    "subtitle": "Vérification en temps réel des avoirs par rapport aux métaux physiquement alloués dans les coffres accrédités LBMA.",
+    "subtitle": "Vérification en temps réel des avoirs par rapport aux métaux physiquement alloués dans des coffres bancaires assurés.",
     "systemStatus": "État du système",
     "allAssetsFullyBacked": "Tous les actifs entièrement adossés",
     "verified": "Vérifié",
@@ -662,7 +653,7 @@
     "messageSettlementPending": "Écart mineur lié au calendrier de règlement. Résolution sous 24 h.",
     "messageCoverageAlert": "Couverture en dessous du seuil. Les contrôles d'urgence peuvent être activés.",
     "howVerificationWorksTitle": "Comment fonctionne la vérification",
-    "howVerificationWorksDesc": "Les avoirs sont rapprochés des registres de garde du coffre bancaire accrédité LBMA à Istanbul.",
+    "howVerificationWorksDesc": "Les avoirs sont rapprochés des registres de garde du coffre bancaire.",
     "smartContracts": "Registres vérifiés",
     "viewOnEtherscan": "Voir sur Etherscan"
   },
