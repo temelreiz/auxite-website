@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next';
 import { listAllPostParams, BLOG_LOCALES, listAllSlugs } from '@/lib/blog';
+import { indexablePaths, PILOT_LOCALE_LIST } from '@/lib/prices';
 
 const primaryLocales = ['en', 'tr'];
 const secondaryLocales = ['de', 'fr', 'ar', 'ru'];
@@ -80,6 +81,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
         alternates: {
           languages,
         },
+      });
+    }
+  }
+
+  // Gram price pages: only the indexable pilot set (src/lib/prices.ts). The
+  // rest render with noindex and stay out of the sitemap until the pilot
+  // shows search demand.
+  for (const path of indexablePaths()) {
+    const languages: Record<string, string> = {};
+    for (const l of PILOT_LOCALE_LIST) languages[l] = `${baseUrl}/${l}${path}`;
+    languages['x-default'] = `${baseUrl}/en${path}`;
+    for (const locale of PILOT_LOCALE_LIST) {
+      sitemapEntries.push({
+        url: `${baseUrl}/${locale}${path}`,
+        lastModified: new Date(),
+        changeFrequency: 'daily',
+        priority: path === '/prices' ? 0.8 : 0.6,
+        alternates: { languages },
       });
     }
   }

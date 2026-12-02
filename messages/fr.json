@@ -712,5 +712,91 @@
     "ctaTitle": "Détenez des métaux précieux avec Auxite",
     "ctaDesc": "Ouvrez un compte pour acheter de l'or, de l'argent, du platine et du palladium — un métal à la fois ou les quatre en panier.",
     "cta": "Ouvrir un compte"
+  },
+  "prices": {
+    "badge": "Prix en direct",
+    "breadcrumbPrices": "Prix",
+    "hubTitle": "Prix des métaux précieux au gramme",
+    "hubSubtitle": "Prix spot en direct de l'or, de l'argent, du platine et du palladium en six devises, et le prix payé sur Auxite.",
+    "hubMetaTitle": "Prix de l'or, de l'argent, du platine et du palladium au gramme",
+    "hubMetaDescription": "Prix au gramme en direct de l'or, de l'argent, du platine et du palladium en USD, EUR, TRY, AED, SAR et RUB. Achetez dès 1 gramme sur Auxite.",
+    "metalTitle": "{priceOf} au gramme aujourd'hui",
+    "metalSubtitle": "Prix spot au gramme, à l'once et au kilogramme en six devises, et prix d'achat et de vente Auxite.",
+    "metalMetaTitle": "{priceOf} au gramme aujourd'hui, en direct",
+    "metalMetaDescription": "{priceOf} au gramme en USD, EUR, TRY, AED, SAR et RUB, mis à jour toutes les quelques minutes. Achetez dès 1 gramme sur Auxite.",
+    "spokeTitle": "{priceOf} au gramme {currencyIn}",
+    "spokeMetaTitle": "{priceOf} au gramme {currencyIn} aujourd'hui",
+    "spokeMetaDescription": "{priceOf} au gramme {currencyIn}, en direct : {price}. Prix selon le poids, fourchette sur 30 jours et prix d'achat Auxite.",
+    "spot": "Prix spot au gramme",
+    "auxiteBuy": "Prix d'achat Auxite",
+    "auxiteSell": "Prix de vente Auxite",
+    "spreadNote": "Les prix Auxite incluent un écart (spread) par rapport au spot. Le prix exact est affiché avant chaque transaction.",
+    "updated": "Mis à jour {time} UTC",
+    "unavailable": "Prix temporairement indisponible",
+    "weightTitle": "Prix selon le poids",
+    "colWeight": "Poids",
+    "colPrice": "Prix spot",
+    "karatTitle": "Prix de l'or par carat (au gramme)",
+    "colKarat": "Carat",
+    "colPurity": "Pureté",
+    "karat": "{k} carats",
+    "historyTitle": "30 derniers jours",
+    "high": "Plus haut",
+    "low": "Plus bas",
+    "average": "Moyenne",
+    "collecting": "Les prix quotidiens sont en cours d'enregistrement. La fourchette sur 30 jours apparaîtra ici une fois assez de jours collectés.",
+    "rateTitle": "Taux de change utilisé",
+    "rateUsd": "Coté directement en dollars américains.",
+    "ratePeg": "Arrimé au dollar américain : {rate} pour un dollar.",
+    "rateEcb": "Taux de référence de la Banque centrale européenne du {date}.",
+    "rateCbr": "Taux officiel de la Banque de Russie du {date}.",
+    "ctaTitle": "Détenez du métal physique dès 1 gramme",
+    "ctaBody": "Chaque token Auxite représente 1 gramme de métal physique, alloué à vous et conservé dans des coffres bancaires assurés.",
+    "ctaButton": "Commencer sur Auxite",
+    "otherCurrencies": "Dans d'autres devises",
+    "otherMetals": "Autres métaux {currencyIn}",
+    "allPrices": "Tous les prix des métaux",
+    "colMetal": "Métal",
+    "perGramIn": "au gramme",
+    "disclaimer": "Les prix spot sont des références de marché indicatives (GoldAPI), non une offre d'achat ou de vente. Les taux de change sont des taux de référence officiels et peuvent différer de celui de votre banque.",
+    "weights": {
+      "g1": "1 gramme",
+      "g10": "10 grammes",
+      "oz": "1 once troy (31,1035 g)",
+      "g100": "100 grammes",
+      "kg": "1 kilogramme"
+    },
+    "metal": {
+      "gold": "Prix de l'or",
+      "silver": "Prix de l'argent",
+      "platinum": "Prix du platine",
+      "palladium": "Prix du palladium"
+    },
+    "currency": {
+      "usd": {
+        "name": "Dollar américain",
+        "in": "en dollars américains"
+      },
+      "eur": {
+        "name": "Euro",
+        "in": "en euros"
+      },
+      "try": {
+        "name": "Livre turque",
+        "in": "en livres turques"
+      },
+      "aed": {
+        "name": "Dirham des EAU",
+        "in": "en dirhams des EAU"
+      },
+      "sar": {
+        "name": "Riyal saoudien",
+        "in": "en riyals saoudiens"
+      },
+      "rub": {
+        "name": "Rouble russe",
+        "in": "en roubles russes"
+      }
+    }
   }
 }

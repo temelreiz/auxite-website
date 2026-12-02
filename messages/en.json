@@ -810,5 +810,91 @@
     "ctaTitle": "Hold precious metals with Auxite",
     "ctaDesc": "Open an account to buy gold, silver, platinum and palladium — one metal at a time or all four as a basket.",
     "cta": "Open an account"
+  },
+  "prices": {
+    "badge": "Live prices",
+    "breadcrumbPrices": "Prices",
+    "hubTitle": "Precious metal prices per gram",
+    "hubSubtitle": "Live spot prices for gold, silver, platinum and palladium in six currencies, and the price you pay on Auxite.",
+    "hubMetaTitle": "Gold, silver, platinum and palladium price per gram today",
+    "hubMetaDescription": "Live price per gram of gold, silver, platinum and palladium in USD, EUR, TRY, AED, SAR and RUB. Buy from 1 gram on Auxite.",
+    "metalTitle": "{priceOf} per gram today",
+    "metalSubtitle": "Spot price per gram, ounce and kilogram in six currencies, and Auxite's buy and sell price.",
+    "metalMetaTitle": "{priceOf} per gram today, live",
+    "metalMetaDescription": "{priceOf} per gram in USD, EUR, TRY, AED, SAR and RUB, updated every few minutes. Buy from 1 gram on Auxite.",
+    "spokeTitle": "{priceOf} per gram {currencyIn}",
+    "spokeMetaTitle": "{priceOf} per gram {currencyIn} today",
+    "spokeMetaDescription": "{priceOf} per gram {currencyIn}, live: {price}. Price by weight, 30-day range and the Auxite buy price. Buy from 1 gram.",
+    "spot": "Spot price per gram",
+    "auxiteBuy": "Auxite buy price",
+    "auxiteSell": "Auxite sell price",
+    "spreadNote": "Auxite's prices include a spread over spot. The exact price is shown before every trade.",
+    "updated": "Updated {time} UTC",
+    "unavailable": "Price temporarily unavailable",
+    "weightTitle": "Price by weight",
+    "colWeight": "Weight",
+    "colPrice": "Spot price",
+    "karatTitle": "Gold price by karat (per gram)",
+    "colKarat": "Karat",
+    "colPurity": "Purity",
+    "karat": "{k} karat",
+    "historyTitle": "Last 30 days",
+    "high": "High",
+    "low": "Low",
+    "average": "Average",
+    "collecting": "Daily prices are being recorded. The 30-day range appears here once enough days are collected.",
+    "rateTitle": "Exchange rate used",
+    "rateUsd": "Priced directly in US dollars.",
+    "ratePeg": "Fixed to the US dollar at {rate} per dollar.",
+    "rateEcb": "European Central Bank reference rate of {date}.",
+    "rateCbr": "Bank of Russia official rate of {date}.",
+    "ctaTitle": "Own physical metal from 1 gram",
+    "ctaBody": "Each Auxite token is 1 gram of physical metal, allocated to you and held in insured bank vaults.",
+    "ctaButton": "Start on Auxite",
+    "otherCurrencies": "In other currencies",
+    "otherMetals": "Other metals {currencyIn}",
+    "allPrices": "All metal prices",
+    "colMetal": "Metal",
+    "perGramIn": "per gram",
+    "disclaimer": "Spot prices are indicative market references (GoldAPI), not an offer to buy or sell. Exchange rates are official reference rates and can differ from your bank's rate.",
+    "weights": {
+      "g1": "1 gram",
+      "g10": "10 grams",
+      "oz": "1 troy ounce (31.1035 g)",
+      "g100": "100 grams",
+      "kg": "1 kilogram"
+    },
+    "metal": {
+      "gold": "Gold price",
+      "silver": "Silver price",
+      "platinum": "Platinum price",
+      "palladium": "Palladium price"
+    },
+    "currency": {
+      "usd": {
+        "name": "US dollar",
+        "in": "in US dollars"
+      },
+      "eur": {
+        "name": "Euro",
+        "in": "in euros"
+      },
+      "try": {
+        "name": "Turkish lira",
+        "in": "in Turkish lira"
+      },
+      "aed": {
+        "name": "UAE dirham",
+        "in": "in UAE dirhams"
+      },
+      "sar": {
+        "name": "Saudi riyal",
+        "in": "in Saudi riyals"
+      },
+      "rub": {
+        "name": "Russian ruble",
+        "in": "in Russian rubles"
+      }
+    }
   }
 }
