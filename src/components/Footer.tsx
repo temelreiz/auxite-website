@@ -268,10 +268,11 @@ export default function Footer() {
               marginTop: '8px',
               fontStyle: 'italic'
             }}>
-              Auxite is a product and brand of Aurum Ledger Limited.
+              Auxite is a product and brand of Aurum Ledger Limited, part of{' '}
+              <a href="https://auxitegroup.com" target="_blank" rel="noopener" style={{ color: 'var(--aux-gold)', textDecoration: 'none' }}>Auxite Group</a>.
             </p>
             <a
-              href="https://auxiteglobal.com"
+              href="https://auxitegroup.com"
               target="_blank"
               rel="noopener noreferrer"
               style={{
@@ -288,7 +289,7 @@ export default function Footer() {
                 transition: 'all 0.2s ease'
               }}
             >
-              Corporate Information
+              Auxite Group
               <svg style={{ width: '14px', height: '14px' }} fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
               </svg>
