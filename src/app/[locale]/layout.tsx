@@ -1,5 +1,5 @@
 import { NextIntlClientProvider } from 'next-intl';
-import { getMessages, getTranslations } from 'next-intl/server';
+import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing, rtlLocales } from '@/i18n/routing';
 import Navigation from '@/components/Navigation';
@@ -169,7 +169,11 @@ export default async function LocaleLayout({
     notFound();
   }
 
-  const messages = await getMessages();
+  // Tell next-intl the route locale. Without this, server code that reads
+  // translations without an explicit locale (and every client component via
+  // the provider below) fell back to English on /tr, /ar, etc.
+  setRequestLocale(locale);
+  const messages = await getMessages({ locale });
   const isRTL = rtlLocales.includes(locale);
   const jsonLd = buildJsonLd(locale);
 
@@ -179,7 +183,7 @@ export default async function LocaleLayout({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <NextIntlClientProvider messages={messages}>
+      <NextIntlClientProvider locale={locale} messages={messages}>
         <Navigation />
         <main>{children}</main>
         <Footer />
