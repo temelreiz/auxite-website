@@ -1,31 +1,68 @@
 import { Link } from '@/i18n/routing';
 import RiskNotice from '@/components/RiskNotice';
+import { pageMetadata } from '@/i18n/metadata';
+import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
 
+const BASE_URL = 'https://auxite.io';
+const LOCALES = ['en', 'tr', 'de', 'fr', 'ar', 'ru'] as const;
+
+// One token is one gram of metal (see messages metalDetail.weightValue).
 const metalData: Record<string, {
   symbol: string;
-  name: string;
+  nameKey: 'gold' | 'silver' | 'platinum' | 'palladium';
   icon: string;
   color: string;
-  unit: string;
   network: string;
 }> = {
-  auxg: { symbol: 'AUXG', name: 'Gold', icon: '/auxg_icon.png', color: 'var(--metal-gold)', unit: 'oz', network: 'Base' },
-  auxs: { symbol: 'AUXS', name: 'Silver', icon: '/auxs_icon.png', color: 'var(--metal-silver)', unit: 'oz', network: 'Base' },
-  auxpt: { symbol: 'AUXPT', name: 'Platinum', icon: '/auxpt_icon.png', color: 'var(--metal-platinum)', unit: 'oz', network: 'Base' },
-  auxpd: { symbol: 'AUXPD', name: 'Palladium', icon: '/auxpd_icon.png', color: 'var(--metal-palladium)', unit: 'oz', network: 'Base' },
+  auxg: { symbol: 'AUXG', nameKey: 'gold', icon: '/auxg_icon.png', color: 'var(--metal-gold)', network: 'Base' },
+  auxs: { symbol: 'AUXS', nameKey: 'silver', icon: '/auxs_icon.png', color: 'var(--metal-silver)', network: 'Base' },
+  auxpt: { symbol: 'AUXPT', nameKey: 'platinum', icon: '/auxpt_icon.png', color: 'var(--metal-platinum)', network: 'Base' },
+  auxpd: { symbol: 'AUXPD', nameKey: 'palladium', icon: '/auxpd_icon.png', color: 'var(--metal-palladium)', network: 'Base' },
 };
 
-export default async function MetalDetailPage({ params }: { params: Promise<{ metal: string }> }) {
-  const { metal } = await params;
-  const t = await getTranslations('metalDetail');
-  
-  const data = metalData[metal.toLowerCase()];
-  if (!data) {
+export async function generateMetadata(
+  { params }: { params: Promise<{ locale: string; metal: string }> },
+): Promise<Metadata> {
+  const { locale, metal } = await params;
+  const slug = metal.toLowerCase();
+  const data = metalData[slug];
+  if (!data) return {};
+
+  const t = await getTranslations({ locale, namespace: 'metalDetail' });
+  const tm = await getTranslations({ locale, namespace: 'metals' });
+  const vars = { metal: tm(data.nameKey), symbol: data.symbol };
+  const title = t('metaTitle', vars);
+  const description = t('metaDescription', vars);
+
+  const path = `metals/${slug}`;
+  const url = `${BASE_URL}/${locale}/${path}`;
+  const languages: Record<string, string> = Object.fromEntries(
+    LOCALES.map((l) => [l, `${BASE_URL}/${l}/${path}`]),
+  );
+  languages['x-default'] = `${BASE_URL}/en/${path}`;
+
+  return pageMetadata('metals', locale, {
+    title,
+    description,
+    alternates: { canonical: url, languages },
+    openGraph: { type: 'website', url, siteName: 'Auxite', title, description, locale },
+    twitter: { card: 'summary_large_image', title, description },
+  });
+}
+
+export default async function MetalDetailPage({ params }: { params: Promise<{ locale: string; metal: string }> }) {
+  const { locale, metal } = await params;
+  const t = await getTranslations({ locale, namespace: 'metalDetail' });
+  const tm = await getTranslations({ locale, namespace: 'metals' });
+
+  const found = metalData[metal.toLowerCase()];
+  if (!found) {
     notFound();
   }
+  const data = { ...found, name: tm(found.nameKey) };
 
   return (
     <div style={{ background: 'var(--bg-primary)', minHeight: '100vh' }}>
@@ -99,7 +136,7 @@ export default async function MetalDetailPage({ params }: { params: Promise<{ me
             </div>
             <div className="card" style={{ padding: '24px', textAlign: 'center' }}>
               <p style={{ fontSize: '12px', color: 'var(--text-muted)', marginBottom: '8px' }}>{t('unit')}</p>
-              <p className="font-mono" style={{ fontSize: '28px', fontWeight: 700, color: 'var(--text-primary)', margin: 0 }}>1 {data.unit}</p>
+              <p className="font-mono" style={{ fontSize: '20px', fontWeight: 700, color: 'var(--text-primary)', margin: 0 }}>{t('weightValue')}</p>
             </div>
             <div className="card" style={{ padding: '24px', textAlign: 'center' }}>
               <p style={{ fontSize: '12px', color: 'var(--text-muted)', marginBottom: '8px' }}>{t('network')}</p>
