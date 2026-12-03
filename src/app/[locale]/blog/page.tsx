@@ -13,7 +13,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'blog' });
 
-  const title = `${t('indexTitle')} | Auxite`;
+  // The layout template appends " | Auxite"; indexTitle is itself "Auxite", so
+  // the old `${indexTitle} | Auxite` rendered "Auxite | Auxite | Auxite".
+  const title = `${t('indexTitle')} ${t('indexTitleHighlight')}`;
   const description = t('indexDescription');
   const url = `${BASE_URL}/${locale}/blog`;
 
