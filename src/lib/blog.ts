@@ -8,7 +8,7 @@ import path from 'node:path';
 import matter from 'gray-matter';
 import readingTime from 'reading-time';
 
-export const BLOG_LOCALES = ['en', 'tr', 'de', 'ar'] as const;
+export const BLOG_LOCALES = ['en', 'tr', 'de', 'ar', 'ru'] as const;
 export type BlogLocale = (typeof BLOG_LOCALES)[number];
 
 export interface BlogPostFrontmatter {
