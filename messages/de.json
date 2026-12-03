@@ -78,7 +78,7 @@
     },
     "execution": {
       "headline": "Spotpreis, kleiner Aufschlag",
-      "text": "Kauf und Verkauf nahe am Spotpreis: Gold etwa 0,4 % über Spot im Kauf und 0,6 % darunter im Verkauf, andere Metalle etwa 1,25–1,5 % pro Richtung, zuzüglich 0,35 % Gebühr pro Transaktion beim Standardkonto. Sie sehen den genauen Preis, bevor Sie bestätigen. Bei Kartenzahlung kommt die Gebühr des Kartenabwicklers von 4,5 % hinzu; beim Kauf aus einem USDT- oder USDC-Guthaben nicht."
+      "text": "Kauf und Verkauf nahe am Spotpreis: je nach Metall etwa 1–1,5 % pro Richtung, zuzüglich 0,35 % Gebühr pro Transaktion beim Standardkonto. Sie sehen den genauen Preis, bevor Sie bestätigen. Bei Kartenzahlung kommt die Gebühr des Kartenabwicklers von 4,5 % hinzu; beim Kauf aus einem USDT- oder USDC-Guthaben nicht."
     },
     "yield": {
       "headline": "Optionale Renditeprogramme auf allokierte Metalle",
@@ -254,7 +254,7 @@
     "ownershipTitle": "Direktes wirtschaftliches Eigentum",
     "ownershipDesc": "Kunden behalten jederzeit das volle wirtschaftliche Eigentum an allokierten Metallen.",
     "pricingTitle": "Transparente Preise",
-    "pricingDesc": "Die Preise folgen dem internationalen Spotpreis. Gold: etwa 0,4 % über Spot im Kauf, 0,6 % darunter im Verkauf; Silber, Platin und Palladium etwa 1,25–1,5 % pro Seite. Beim Standardkonto fällt eine Gebühr von 0,35 % pro Transaktion an. Bei Kartenzahlung kommt die Gebühr des Abwicklers von 4,5 % hinzu.",
+    "pricingDesc": "Die Preise folgen dem internationalen Spotpreis. Sie kaufen und verkaufen je nach Metall etwa 1–1,5 % über bzw. unter Spot, zuzüglich 0,35 % Gebühr pro Transaktion beim Standardkonto. Bei Kartenzahlung kommt die Gebühr des Abwicklers von 4,5 % hinzu.",
     "riskTitle": "Risikoorientierte Infrastruktur",
     "riskDesc": "Auxite priorisiert den Vermögensschutz durch Verwahrung, Abstimmung und Liquiditätspartnerschaften.",
     "trustBoosterTitle": "Vermögensschutz an erster Stelle",

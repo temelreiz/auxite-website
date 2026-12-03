@@ -78,7 +78,7 @@
     },
     "execution": {
       "headline": "Spot Fiyat, Düşük Fark",
-      "text": "Spota yakın alış ve satış: altında spotun yaklaşık %0,4 üstünden alır, %0,6 altından satarsınız; diğer metallerde her yönde yaklaşık %1,25–1,5. Standart hesapta işlem başına %0,35 ücret vardır. Onaylamadan önce kesin fiyatı görürsünüz. Kartla ödemede kart işlemcisinin %4,5 ücreti eklenir; USDT veya USDC bakiyesiyle alımda eklenmez."
+      "text": "Spota yakın alış ve satış: metale göre her yönde yaklaşık %1–1,5, standart hesapta işlem başına %0,35 ücret. Onaylamadan önce kesin fiyatı görürsünüz. Kartla ödemede kart işlemcisinin %4,5 ücreti eklenir; USDT veya USDC bakiyesiyle alımda eklenmez."
     },
     "yield": {
       "headline": "Tahsis Edilmiş Metallerde Opsiyonel Getiri Programları",
@@ -282,7 +282,7 @@
     "ownershipTitle": "Doğrudan İntifa Hakkı Sahipliği",
     "ownershipDesc": "Müşteriler, tahsis edilmiş metallerin tam intifa hakkını her zaman ellerinde tutar.",
     "pricingTitle": "Şeffaf Fiyat",
-    "pricingDesc": "Fiyatlar uluslararası spot fiyatı izler. Altın: spotun yaklaşık %0,4 üstünden alır, %0,6 altından satarsınız; gümüş, platin ve paladyumda her yönde yaklaşık %1,25–1,5. Standart hesapta işlem başına %0,35 ücret vardır. Kartla ödemede işlemcinin %4,5 ücreti eklenir.",
+    "pricingDesc": "Fiyatlar uluslararası spot fiyatı izler. Metale göre spotun yaklaşık %1–1,5 üstünden alır, altından satarsınız; standart hesapta işlem başına %0,35 ücret vardır. Kartla ödemede işlemcinin %4,5 ücreti eklenir.",
     "riskTitle": "Risk Öncelikli Altyapı",
     "riskDesc": "Auxite, saklama, mutabakat ve likidite ortaklıkları aracılığıyla varlık korumasına öncelik verir.",
     "trustBoosterTitle": "Öncelik: Varlık Koruması",

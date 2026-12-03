@@ -78,7 +78,7 @@
     },
     "execution": {
       "headline": "Prix spot, écart réduit",
-      "text": "Achat et vente proches du cours spot : l'or environ 0,4 % au-dessus du spot à l'achat et 0,6 % en dessous à la vente, les autres métaux environ 1,25 à 1,5 % dans chaque sens, plus des frais de 0,35 % par transaction sur le compte standard. Vous voyez le prix exact avant de confirmer. Le paiement par carte ajoute les frais de 4,5 % du processeur de carte ; l'achat depuis un solde en USDT ou USDC ne les ajoute pas."
+      "text": "Achat et vente proches du cours spot : environ 1 à 1,5 % dans chaque sens selon le métal, plus des frais de 0,35 % par transaction sur le compte standard. Vous voyez le prix exact avant de confirmer. Le paiement par carte ajoute les frais de 4,5 % du processeur de carte ; l'achat depuis un solde en USDT ou USDC ne les ajoute pas."
     },
     "yield": {
       "headline": "Programmes de rendement optionnels sur métaux alloués",
@@ -254,7 +254,7 @@
     "ownershipTitle": "Propriété effective directe",
     "ownershipDesc": "Les clients conservent la pleine propriété effective des métaux alloués en tout temps.",
     "pricingTitle": "Prix transparents",
-    "pricingDesc": "Les prix suivent le cours spot international. Or : environ 0,4 % au-dessus du spot à l'achat et 0,6 % en dessous à la vente ; argent, platine et palladium environ 1,25 à 1,5 % de chaque côté. Des frais de 0,35 % par transaction s'appliquent sur le compte standard. Le paiement par carte ajoute les frais de 4,5 % du processeur.",
+    "pricingDesc": "Les prix suivent le cours spot international. Vous achetez et vendez à environ 1 à 1,5 % du spot selon le métal, plus des frais de 0,35 % par transaction sur le compte standard. Le paiement par carte ajoute les frais de 4,5 % du processeur.",
     "riskTitle": "Infrastructure axée sur le risque",
     "riskDesc": "Auxite privilégie la protection des actifs par la garde, le rapprochement et les partenariats de liquidité.",
     "trustBoosterTitle": "Protection des actifs avant tout",

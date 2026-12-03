@@ -78,7 +78,7 @@
     },
     "execution": {
       "headline": "Spot Price, Small Spread",
-      "text": "Buy and sell close to spot: gold about 0.4% above spot to buy and 0.6% below to sell, other metals about 1.25–1.5% each way, plus a 0.35% fee per trade on the standard account. You see the exact price before you confirm. Card payments add the card processor's 4.5% fee; buying from a USDT or USDC balance does not."
+      "text": "Buy and sell close to spot: about 1–1.5% each way, depending on the metal, plus a 0.35% fee per trade on the standard account. You see the exact price before you confirm. Card payments add the card processor's 4.5% fee; buying from a USDT or USDC balance does not."
     },
     "yield": {
       "headline": "Optional Yield Programs on Allocated Metals",
@@ -282,7 +282,7 @@
     "ownershipTitle": "Direct Beneficial Ownership",
     "ownershipDesc": "Clients retain full beneficial ownership of allocated metals at all times.",
     "pricingTitle": "Transparent Pricing",
-    "pricingDesc": "Prices follow international spot. Gold: about 0.4% above spot to buy and 0.6% below to sell; silver, platinum and palladium about 1.25–1.5% either side. A 0.35% fee per trade applies on the standard account. Card payments add the processor's 4.5% fee.",
+    "pricingDesc": "Prices follow international spot. You buy and sell about 1–1.5% either side of spot, depending on the metal, plus a 0.35% fee per trade on the standard account. Card payments add the processor's 4.5% fee.",
     "riskTitle": "Risk-First Infrastructure",
     "riskDesc": "Auxite prioritizes asset protection through custody, reconciliation, and liquidity partnerships.",
     "trustBoosterTitle": "Asset Protection First",
