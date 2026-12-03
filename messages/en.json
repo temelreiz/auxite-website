@@ -935,6 +935,12 @@
     "ctaTitle": "See the exact price before you buy",
     "ctaBody": "Open an account and check the live buy and sell price for each metal. Nothing is charged until you confirm a trade.",
     "ctaButton": "Open Auxite",
-    "disclaimer": "Precious metal prices go up and down; you may get back less than you put in. This page describes costs, not expected returns, and is not investment advice."
+    "disclaimer": "Precious metal prices go up and down; you may get back less than you put in. This page describes costs, not expected returns, and is not investment advice.",
+    "metal": {
+      "gold": "Gold",
+      "silver": "Silver",
+      "platinum": "Platinum",
+      "palladium": "Palladium"
+    }
   }
 }

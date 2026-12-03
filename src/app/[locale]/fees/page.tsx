@@ -41,7 +41,6 @@ export default async function FeesPage({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'fees' });
-  const tp = await getTranslations({ locale, namespace: 'prices' });
   const prices = await getPrices();
   const rows = METAL_KEYS.map((m) => ({ m, c: costs(prices, m) }));
   const gold = rows[0].c;
@@ -77,7 +76,7 @@ export default async function FeesPage({ params }: { params: Promise<{ locale: s
         <DataTable
           head={[t('colMetal'), t('colBuySpread'), t('colSellSpread'), t('colRoundTrip')]}
           rows={rows.map(({ m, c }) => [
-            <Link key={m} href={`/prices/${m}`} style={{ color: 'var(--aux-gold, #C6A15B)' }}>{tp(`metal.${m}`)}</Link>,
+            <Link key={m} href={`/prices/${m}`} style={{ color: 'var(--aux-gold, #C6A15B)' }}>{t(`metal.${m}`)}</Link>,
             c ? pct(c.buySpread, locale) : '—',
             c ? pct(c.sellSpread, locale) : '—',
             c ? pct(c.roundTrip, locale) : '—',

@@ -837,6 +837,12 @@
     "ctaTitle": "Den genauen Preis vor dem Kauf sehen",
     "ctaBody": "Eröffnen Sie ein Konto und prüfen Sie den Live-Kauf- und Verkaufspreis jedes Metalls. Es wird nichts berechnet, bevor Sie eine Transaktion bestätigen.",
     "ctaButton": "Auxite öffnen",
-    "disclaimer": "Edelmetallpreise steigen und fallen; Sie erhalten möglicherweise weniger zurück, als Sie eingesetzt haben. Diese Seite beschreibt Kosten, keine erwarteten Renditen, und ist keine Anlageberatung."
+    "disclaimer": "Edelmetallpreise steigen und fallen; Sie erhalten möglicherweise weniger zurück, als Sie eingesetzt haben. Diese Seite beschreibt Kosten, keine erwarteten Renditen, und ist keine Anlageberatung.",
+    "metal": {
+      "gold": "Gold",
+      "silver": "Silber",
+      "platinum": "Platin",
+      "palladium": "Palladium"
+    }
   }
 }

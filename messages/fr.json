@@ -837,6 +837,12 @@
     "ctaTitle": "Voir le prix exact avant d'acheter",
     "ctaBody": "Ouvrez un compte et consultez le prix d'achat et de vente en direct de chaque métal. Rien n'est facturé avant que vous confirmiez une transaction.",
     "ctaButton": "Ouvrir Auxite",
-    "disclaimer": "Le prix des métaux précieux monte et descend ; vous pouvez récupérer moins que votre mise. Cette page décrit des coûts, pas des rendements attendus, et ne constitue pas un conseil en investissement."
+    "disclaimer": "Le prix des métaux précieux monte et descend ; vous pouvez récupérer moins que votre mise. Cette page décrit des coûts, pas des rendements attendus, et ne constitue pas un conseil en investissement.",
+    "metal": {
+      "gold": "Or",
+      "silver": "Argent",
+      "platinum": "Platine",
+      "palladium": "Palladium"
+    }
   }
 }
