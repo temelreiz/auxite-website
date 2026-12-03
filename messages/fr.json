@@ -78,7 +78,7 @@
     },
     "execution": {
       "headline": "Prix spot, écart réduit",
-      "text": "Achat et vente proches du cours spot : environ 1 à 1,5 % dans chaque sens selon le métal, plus des frais de 0,35 % par transaction sur le compte standard. Vous voyez le prix exact avant de confirmer. Le paiement par carte ajoute les frais de 4,5 % du processeur de carte ; l'achat depuis un solde en USDT ou USDC ne les ajoute pas."
+      "text": "Achat et vente proches du cours spot : l'or environ 0,4 % au-dessus du spot à l'achat et 0,6 % en dessous à la vente, les autres métaux environ 1,25 à 1,5 % dans chaque sens, plus des frais de 0,35 % par transaction sur le compte standard. Vous voyez le prix exact avant de confirmer. Le paiement par carte ajoute les frais de 4,5 % du processeur de carte ; l'achat depuis un solde en USDT ou USDC ne les ajoute pas."
     },
     "yield": {
       "headline": "Programmes de rendement optionnels sur métaux alloués",
@@ -254,7 +254,7 @@
     "ownershipTitle": "Propriété effective directe",
     "ownershipDesc": "Les clients conservent la pleine propriété effective des métaux alloués en tout temps.",
     "pricingTitle": "Prix transparents",
-    "pricingDesc": "Les prix suivent le cours spot international. Vous achetez et vendez à environ 1 à 1,5 % du spot selon le métal, plus des frais de 0,35 % par transaction sur le compte standard. Le paiement par carte ajoute les frais de 4,5 % du processeur.",
+    "pricingDesc": "Les prix suivent le cours spot international. Or : environ 0,4 % au-dessus du spot à l'achat et 0,6 % en dessous à la vente ; argent, platine et palladium environ 1,25 à 1,5 % de chaque côté. Des frais de 0,35 % par transaction s'appliquent sur le compte standard. Le paiement par carte ajoute les frais de 4,5 % du processeur.",
     "riskTitle": "Infrastructure axée sur le risque",
     "riskDesc": "Auxite privilégie la protection des actifs par la garde, le rapprochement et les partenariats de liquidité.",
     "trustBoosterTitle": "Protection des actifs avant tout",
@@ -797,6 +797,46 @@
         "name": "Rouble russe",
         "in": "en roubles russes"
       }
-    }
+    },
+    "feesLink": "Ce que coûtent l'achat et la vente, métal par métal"
+  },
+  "fees": {
+    "metaTitle": "Frais : ce que coûtent l'achat et la vente de métal sur Auxite",
+    "metaDescription": "Coût aller-retour en direct pour l'or, l'argent, le platine et le palladium sur Auxite : écart plus 0,35 % de frais de transaction, sans frais de garde. Exemples pour 1 000 $ et 10 000 $.",
+    "breadcrumb": "Frais",
+    "badge": "Frais",
+    "title": "Ce que coûtent l'achat et la vente de métal",
+    "subtitle": "Deux coûts : l'écart entre notre prix d'achat et de vente, et des frais de 0,35 % par transaction. Pas de frais de garde ni de frais de compte. Les chiffres ci-dessous sont calculés à partir des prix en direct.",
+    "updated": "Prix au {time}",
+    "whatYouPayTitle": "Ce que vous payez",
+    "colItem": "Coût",
+    "colCost": "Montant",
+    "itemSpread": "Écart (spread)",
+    "itemSpreadValue": "La différence entre le prix d'achat et de vente, autour du spot. Chiffres en direct ci-dessous.",
+    "itemTradingFee": "Frais de transaction",
+    "itemTradingFeeValue": "{fee} sur chaque achat et chaque vente (compte standard)",
+    "itemStorage": "Garde / stockage",
+    "itemStorageValue": "Aucun. Détenir du métal ne coûte rien, quelle que soit la durée.",
+    "itemAccount": "Frais de compte ou mensuels",
+    "itemAccountValue": "Aucun",
+    "liveTitle": "Coût en direct par métal",
+    "colMetal": "Métal",
+    "colBuySpread": "Achat : au-dessus du spot",
+    "colSellSpread": "Vente : en dessous du spot",
+    "colRoundTrip": "Achat + revente, frais compris",
+    "liveNote": "Calculé à partir des prix d'achat et de vente en direct et des frais de 0,35 % du compte standard, pour un achat suivi d'une revente immédiate. L'écart peut s'élargir quand les marchés bougent vite ; le prix exact est toujours affiché avant confirmation.",
+    "exampleTitle": "Exemple : or acheté et revendu aujourd'hui",
+    "colAmount": "Vous achetez",
+    "colBack": "Vous récupérez",
+    "colCostUsd": "Coût total",
+    "exampleNote": "Aux prix du jour, sans variation du cours de l'or. Ce que vous récupérez dépend aussi du cours de l'or au moment de la vente.",
+    "holdTitle": "Détenir ne coûte rien",
+    "holdBody": "Il n'y a pas de frais de garde : le coût de l'achat et de la vente est le même que vous déteniez une semaine ou cinq ans. Les fournisseurs qui facturent des frais de garde mensuels, souvent avec un minimum mensuel, deviennent plus chers à mesure que la durée s'allonge et que le montant est petit.",
+    "notIncludedTitle": "Non inclus ci-dessus",
+    "notIncludedBody": "Le paiement par carte ajoute les frais de 4,5 % du processeur de carte ; l'achat depuis un solde en USDT ou USDC ne les ajoute pas. L'envoi de métal ou de crypto vers un portefeuille externe entraîne les frais de réseau de la blockchain, affichés avant confirmation. Votre propre banque peut facturer les virements.",
+    "ctaTitle": "Voir le prix exact avant d'acheter",
+    "ctaBody": "Ouvrez un compte et consultez le prix d'achat et de vente en direct de chaque métal. Rien n'est facturé avant que vous confirmiez une transaction.",
+    "ctaButton": "Ouvrir Auxite",
+    "disclaimer": "Le prix des métaux précieux monte et descend ; vous pouvez récupérer moins que votre mise. Cette page décrit des coûts, pas des rendements attendus, et ne constitue pas un conseil en investissement."
   }
 }

@@ -78,7 +78,7 @@
     },
     "execution": {
       "headline": "Spot Price, Small Spread",
-      "text": "Buy and sell close to spot: about 1–1.5% each way, depending on the metal, plus a 0.35% fee per trade on the standard account. You see the exact price before you confirm. Card payments add the card processor's 4.5% fee; buying from a USDT or USDC balance does not."
+      "text": "Buy and sell close to spot: gold about 0.4% above spot to buy and 0.6% below to sell, other metals about 1.25–1.5% each way, plus a 0.35% fee per trade on the standard account. You see the exact price before you confirm. Card payments add the card processor's 4.5% fee; buying from a USDT or USDC balance does not."
     },
     "yield": {
       "headline": "Optional Yield Programs on Allocated Metals",
@@ -282,7 +282,7 @@
     "ownershipTitle": "Direct Beneficial Ownership",
     "ownershipDesc": "Clients retain full beneficial ownership of allocated metals at all times.",
     "pricingTitle": "Transparent Pricing",
-    "pricingDesc": "Prices follow international spot. You buy and sell about 1–1.5% either side of spot, depending on the metal, plus a 0.35% fee per trade on the standard account. Card payments add the processor's 4.5% fee.",
+    "pricingDesc": "Prices follow international spot. Gold: about 0.4% above spot to buy and 0.6% below to sell; silver, platinum and palladium about 1.25–1.5% either side. A 0.35% fee per trade applies on the standard account. Card payments add the processor's 4.5% fee.",
     "riskTitle": "Risk-First Infrastructure",
     "riskDesc": "Auxite prioritizes asset protection through custody, reconciliation, and liquidity partnerships.",
     "trustBoosterTitle": "Asset Protection First",
@@ -895,6 +895,46 @@
         "name": "Russian ruble",
         "in": "in Russian rubles"
       }
-    }
+    },
+    "feesLink": "What buying and selling costs, metal by metal"
+  },
+  "fees": {
+    "metaTitle": "Fees: what buying and selling metal costs on Auxite",
+    "metaDescription": "Live round-trip cost for gold, silver, platinum and palladium on Auxite: spread plus a 0.35% trading fee, no storage fee. Worked examples for $1,000 and $10,000.",
+    "breadcrumb": "Fees",
+    "badge": "Fees",
+    "title": "What it costs to buy and sell metal",
+    "subtitle": "Two costs: the spread between our buy and sell price, and a 0.35% fee per trade. No storage fee and no account fee. The figures below are calculated from live prices.",
+    "updated": "Prices as of {time}",
+    "whatYouPayTitle": "What you pay",
+    "colItem": "Cost",
+    "colCost": "Amount",
+    "itemSpread": "Spread",
+    "itemSpreadValue": "The difference between the buy and sell price, quoted around spot. Live figures below.",
+    "itemTradingFee": "Trading fee",
+    "itemTradingFeeValue": "{fee} of each buy and each sell (standard account)",
+    "itemStorage": "Storage / custody",
+    "itemStorageValue": "None. Holding metal costs nothing, however long you hold it.",
+    "itemAccount": "Account or monthly fee",
+    "itemAccountValue": "None",
+    "liveTitle": "Live cost by metal",
+    "colMetal": "Metal",
+    "colBuySpread": "Buy: above spot",
+    "colSellSpread": "Sell: below spot",
+    "colRoundTrip": "Buy + sell back, with fees",
+    "liveNote": "Calculated from the live buy and sell prices and the 0.35% fee on the standard account, for buying and selling straight back. Spreads can widen when markets move fast; the exact price is always shown before you confirm.",
+    "exampleTitle": "Example: gold, bought and sold back today",
+    "colAmount": "You buy",
+    "colBack": "You get back",
+    "colCostUsd": "Total cost",
+    "exampleNote": "At today's prices, with no change in the gold price. What you get back also depends on where the gold price is when you sell.",
+    "holdTitle": "Holding costs nothing",
+    "holdBody": "There is no storage fee, so the cost of buying and selling is the same whether you hold for a week or for five years. Providers that charge a monthly storage fee, often with a monthly minimum, become more expensive the longer and the smaller you hold.",
+    "notIncludedTitle": "Not included above",
+    "notIncludedBody": "Card payments add the card processor's 4.5% fee; buying from a USDT or USDC balance does not. Sending metal or crypto to an external wallet carries the blockchain network fee, shown before you confirm. Your own bank may charge for wire transfers.",
+    "ctaTitle": "See the exact price before you buy",
+    "ctaBody": "Open an account and check the live buy and sell price for each metal. Nothing is charged until you confirm a trade.",
+    "ctaButton": "Open Auxite",
+    "disclaimer": "Precious metal prices go up and down; you may get back less than you put in. This page describes costs, not expected returns, and is not investment advice."
   }
 }

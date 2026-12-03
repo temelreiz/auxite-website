@@ -78,7 +78,7 @@
     },
     "execution": {
       "headline": "Spotpreis, kleiner Aufschlag",
-      "text": "Kauf und Verkauf nahe am Spotpreis: je nach Metall etwa 1–1,5 % pro Richtung, zuzüglich 0,35 % Gebühr pro Transaktion beim Standardkonto. Sie sehen den genauen Preis, bevor Sie bestätigen. Bei Kartenzahlung kommt die Gebühr des Kartenabwicklers von 4,5 % hinzu; beim Kauf aus einem USDT- oder USDC-Guthaben nicht."
+      "text": "Kauf und Verkauf nahe am Spotpreis: Gold etwa 0,4 % über Spot im Kauf und 0,6 % darunter im Verkauf, andere Metalle etwa 1,25–1,5 % pro Richtung, zuzüglich 0,35 % Gebühr pro Transaktion beim Standardkonto. Sie sehen den genauen Preis, bevor Sie bestätigen. Bei Kartenzahlung kommt die Gebühr des Kartenabwicklers von 4,5 % hinzu; beim Kauf aus einem USDT- oder USDC-Guthaben nicht."
     },
     "yield": {
       "headline": "Optionale Renditeprogramme auf allokierte Metalle",
@@ -254,7 +254,7 @@
     "ownershipTitle": "Direktes wirtschaftliches Eigentum",
     "ownershipDesc": "Kunden behalten jederzeit das volle wirtschaftliche Eigentum an allokierten Metallen.",
     "pricingTitle": "Transparente Preise",
-    "pricingDesc": "Die Preise folgen dem internationalen Spotpreis. Sie kaufen und verkaufen je nach Metall etwa 1–1,5 % über bzw. unter Spot, zuzüglich 0,35 % Gebühr pro Transaktion beim Standardkonto. Bei Kartenzahlung kommt die Gebühr des Abwicklers von 4,5 % hinzu.",
+    "pricingDesc": "Die Preise folgen dem internationalen Spotpreis. Gold: etwa 0,4 % über Spot im Kauf, 0,6 % darunter im Verkauf; Silber, Platin und Palladium etwa 1,25–1,5 % pro Seite. Beim Standardkonto fällt eine Gebühr von 0,35 % pro Transaktion an. Bei Kartenzahlung kommt die Gebühr des Abwicklers von 4,5 % hinzu.",
     "riskTitle": "Risikoorientierte Infrastruktur",
     "riskDesc": "Auxite priorisiert den Vermögensschutz durch Verwahrung, Abstimmung und Liquiditätspartnerschaften.",
     "trustBoosterTitle": "Vermögensschutz an erster Stelle",
@@ -797,6 +797,46 @@
         "name": "Russischer Rubel",
         "in": "in Russischen Rubel"
       }
-    }
+    },
+    "feesLink": "Was Kauf und Verkauf kosten, Metall für Metall"
+  },
+  "fees": {
+    "metaTitle": "Gebühren: Was Kauf und Verkauf von Metall bei Auxite kosten",
+    "metaDescription": "Live-Kosten für Kauf und Rückverkauf von Gold, Silber, Platin und Palladium bei Auxite: Spread plus 0,35 % Handelsgebühr, keine Lagergebühr. Beispiele für 1.000 $ und 10.000 $.",
+    "breadcrumb": "Gebühren",
+    "badge": "Gebühren",
+    "title": "Was Kauf und Verkauf von Metall kosten",
+    "subtitle": "Zwei Kosten: der Spread zwischen unserem Kauf- und Verkaufspreis und eine Gebühr von 0,35 % pro Transaktion. Keine Lagergebühr, keine Kontogebühr. Die Zahlen unten werden aus Live-Preisen berechnet.",
+    "updated": "Preise vom {time}",
+    "whatYouPayTitle": "Was Sie zahlen",
+    "colItem": "Kosten",
+    "colCost": "Höhe",
+    "itemSpread": "Spread",
+    "itemSpreadValue": "Die Differenz zwischen Kauf- und Verkaufspreis, um den Spotpreis notiert. Live-Werte unten.",
+    "itemTradingFee": "Handelsgebühr",
+    "itemTradingFeeValue": "{fee} je Kauf und je Verkauf (Standardkonto)",
+    "itemStorage": "Lagerung / Verwahrung",
+    "itemStorageValue": "Keine. Das Halten von Metall kostet nichts, egal wie lange.",
+    "itemAccount": "Konto- oder Monatsgebühr",
+    "itemAccountValue": "Keine",
+    "liveTitle": "Live-Kosten je Metall",
+    "colMetal": "Metall",
+    "colBuySpread": "Kauf: über Spot",
+    "colSellSpread": "Verkauf: unter Spot",
+    "colRoundTrip": "Kauf + Rückverkauf, mit Gebühren",
+    "liveNote": "Berechnet aus den Live-Kauf- und Verkaufspreisen und der Gebühr von 0,35 % beim Standardkonto, für Kauf und sofortigen Rückverkauf. In schnellen Märkten kann der Spread steigen; der genaue Preis wird vor der Bestätigung immer angezeigt.",
+    "exampleTitle": "Beispiel: Gold, heute gekauft und zurückverkauft",
+    "colAmount": "Sie kaufen",
+    "colBack": "Sie erhalten zurück",
+    "colCostUsd": "Gesamtkosten",
+    "exampleNote": "Zu heutigen Preisen, ohne Änderung des Goldpreises. Was Sie zurückerhalten, hängt auch vom Goldpreis beim Verkauf ab.",
+    "holdTitle": "Halten kostet nichts",
+    "holdBody": "Es gibt keine Lagergebühr, daher kosten Kauf und Verkauf gleich viel, ob Sie eine Woche oder fünf Jahre halten. Anbieter mit monatlicher Lagergebühr, oft mit Monatsminimum, werden umso teurer, je länger und je kleiner Sie halten.",
+    "notIncludedTitle": "Oben nicht enthalten",
+    "notIncludedBody": "Bei Kartenzahlung kommt die Gebühr des Kartenabwicklers von 4,5 % hinzu; beim Kauf aus einem USDT- oder USDC-Guthaben nicht. Das Senden von Metall oder Krypto an eine externe Wallet kostet die Netzwerkgebühr der Blockchain, die vor der Bestätigung angezeigt wird. Ihre eigene Bank kann Überweisungsgebühren erheben.",
+    "ctaTitle": "Den genauen Preis vor dem Kauf sehen",
+    "ctaBody": "Eröffnen Sie ein Konto und prüfen Sie den Live-Kauf- und Verkaufspreis jedes Metalls. Es wird nichts berechnet, bevor Sie eine Transaktion bestätigen.",
+    "ctaButton": "Auxite öffnen",
+    "disclaimer": "Edelmetallpreise steigen und fallen; Sie erhalten möglicherweise weniger zurück, als Sie eingesetzt haben. Diese Seite beschreibt Kosten, keine erwarteten Renditen, und ist keine Anlageberatung."
   }
 }

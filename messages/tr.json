@@ -78,7 +78,7 @@
     },
     "execution": {
       "headline": "Spot Fiyat, Düşük Fark",
-      "text": "Spota yakın alış ve satış: metale göre her yönde yaklaşık %1–1,5, standart hesapta işlem başına %0,35 ücret. Onaylamadan önce kesin fiyatı görürsünüz. Kartla ödemede kart işlemcisinin %4,5 ücreti eklenir; USDT veya USDC bakiyesiyle alımda eklenmez."
+      "text": "Spota yakın alış ve satış: altında spotun yaklaşık %0,4 üstünden alır, %0,6 altından satarsınız; diğer metallerde her yönde yaklaşık %1,25–1,5. Standart hesapta işlem başına %0,35 ücret vardır. Onaylamadan önce kesin fiyatı görürsünüz. Kartla ödemede kart işlemcisinin %4,5 ücreti eklenir; USDT veya USDC bakiyesiyle alımda eklenmez."
     },
     "yield": {
       "headline": "Tahsis Edilmiş Metallerde Opsiyonel Getiri Programları",
@@ -282,7 +282,7 @@
     "ownershipTitle": "Doğrudan İntifa Hakkı Sahipliği",
     "ownershipDesc": "Müşteriler, tahsis edilmiş metallerin tam intifa hakkını her zaman ellerinde tutar.",
     "pricingTitle": "Şeffaf Fiyat",
-    "pricingDesc": "Fiyatlar uluslararası spot fiyatı izler. Metale göre spotun yaklaşık %1–1,5 üstünden alır, altından satarsınız; standart hesapta işlem başına %0,35 ücret vardır. Kartla ödemede işlemcinin %4,5 ücreti eklenir.",
+    "pricingDesc": "Fiyatlar uluslararası spot fiyatı izler. Altın: spotun yaklaşık %0,4 üstünden alır, %0,6 altından satarsınız; gümüş, platin ve paladyumda her yönde yaklaşık %1,25–1,5. Standart hesapta işlem başına %0,35 ücret vardır. Kartla ödemede işlemcinin %4,5 ücreti eklenir.",
     "riskTitle": "Risk Öncelikli Altyapı",
     "riskDesc": "Auxite, saklama, mutabakat ve likidite ortaklıkları aracılığıyla varlık korumasına öncelik verir.",
     "trustBoosterTitle": "Öncelik: Varlık Koruması",
@@ -895,6 +895,46 @@
         "name": "Rus rublesi",
         "in": "ruble cinsinden"
       }
-    }
+    },
+    "feesLink": "Metal metal alım-satım maliyeti"
+  },
+  "fees": {
+    "metaTitle": "Ücretler: Auxite'te metal alıp satmanın maliyeti",
+    "metaDescription": "Auxite'te altın, gümüş, platin ve paladyum için canlı alım-satım maliyeti: spread artı %0,35 işlem ücreti, saklama ücreti yok. 1.000 $ ve 10.000 $ örnekleri.",
+    "breadcrumb": "Ücretler",
+    "badge": "Ücretler",
+    "title": "Metal alıp satmanın maliyeti",
+    "subtitle": "İki maliyet var: alış ve satış fiyatımız arasındaki fark (spread) ve işlem başına %0,35 ücret. Saklama ücreti ve hesap ücreti yok. Aşağıdaki rakamlar canlı fiyatlardan hesaplanır.",
+    "updated": "Fiyatlar: {time}",
+    "whatYouPayTitle": "Ne ödersiniz",
+    "colItem": "Maliyet",
+    "colCost": "Tutar",
+    "itemSpread": "Spread",
+    "itemSpreadValue": "Alış ve satış fiyatı arasındaki fark, spot etrafında. Canlı rakamlar aşağıda.",
+    "itemTradingFee": "İşlem ücreti",
+    "itemTradingFeeValue": "Her alım ve her satışta {fee} (standart hesap)",
+    "itemStorage": "Saklama",
+    "itemStorageValue": "Yok. Metali ne kadar tutarsanız tutun ücret ödemezsiniz.",
+    "itemAccount": "Hesap veya aylık ücret",
+    "itemAccountValue": "Yok",
+    "liveTitle": "Metale göre canlı maliyet",
+    "colMetal": "Metal",
+    "colBuySpread": "Alış: spotun üstü",
+    "colSellSpread": "Satış: spotun altı",
+    "colRoundTrip": "Al + geri sat, ücretlerle",
+    "liveNote": "Canlı alış ve satış fiyatları ve standart hesaptaki %0,35 ücretle, alıp hemen geri satma için hesaplanmıştır. Piyasa hızlı hareket ettiğinde spread açılabilir; kesin fiyat onaylamadan önce her zaman gösterilir.",
+    "exampleTitle": "Örnek: bugün alınıp geri satılan altın",
+    "colAmount": "Alırsınız",
+    "colBack": "Geri alırsınız",
+    "colCostUsd": "Toplam maliyet",
+    "exampleNote": "Bugünkü fiyatlarla, altın fiyatı değişmeden. Geri aldığınız tutar sattığınız andaki altın fiyatına da bağlıdır.",
+    "holdTitle": "Tutmak ücretsiz",
+    "holdBody": "Saklama ücreti olmadığı için alım-satım maliyeti bir hafta da tutsanız beş yıl da tutsanız aynıdır. Aylık saklama ücreti alan, çoğu zaman aylık asgari tutarı da olan sağlayıcılar, bakiye küçüldükçe ve süre uzadıkça pahalılaşır.",
+    "notIncludedTitle": "Yukarıya dahil olmayanlar",
+    "notIncludedBody": "Kartla ödemede kart işlemcisinin %4,5 ücreti eklenir; USDT veya USDC bakiyesiyle alımda eklenmez. Metali veya kriptoyu dış bir cüzdana göndermek blokzincir ağ ücretine tabidir ve onaydan önce gösterilir. Kendi bankanız havale ücreti alabilir.",
+    "ctaTitle": "Almadan önce kesin fiyatı görün",
+    "ctaBody": "Hesap açın ve her metal için canlı alış ve satış fiyatına bakın. İşlemi onaylayana kadar hiçbir ücret alınmaz.",
+    "ctaButton": "Auxite'i aç",
+    "disclaimer": "Değerli metal fiyatları iner ve çıkar; yatırdığınızdan azını geri alabilirsiniz. Bu sayfa maliyetleri anlatır, beklenen getiriyi değil; yatırım tavsiyesi değildir."
   }
 }
