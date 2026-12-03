@@ -23,6 +23,7 @@ const mediumPriorityPages = [
   '/yield',
   '/trust-center',
   '/vaults',
+  '/fees',
   '/whitepaper',
   '/blog',
 ];

@@ -53,7 +53,10 @@ export default async function PricesHubPage({ params }: { params: Promise<{ loca
         />
       </Card>
 
-      <p style={{ fontSize: 13, color: 'var(--text-muted)', margin: '0 0 24px' }}>{t('spreadNote')}</p>
+      <p style={{ fontSize: 13, color: 'var(--text-muted)', margin: '0 0 24px' }}>
+        {t('spreadNote')}{' '}
+        <Link href="/fees" style={{ color: 'var(--aux-gold, #C6A15B)' }}>{t('feesLink')}</Link>
+      </p>
 
       <Cta
         title={t('ctaTitle')}
