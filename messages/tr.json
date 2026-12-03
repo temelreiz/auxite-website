@@ -935,6 +935,12 @@
     "ctaTitle": "Almadan önce kesin fiyatı görün",
     "ctaBody": "Hesap açın ve her metal için canlı alış ve satış fiyatına bakın. İşlemi onaylayana kadar hiçbir ücret alınmaz.",
     "ctaButton": "Auxite'i aç",
-    "disclaimer": "Değerli metal fiyatları iner ve çıkar; yatırdığınızdan azını geri alabilirsiniz. Bu sayfa maliyetleri anlatır, beklenen getiriyi değil; yatırım tavsiyesi değildir."
+    "disclaimer": "Değerli metal fiyatları iner ve çıkar; yatırdığınızdan azını geri alabilirsiniz. Bu sayfa maliyetleri anlatır, beklenen getiriyi değil; yatırım tavsiyesi değildir.",
+    "metal": {
+      "gold": "Altın",
+      "silver": "Gümüş",
+      "platinum": "Platin",
+      "palladium": "Paladyum"
+    }
   }
 }
