@@ -941,6 +941,23 @@
       "silver": "Silver",
       "platinum": "Platinum",
       "palladium": "Palladium"
-    }
+    },
+    "compareTitle": "How this compares: gold, held for a year",
+    "compareIntro": "Total cost of buying gold, holding it for a year and selling it back, at each provider's published retail rates. No change in the gold price is assumed.",
+    "colProvider": "Provider",
+    "colTrade": "Buy + sell",
+    "colStorage": "Storage",
+    "colYearCost": "{amount} for 1 year",
+    "rowAuxiteApp": "Auxite, in the app",
+    "rowAuxiteWallet": "Auxite, to your own wallet (spot ±0.25%)",
+    "storageNone": "None",
+    "storageOwnWallet": "None (metal is in your own wallet)",
+    "plusNetworkFee": "{cost} + network fee",
+    "storageGlint": "{pct} a month, min £{min}/month",
+    "plusGbp": "{cost} + £{gbp}",
+    "bvTrade": "{pct} commission + order-board spread",
+    "storageBv": "{pct} a year, min {min}/month",
+    "plusSpread": "{cost} + spread",
+    "compareNote": "Competitor rates are taken from their own fee pages (linked), checked {date}, for gold and a private account at the lowest volume tier; they can change. BullionVault's order-board spread varies and is not included. Glint's vault minimum is charged in pounds. \"To your own wallet\" buys whole grams on the Base network at spot +0.25% and sells metal you send back at spot −0.25%, on weekdays while the metals market is open, within daily limits; the blockchain network fee is shown before you confirm."
   }
 }
