@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next';
 import { listAllPostParams, BLOG_LOCALES, listAllSlugs } from '@/lib/blog';
-import { indexablePaths, PILOT_LOCALE_LIST } from '@/lib/prices';
+import { indexablePaths } from '@/lib/prices';
 
 const primaryLocales = ['en', 'tr'];
 const secondaryLocales = ['de', 'fr', 'ar', 'ru'];
@@ -89,11 +89,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Gram price pages: only the indexable pilot set (src/lib/prices.ts). The
   // rest render with noindex and stay out of the sitemap until the pilot
   // shows search demand.
-  for (const path of indexablePaths()) {
+  for (const { path, locales } of indexablePaths()) {
     const languages: Record<string, string> = {};
-    for (const l of PILOT_LOCALE_LIST) languages[l] = `${baseUrl}/${l}${path}`;
+    for (const l of locales) languages[l] = `${baseUrl}/${l}${path}`;
     languages['x-default'] = `${baseUrl}/en${path}`;
-    for (const locale of PILOT_LOCALE_LIST) {
+    for (const locale of locales) {
       sitemapEntries.push({
         url: `${baseUrl}/${locale}${path}`,
         lastModified: new Date(),
