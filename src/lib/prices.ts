@@ -34,18 +34,27 @@ const PILOT_LOCALES = new Set(['en', 'ar', 'ru']);
 const PILOT_METALS = new Set<MetalKey>(['platinum', 'palladium']);
 const PILOT_CURRENCIES = new Set<CurrencyKey>(['aed', 'sar', 'rub', 'eur']);
 
+// Gulf gold/silver (2026-12-06): "gold rate dubai today" ~1M/mo, "سعر الذهب اليوم"
+// ~368K/mo in the UAE (DataForSEO). Opened in English and Arabic only.
+const GULF_LOCALES = new Set(['en', 'ar']);
+const GULF_METALS = new Set<MetalKey>(['gold', 'silver']);
+const GULF_CURRENCIES = new Set<CurrencyKey>(['aed', 'sar']);
+
 /** Hub (no metal), metal hub (metal only) or spoke (metal + currency). */
 export function isIndexable(locale: string, metal?: MetalKey, currency?: CurrencyKey): boolean {
   if (!PILOT_LOCALES.has(locale)) return false;
   if (!metal) return true;
   if (!currency) return true;
-  return PILOT_METALS.has(metal) && PILOT_CURRENCIES.has(currency);
+  if (PILOT_METALS.has(metal) && PILOT_CURRENCIES.has(currency)) return true;
+  return GULF_LOCALES.has(locale) && GULF_METALS.has(metal) && GULF_CURRENCIES.has(currency);
 }
 
-/** Every indexable path (without locale) for the sitemap. */
-export function indexablePaths(): string[] {
-  const out = ['/prices', ...METAL_KEYS.map((m) => `/prices/${m}`)];
-  for (const m of PILOT_METALS) for (const c of PILOT_CURRENCIES) out.push(`/prices/${m}/${c}`);
+/** Every indexable path (without locale) with the locales it is indexable in, for the sitemap. */
+export function indexablePaths(): Array<{ path: string; locales: string[] }> {
+  const all = [...PILOT_LOCALES];
+  const out = ['/prices', ...METAL_KEYS.map((m) => `/prices/${m}`)].map((path) => ({ path, locales: all }));
+  for (const m of PILOT_METALS) for (const c of PILOT_CURRENCIES) out.push({ path: `/prices/${m}/${c}`, locales: all });
+  for (const m of GULF_METALS) for (const c of GULF_CURRENCIES) out.push({ path: `/prices/${m}/${c}`, locales: [...GULF_LOCALES] });
   return out;
 }
 export const PILOT_LOCALE_LIST = [...PILOT_LOCALES];
