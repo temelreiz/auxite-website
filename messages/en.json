@@ -818,9 +818,9 @@
     "hubSubtitle": "Live spot prices for gold, silver, platinum and palladium in six currencies, and the price you pay on Auxite.",
     "hubMetaTitle": "Gold, silver, platinum and palladium price per gram today",
     "hubMetaDescription": "Live price per gram of gold, silver, platinum and palladium in USD, EUR, TRY, AED, SAR and RUB. Buy from 1 gram on Auxite.",
-    "metalTitle": "{priceOf} per gram today",
+    "metalTitle": "{priceOf} today, per gram",
     "metalSubtitle": "Spot price per gram, ounce and kilogram in six currencies, and Auxite's buy and sell price.",
-    "metalMetaTitle": "{priceOf} per gram today, live",
+    "metalMetaTitle": "{priceOf} today: per gram and ounce, 30-day chart",
     "metalMetaDescription": "{priceOf} per gram in USD, EUR, TRY, AED, SAR and RUB, updated every few minutes. Buy from 1 gram on Auxite.",
     "spokeTitle": "{priceOf} per gram {currencyIn}",
     "spokeMetaTitle": "{priceOf} per gram {currencyIn} today",
@@ -896,7 +896,25 @@
         "in": "in Russian rubles"
       }
     },
-    "feesLink": "What buying and selling costs, metal by metal"
+    "feesLink": "What buying and selling costs, metal by metal",
+    "local": {
+      "gold_aed": {
+        "title": "Gold rate today in the UAE, per gram in dirhams",
+        "metaTitle": "Gold rate today in UAE (Dubai): AED per gram, 24K to 18K"
+      },
+      "gold_sar": {
+        "title": "Gold rate today in Saudi Arabia, per gram in riyals",
+        "metaTitle": "Gold rate today in Saudi Arabia: SAR per gram, 24K to 18K"
+      },
+      "silver_aed": {
+        "title": "Silver rate today in the UAE, per gram in dirhams",
+        "metaTitle": "Silver rate today in UAE (Dubai): AED per gram"
+      },
+      "silver_sar": {
+        "title": "Silver rate today in Saudi Arabia, per gram in riyals",
+        "metaTitle": "Silver rate today in Saudi Arabia: SAR per gram"
+      }
+    }
   },
   "fees": {
     "metaTitle": "Fees: what buying and selling metal costs on Auxite",

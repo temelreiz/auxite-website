@@ -24,10 +24,11 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const prices = await getPrices();
   const vars = { priceOf: t(`metal.${metal}`), currencyIn: t(`currency.${currency}.in`), code: currency.toUpperCase() };
   const price = formatMoney(convert(prices?.metals[metal].spotUsdPerGram, currency, prices), currency, locale);
+  const local = `local.${metal}_${currency}`;
   return priceMetadata({
     locale,
     path: `/prices/${metal}/${currency}`,
-    title: t('spokeMetaTitle', vars),
+    title: t.has(`${local}.metaTitle`) ? t(`${local}.metaTitle`) : t('spokeMetaTitle', vars),
     description: t('spokeMetaDescription', { ...vars, price: price ?? '—' }),
     indexable: isIndexable(locale, metal, currency),
   });
@@ -70,7 +71,7 @@ export default async function MetalCurrencyPricePage({ params }: { params: Promi
       <div style={{ marginBottom: 28 }}>
         <span className="badge badge-gold" style={{ marginBottom: 16, display: 'inline-flex' }}>{t('badge')}</span>
         <h1 style={{ fontFamily: "'Inter', sans-serif", fontSize: 36, fontWeight: 700, color: 'var(--text-primary)', margin: '12px 0 12px', lineHeight: 1.15 }}>
-          {t('spokeTitle', vars)}
+          {t.has(`local.${metal}_${currency}.title`) ? t(`local.${metal}_${currency}.title`) : t('spokeTitle', vars)}
         </h1>
         <p className="font-mono text-gold-gradient" style={{ fontSize: 40, fontWeight: 700, margin: '0 0 6px' }}>
           {spotLocal !== null ? formatMoney(spotLocal, currency, locale) : t('unavailable')}
