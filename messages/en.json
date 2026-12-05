@@ -913,6 +913,22 @@
       "silver_sar": {
         "title": "Silver rate today in Saudi Arabia, per gram in riyals",
         "metaTitle": "Silver rate today in Saudi Arabia: SAR per gram"
+      },
+      "platinum_aed": {
+        "title": "Platinum rate today in the UAE, per gram in dirhams",
+        "metaTitle": "Platinum rate today in UAE (Dubai): AED per gram"
+      },
+      "platinum_sar": {
+        "title": "Platinum rate today in Saudi Arabia, per gram in riyals",
+        "metaTitle": "Platinum rate today in Saudi Arabia: SAR per gram"
+      },
+      "palladium_aed": {
+        "title": "Palladium rate today in the UAE, per gram in dirhams",
+        "metaTitle": "Palladium rate today in UAE (Dubai): AED per gram"
+      },
+      "palladium_sar": {
+        "title": "Palladium rate today in Saudi Arabia, per gram in riyals",
+        "metaTitle": "Palladium rate today in Saudi Arabia: SAR per gram"
       }
     }
   },
