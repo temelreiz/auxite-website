@@ -42,6 +42,16 @@ const nextConfig: NextConfig = {
         permanent: false,
       },
       {
+        source: '/rewards',
+        destination: 'https://vault.auxite.io/rewards',
+        permanent: false,
+      },
+      {
+        source: '/:locale(en|tr|de|fr|ar|ru)/rewards',
+        destination: 'https://vault.auxite.io/rewards',
+        permanent: false,
+      },
+      {
         source: '/stake',
         destination: '/en/yield',
         permanent: true,
