@@ -941,6 +941,23 @@
       "silver": "Gümüş",
       "platinum": "Platin",
       "palladium": "Paladyum"
-    }
+    },
+    "compareTitle": "Karşılaştırma: altın, bir yıl tutulursa",
+    "compareIntro": "Altını alıp bir yıl tutmanın ve geri satmanın toplam maliyeti, her sağlayıcının yayımladığı bireysel ücretlerle. Altın fiyatının değişmediği varsayılır.",
+    "colProvider": "Sağlayıcı",
+    "colTrade": "Alış + satış",
+    "colStorage": "Saklama",
+    "colYearCost": "{amount}, 1 yıl",
+    "rowAuxiteApp": "Auxite, uygulama içinde",
+    "rowAuxiteWallet": "Auxite, kendi cüzdanına (spot ±%0,25)",
+    "storageNone": "Yok",
+    "storageOwnWallet": "Yok (metal kendi cüzdanınızda)",
+    "plusNetworkFee": "{cost} + ağ ücreti",
+    "storageGlint": "Aylık {pct}, en az ayda £{min}",
+    "plusGbp": "{cost} + £{gbp}",
+    "bvTrade": "{pct} komisyon + emir defteri farkı",
+    "storageBv": "Yıllık {pct}, en az ayda {min}",
+    "plusSpread": "{cost} + fiyat farkı",
+    "compareNote": "Rakip ücretleri kendi ücret sayfalarından (bağlantılı) {date} tarihinde alındı; altın, bireysel hesap ve en düşük hacim kademesi içindir, değişebilir. BullionVault'un emir defteri farkı değişkendir ve dahil değildir. Glint'in kasa ücreti alt sınırı sterlin olarak alınır. \"Kendi cüzdanına\" seçeneği Base ağında tam gram metali spot +%0,25'ten alır, geri gönderdiğiniz metali spot −%0,25'ten satar; hafta içi, metal piyasası açıkken ve günlük limitler dahilinde. Blokzincir ağ ücreti onaydan önce gösterilir."
   }
 }

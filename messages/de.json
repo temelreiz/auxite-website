@@ -843,6 +843,23 @@
       "silver": "Silber",
       "platinum": "Platin",
       "palladium": "Palladium"
-    }
+    },
+    "compareTitle": "Im Vergleich: Gold, ein Jahr gehalten",
+    "compareIntro": "Gesamtkosten für Kauf, ein Jahr Halten und Rückverkauf von Gold zu den veröffentlichten Privatkundenkonditionen der Anbieter. Unveränderter Goldpreis angenommen.",
+    "colProvider": "Anbieter",
+    "colTrade": "Kauf + Verkauf",
+    "colStorage": "Verwahrung",
+    "colYearCost": "{amount} für 1 Jahr",
+    "rowAuxiteApp": "Auxite, in der App",
+    "rowAuxiteWallet": "Auxite, in Ihre eigene Wallet (Spot ±0,25 %)",
+    "storageNone": "Keine",
+    "storageOwnWallet": "Keine (Metall in Ihrer eigenen Wallet)",
+    "plusNetworkFee": "{cost} + Netzwerkgebühr",
+    "storageGlint": "{pct} pro Monat, mind. £{min}/Monat",
+    "plusGbp": "{cost} + £{gbp}",
+    "bvTrade": "{pct} Provision + Orderbuch-Spread",
+    "storageBv": "{pct} pro Jahr, mind. {min}/Monat",
+    "plusSpread": "{cost} + Spread",
+    "compareNote": "Konditionen der Wettbewerber aus deren Gebührenseiten (verlinkt), geprüft am {date}, für Gold, Privatkonto, niedrigste Volumenstufe; Änderungen möglich. Der Orderbuch-Spread von BullionVault schwankt und ist nicht enthalten. Glints Mindestgebühr wird in Pfund berechnet. „In Ihre eigene Wallet“ kauft ganze Gramm im Base-Netzwerk zu Spot +0,25 % und verkauft zurückgesendetes Metall zu Spot −0,25 %, werktags bei geöffnetem Metallmarkt, innerhalb von Tageslimits; die Netzwerkgebühr wird vor der Bestätigung angezeigt."
   }
 }
