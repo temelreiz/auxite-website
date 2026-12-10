@@ -843,6 +843,23 @@
       "silver": "Argent",
       "platinum": "Platine",
       "palladium": "Palladium"
-    }
+    },
+    "compareTitle": "Comparaison : or, conservé un an",
+    "compareIntro": "Coût total pour acheter de l'or, le conserver un an et le revendre, aux tarifs particuliers publiés par chaque prestataire. Prix de l'or supposé inchangé.",
+    "colProvider": "Prestataire",
+    "colTrade": "Achat + vente",
+    "colStorage": "Garde",
+    "colYearCost": "{amount} sur 1 an",
+    "rowAuxiteApp": "Auxite, dans l'application",
+    "rowAuxiteWallet": "Auxite, vers votre propre wallet (spot ±0,25 %)",
+    "storageNone": "Aucun",
+    "storageOwnWallet": "Aucun (le métal est dans votre wallet)",
+    "plusNetworkFee": "{cost} + frais de réseau",
+    "storageGlint": "{pct} par mois, min. {min} £/mois",
+    "plusGbp": "{cost} + {gbp} £",
+    "bvTrade": "{pct} de commission + écart du carnet d'ordres",
+    "storageBv": "{pct} par an, min. {min}/mois",
+    "plusSpread": "{cost} + écart",
+    "compareNote": "Tarifs des concurrents relevés sur leurs pages de frais (liens), vérifiés le {date}, pour l'or, compte particulier, palier de volume le plus bas ; ils peuvent changer. L'écart du carnet d'ordres de BullionVault varie et n'est pas inclus. Le minimum de Glint est facturé en livres. « Vers votre propre wallet » achète des grammes entiers sur le réseau Base au spot +0,25 % et revend le métal renvoyé au spot −0,25 %, en semaine, marché ouvert, dans des limites quotidiennes ; les frais de réseau sont affichés avant confirmation."
   }
 }
