@@ -7,6 +7,13 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        // v2.0 described AUXR as hedged 1:1 through a regulated broker; the
+        // current whitepaper (v2.2) states the real backing and hedging status.
+        source: '/documents/AUXR_Whitepaper_v2.0.pdf',
+        destination: 'https://vault.auxite.io/AUXR_Whitepaper.pdf',
+        permanent: false,
+      },
+      {
         source: '/',
         destination: '/en',
         permanent: true,

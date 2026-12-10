@@ -65,20 +65,22 @@
   <tr><td>Contract deployed</td><td>3 June 2026 (block 46,868,725)</td></tr>
   <tr><td>Mint authority</td><td class="mono">Gnosis Safe multisig<br>0xEdC9163c5f8A2a76BD1CdDa6BAA4Eb576B481070</td></tr>
   <tr><td>Issuer</td><td>Aurum Ledger Limited (Hong Kong)</td></tr>
-  <tr><td>Underlying basket</td><td>55% gold · 30% silver · 10% platinum · 5% palladium (USD-value weights)</td></tr>
+  <tr><td>Underlying basket</td><td>Fixed grams per AUXR: 0.3793 g gold · 13.2743 g silver · 0.1667 g platinum · 0.1111 g palladium (launch weights 55% · 30% · 10% · 5% by USD value; weights drift with prices)</td></tr>
 </table>
 </div>
 
 <h2>Emission model</h2>
 <p>
-  AUXR is minted against reserve rather than pre-allocated. Tokens are issued as hedged
-  basket exposure is added to the reserve; there is no pre-mined pool released on a
-  schedule, and no inflation or emission rate.
+  AUXR is minted when the issuer issues tokens and burned on redemption; there is no
+  pre-mined pool released on a schedule, and no inflation or emission rate. AUXR tracks the
+  NAV of a fixed four-metal basket and settles in cash. It is not backed by allocated metal
+  and gives no claim on specific bars. Backing and hedging status is described in section 3.2
+  of the current whitepaper; no hedge statement has been independently verified.
 </p>
 <p>
   <code>MAX_SUPPLY</code> is fixed in the contract at 1,000,000,000 AUXR. This is a hard
   ceiling enforced on-chain, not a planned issuance target — actual supply reflects
-  reserve size and stands at 26,211 AUXR.
+  issuance and redemptions; it stood at 26,211 AUXR at the snapshot below (see live figures in References).
 </p>
 
 <h2>Supply</h2>
@@ -161,9 +163,10 @@
 <h2>References</h2>
 <div class="scroll">
 <table>
-  <tr><td>Whitepaper</td><td><a href="/documents/AUXR_Whitepaper_v2.0.pdf">AUXR Whitepaper v2.0</a></td></tr>
+  <tr><td>Whitepaper</td><td><a href="https://vault.auxite.io/AUXR_Whitepaper.pdf">AUXR Whitepaper (current)</a></td></tr>
   <tr><td>Block explorer</td><td><a href="https://basescan.org/token/0xB145B8e9C02193d55454f534f917Cabe704FA042">BaseScan — AUXR</a></td></tr>
-  <tr><td>Market</td><td>BitMart — AUXR/USDT</td></tr>
+  <tr><td>Markets</td><td>AUXR/USDT on LBank, Toobit, Pionex and Hotcoin · AUXR/USDC on Aerodrome (Base)</td></tr>
+  <tr><td>Live supply and reserves</td><td><a href="https://vault.auxite.io/proof-of-reserves">vault.auxite.io/proof-of-reserves</a></td></tr>
 </table>
 </div>
 
