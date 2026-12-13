@@ -24,7 +24,7 @@ Below is the comparison we wish someone had handed us when we started building A
 - **PAXG** is the most regulated and the most liquid on centralised exchanges, but it's gold-only and the on-chain footprint is Ethereum mainnet — fees and finality reflect that.
 - **XAUT** is operationally similar to PAXG with a larger but less independent custody story; redemption is theoretical for most retail holders.
 - **KAU** lives inside the Kinesis Monetary System ecosystem and pays a yield from network fees, but only inside that ecosystem; portability is limited.
-- **AUXG** (and its siblings AUXS, AUXPT, AUXPD) covers all four monetary metals, settles on Base for low fees, and pairs each issuance with a daily NAV feed on rwa.xyz and on-chain supply you can check against vault records.
+- **AUXG** (and its siblings AUXS, AUXPT, AUXPD) covers all four monetary metals, settles on Base for low fees (and since December 2026 is also on BNB Chain and Ethereum), and pairs each issuance with a daily NAV feed on rwa.xyz and on-chain supply you can check against vault records.
 
 The rest of this post is the long version.
 
@@ -49,7 +49,7 @@ Anything missing one of these is a gold-flavoured IOU, not allocated metal.
 | Vault location | Insured bank vault | London (Brink's) | Switzerland | Switzerland, UK, US |
 | Custody model | Allocated, segregated, bankruptcy-remote | Allocated, bankruptcy-remote | Allocated, segregated | Allocated, segregated |
 | Attestation | No third-party attestation yet; on-chain supply reconciled with vault records | WithumSmith+Brown (monthly) | BDO (semiannual) | Bureau Veritas / inventory audits |
-| Settlement chain | Base (L2) | Ethereum L1 | Ethereum L1, Tron | Kinesis Blockchain (Stellar fork) |
+| Settlement chain | Base (L2); also BNB Chain and Ethereum since Dec 2026 | Ethereum L1 | Ethereum L1, Tron | Kinesis Blockchain (Stellar fork) |
 | Transaction cost (typical) | ~$0.01 | $2–$20 (gas-dependent) | $2–$20 ETH / ~$1 Tron | <$0.01 internal |
 | Issuance fee | Spread over spot, shown before each trade | 0.02% creation / 1.49% buy via Paxos | None disclosed; built into spread | 0.22% mint, 0.45% transfer |
 | Redemption to physical | Courier, pickup or vault transfer: 100 g+ (silver 31 kg+), 5–25 business days; cash with no minimum | 430-oz London Good Delivery bars only | 1 kg bars, 4–7 day notice | 1g+ via Kinesis Direct |
@@ -88,7 +88,7 @@ We'll be direct about our own gaps because nothing here is closer to magic than 
 What we believe we do better:
 
 - **All four monetary metals on one rail.** AUXG, AUXS, AUXPT, AUXPD share custody, settlement, and reporting. Reallocating between gold and silver is a single on-chain transaction, not a sell-buy round trip.
-- **Base, not Ethereum L1.** A real transfer costs about a cent, so the token is usable, not just holdable.
+- **Base as the home chain.** A real transfer on Base costs about a cent, so the token is usable, not just holdable. Since December 2026 the same tokens are also on BNB Chain and Ethereum.
 - **Daily NAV published to rwa.xyz**, with the yield rate sourced from our public lease-rates endpoint.
 - **Optional structured yield**, 90 / 180 / 365 day leases, opt-in, not on by default. Holdings are not lent unless the holder explicitly enters a lease.
 

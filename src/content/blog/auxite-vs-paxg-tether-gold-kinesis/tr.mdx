@@ -24,7 +24,7 @@ Aşağıdaki karşılaştırma, Auxite'ı kurmaya başladığımızda birinin bi
 - **PAXG** en regüle ve merkezi borsalarda en likit olanı, ama sadece altın ve on-chain ayağı Ethereum mainnet — ücretler ve finality bunu yansıtıyor.
 - **XAUT** operasyonel olarak PAXG'ye benziyor, daha büyük ama daha az bağımsız bir custody hikayesi var; geri alım çoğu perakende sahibi için teorik.
 - **KAU** Kinesis Monetary System ekosistemi içinde yaşıyor ve ağ ücretlerinden bir verim ödüyor — ama sadece o ekosistemde; taşınabilirliği sınırlı.
-- **AUXG** (ve kardeşleri AUXS, AUXPT, AUXPD) dört parasal metalin tamamını kapsıyor, düşük ücretler için Base üzerinde settle oluyor ve her ihracı rwa.xyz'deki günlük NAV beslemesi ve kasa kayıtlarıyla karşılaştırılabilen zincir üstü arzla eşleştiriyor.
+- **AUXG** (ve kardeşleri AUXS, AUXPT, AUXPD) dört parasal metalin tamamını kapsıyor, düşük ücretler için Base üzerinde settle oluyor (Aralık 2026'dan beri BNB Chain ve Ethereum'da da var) ve her ihracı rwa.xyz'deki günlük NAV beslemesi ve kasa kayıtlarıyla karşılaştırılabilen zincir üstü arzla eşleştiriyor.
 
 Bu yazının kalanı uzun versiyonu.
 
@@ -49,7 +49,7 @@ Bunlardan birini eksik olan şey, altın aromalı bir IOU'dur — allocated meta
 | Vault lokasyonu | Sigortalı banka kasası | Londra (Brink's) | İsviçre | İsviçre, İngiltere, ABD |
 | Saklama modeli | Tahsisli, ayrılmış, iflastan korunmuş | Tahsisli, iflastan korunmuş | Tahsisli, ayrılmış | Tahsisli, ayrılmış |
 | Attestation | Henüz üçüncü taraf attestation yok; zincir üstü arz kasa kayıtlarıyla mutabık | WithumSmith+Brown (aylık) | BDO (altı aylık) | Bureau Veritas / envanter denetimleri |
-| Settlement zinciri | Base (L2) | Ethereum L1 | Ethereum L1, Tron | Kinesis Blockchain (Stellar fork) |
+| Settlement zinciri | Base (L2); Aralık 2026'dan beri BNB Chain ve Ethereum da | Ethereum L1 | Ethereum L1, Tron | Kinesis Blockchain (Stellar fork) |
 | Tipik işlem maliyeti | ~$0.01 | $2–$20 (gas'a bağlı) | $2–$20 ETH / ~$1 Tron | <$0.01 dahili |
 | İhraç ücreti | Spot üzeri spread, her işlemden önce gösterilir | %0.02 yaratım / Paxos'tan satın alımda %1.49 | Açıklanmamış; spread'e gömülü | %0.22 mint, %0.45 transfer |
 | Fiziksel geri alım | Kurye, teslim alma veya kasa transferi: 100 g+ (gümüş 31 kg+), 5–25 iş günü; nakitte alt sınır yok | Yalnızca 430 oz Londra Good Delivery külçeler | 1 kg külçeler, 4–7 gün ihbar | Kinesis Direct ile 1g+ |
@@ -88,7 +88,7 @@ Kendi açıklarımız konusunda doğrudan olacağız çünkü buradaki hiçbir �
 Daha iyi yaptığımıza inandığımız şey:
 
 - **Dört parasal metalin tamamı tek bir rayda.** AUXG, AUXS, AUXPT, AUXPD custody, settlement ve raporlamayı paylaşıyor. Altın ile gümüş arasında yeniden allokasyon tek bir on-chain işlem; sat-al gidiş-dönüşü değil.
-- **Base, Ethereum L1 değil.** Gerçek bir transfer yaklaşık bir sent — yani token kullanılabilir, sadece tutulabilir değil.
+- **Ana zincir Base.** Base'de gerçek bir transfer yaklaşık bir sent — yani token kullanılabilir, sadece tutulabilir değil. Aralık 2026'dan beri aynı tokenlar BNB Chain ve Ethereum'da da var.
 - **Günlük NAV rwa.xyz'de yayımlanıyor**, verim oranı kamuya açık lease-rates endpoint'imizden çekiliyor.
 - **Opsiyonel yapılandırılmış verim**, 90 / 180 / 365 gün lease'ler, opt-in — varsayılan olarak açık değil. Sahibi açıkça bir lease'e girmedikçe holding'ler ödünç verilmez.
 
