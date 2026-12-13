@@ -17,10 +17,10 @@ const metalData: Record<string, {
   color: string;
   network: string;
 }> = {
-  auxg: { symbol: 'AUXG', nameKey: 'gold', icon: '/auxg_icon.png', color: 'var(--metal-gold)', network: 'Base' },
-  auxs: { symbol: 'AUXS', nameKey: 'silver', icon: '/auxs_icon.png', color: 'var(--metal-silver)', network: 'Base' },
-  auxpt: { symbol: 'AUXPT', nameKey: 'platinum', icon: '/auxpt_icon.png', color: 'var(--metal-platinum)', network: 'Base' },
-  auxpd: { symbol: 'AUXPD', nameKey: 'palladium', icon: '/auxpd_icon.png', color: 'var(--metal-palladium)', network: 'Base' },
+  auxg: { symbol: 'AUXG', nameKey: 'gold', icon: '/auxg_icon.png', color: 'var(--metal-gold)', network: 'Base, BNB Chain, Ethereum' },
+  auxs: { symbol: 'AUXS', nameKey: 'silver', icon: '/auxs_icon.png', color: 'var(--metal-silver)', network: 'Base, BNB Chain, Ethereum' },
+  auxpt: { symbol: 'AUXPT', nameKey: 'platinum', icon: '/auxpt_icon.png', color: 'var(--metal-platinum)', network: 'Base, BNB Chain, Ethereum' },
+  auxpd: { symbol: 'AUXPD', nameKey: 'palladium', icon: '/auxpd_icon.png', color: 'var(--metal-palladium)', network: 'Base, BNB Chain, Ethereum' },
 };
 
 export async function generateMetadata(
