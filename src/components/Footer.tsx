@@ -236,17 +236,20 @@ export default function Footer() {
               margin: 0,
               letterSpacing: '-0.01em'
             }}>
-              Operated by <span style={{ color: 'var(--aux-gold)' }}>Aurum Ledger Ltd</span>
+              Operated by <span style={{ color: 'var(--aux-gold)' }}>Aurum Ledger Limited</span>
             </p>
             <p style={{
               color: 'var(--text-muted)',
               fontSize: '14px',
-              margin: 0
+              margin: 0,
+              textAlign: 'center',
+              lineHeight: 1.6
             }}>
-              Hong Kong
+              Company No. 79809097<br />
+              Unit 1411, 14/F, Cosco Tower, 183 Queen&apos;s Road Central, Sheung Wan, Hong Kong
             </p>
             <a
-              href="mailto:contact@aurumledger.com"
+              href="mailto:contact@aurumledger.io"
               style={{
                 color: 'var(--aux-gold)',
                 fontSize: '14px',
@@ -259,7 +262,7 @@ export default function Footer() {
               <svg style={{ width: '14px', height: '14px' }} fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
               </svg>
-              contact@aurumledger.com
+              contact@aurumledger.io
             </a>
             <p style={{
               color: 'var(--text-muted)',

@@ -407,7 +407,7 @@ export default async function StakingPage() {
               fontWeight: 500,
               margin: '0 0 8px 0',
             }}>
-              Operated by <span style={{ color: 'var(--aux-gold)' }}>Aurum Ledger Ltd</span>
+              Operated by <span style={{ color: 'var(--aux-gold)' }}>Aurum Ledger Limited</span>
             </p>
             <p style={{
               color: 'var(--text-muted)',
