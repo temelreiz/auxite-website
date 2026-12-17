@@ -2,7 +2,7 @@ import { Link } from '@/i18n/routing';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Image from 'next/image';
 import { pageMetadata } from '@/i18n/metadata';
-import { getReserveSnapshot, RESERVES_FEED_URL } from '@/lib/reserves';
+import { getTokenSupply, SUPPLY_FEED_URL } from '@/lib/reserves';
 import type { Metadata } from 'next';
 
 export const revalidate = 300;
@@ -12,61 +12,24 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return pageMetadata('reserveVerification', locale);
 }
 
-function getCoverageStatus(ratio: number | null, t: any) {
-  if (ratio === null) {
-    return { class: 'coverage-initializing', badge: 'badge-info', text: t('statusUnavailable'), message: t('messageUnavailable') };
-  }
-  if (ratio >= 1.00) {
-    return { class: 'coverage-success', badge: 'badge-success', text: t('statusFullyBacked'), message: t('messageFullyBacked') };
-  }
-  if (ratio >= 0.995) {
-    return { class: 'coverage-warning', badge: 'badge-warning', text: t('statusSettlementPending'), message: t('messageSettlementPending') };
-  }
-  return { class: 'coverage-danger', badge: 'badge-danger', text: t('statusCoverageAlert'), message: t('messageCoverageAlert') };
-}
-
 export default async function ReserveVerificationPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations('reserveVerification');
 
-  const snapshot = await getReserveSnapshot();
+  const supply = await getTokenSupply();
   const grams = new Intl.NumberFormat(locale, { maximumFractionDigits: 0 });
-  // Floor, never round: 99.996% must not be shown as 100.00%.
-  const decimal = new Intl.NumberFormat(locale, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  const floor2 = (n: number) => decimal.format(Math.floor(n * 100 + 1e-9) / 100);
 
   const metals = [
     { symbol: 'AUXG', name: t('gold'), color: 'var(--metal-gold)', icon: '/auxg_icon.png' },
     { symbol: 'AUXS', name: t('silver'), color: 'var(--metal-silver)', icon: '/auxs_icon.png' },
     { symbol: 'AUXPT', name: t('platinum'), color: 'var(--metal-platinum)', icon: '/auxpt_icon.png' },
     { symbol: 'AUXPD', name: t('palladium'), color: 'var(--metal-palladium)', icon: '/auxpd_icon.png' },
-  ].map((metal) => {
-    const figure = snapshot?.metals[metal.symbol];
-    return {
-      ...metal,
-      supply: figure ? grams.format(figure.supplyGrams) : null,
-      allocated: figure ? grams.format(figure.vaultedGrams) : null,
-      ratio: figure ? figure.ratio : null,
-    };
-  });
-
-  // The headline is the weakest metal, and only when all four could be read.
-  const ratios = metals.map((m) => m.ratio).filter((r): r is number => r !== null);
-  const lowestRatio = ratios.length === metals.length ? Math.min(...ratios) : null;
-  const overall = getCoverageStatus(lowestRatio, t);
-  const overallColor =
-    lowestRatio === null ? 'var(--text-muted)'
-      : lowestRatio >= 1 ? 'var(--state-success)'
-      : lowestRatio >= 0.995 ? 'var(--state-warning)'
-      : 'var(--state-danger)';
-  const asOf = snapshot
-    ? new Intl.DateTimeFormat(locale, { dateStyle: 'medium', timeStyle: 'short', timeZone: 'UTC' }).format(snapshot.asOf) + ' UTC'
-    : null;
+  ];
 
   const verificationMethods = [
-    { title: t('dailyTitle'), desc: t('dailyDesc') },
-    { title: t('vaultTitle'), desc: t('vaultDesc') },
+    { title: t('storageTitle'), desc: t('storageDesc'), pending: false },
+    { title: t('bankConfirmationTitle'), desc: t('bankConfirmationDesc'), pending: true },
     { title: t('thirdPartyTitle'), desc: t('thirdPartyDesc'), pending: true },
   ];
 
@@ -96,26 +59,6 @@ export default async function ReserveVerificationPage({ params }: { params: Prom
             </p>
           </div>
 
-          {/* Reserve Ratio Highlight */}
-          <div style={{
-            textAlign: 'center',
-            padding: '48px 32px',
-            background: 'var(--bg-secondary)',
-            borderRadius: '16px',
-            border: '1px solid var(--line)',
-            marginBottom: '48px'
-          }}>
-            <p style={{ fontSize: '14px', color: 'var(--text-muted)', marginBottom: '8px', textTransform: 'uppercase', letterSpacing: '0.1em' }}>
-              {t('reserveRatioTitle')}
-            </p>
-            <p style={{ fontSize: '56px', fontWeight: 700, color: 'var(--aux-gold)', margin: '0 0 8px 0', fontFamily: "'Inter', sans-serif" }}>
-              {lowestRatio === null ? '—' : `${floor2(lowestRatio)}x`}
-            </p>
-            <p style={{ fontSize: '14px', color: 'var(--text-muted)', margin: 0 }}>
-              {lowestRatio === null ? t('messageUnavailable') : t('reserveRatioDesc')}
-            </p>
-          </div>
-
           {/* Verification Methods */}
           <div style={{ display: 'grid', gap: '16px', marginBottom: '48px' }}>
             {verificationMethods.map((method, i) => (
@@ -135,38 +78,9 @@ export default async function ReserveVerificationPage({ params }: { params: Prom
             ))}
           </div>
 
-          {/* Overall Status */}
-          <div className="card" style={{ padding: '24px', marginBottom: '32px' }}>
-            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '16px' }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-                <div style={{ width: '48px', height: '48px', borderRadius: '12px', background: 'var(--bg-elevated)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                  <svg style={{ width: '24px', height: '24px', color: overallColor }} fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
-                  </svg>
-                </div>
-                <div>
-                  <p style={{ fontSize: '14px', color: 'var(--text-muted)', margin: '0 0 4px 0' }}>{t('systemStatus')}</p>
-                  <p style={{ fontSize: '18px', fontWeight: 600, color: overallColor, margin: 0 }}>{lowestRatio !== null && lowestRatio >= 1 ? t('allAssetsFullyBacked') : overall.text}</p>
-                </div>
-              </div>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <span className="badge badge-info">
-                  <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: 'currentColor' }}></span>
-                  {t('issuerReported')}
-                </span>
-                {asOf && (
-                  <span style={{ fontSize: '13px', color: 'var(--text-muted)' }}>
-                    {t('updated')}: {asOf}
-                  </span>
-                )}
-              </div>
-            </div>
-          </div>
-
           {/* Metal Cards */}
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '16px', marginBottom: '32px' }} className="grid-2">
             {metals.map((metal) => {
-              const status = getCoverageStatus(metal.ratio, t);
               return (
                 <div key={metal.symbol} className="card" style={{ padding: '24px' }}>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '20px' }}>
@@ -179,42 +93,12 @@ export default async function ReserveVerificationPage({ params }: { params: Prom
                         <p style={{ fontSize: '13px', color: 'var(--text-muted)', margin: 0 }}>{metal.name}</p>
                       </div>
                     </div>
-                    <span className={`badge ${status.badge}`}>{status.text}</span>
                   </div>
 
-                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
-                    <div>
-                      <p style={{ fontSize: '12px', color: 'var(--text-muted)', marginBottom: '4px' }}>{t('tokenSupply')}</p>
-                      <p className="font-mono" style={{ fontSize: '18px', fontWeight: 600, color: 'var(--text-primary)', margin: 0 }}>
-                        {metal.supply ?? '—'} {metal.supply && <span style={{ fontSize: '13px', color: 'var(--text-muted)' }}>g</span>}
-                      </p>
-                    </div>
-                    <div>
-                      <p style={{ fontSize: '12px', color: 'var(--text-muted)', marginBottom: '4px' }}>{t('allocated')}</p>
-                      <p className="font-mono" style={{ fontSize: '18px', fontWeight: 600, color: 'var(--text-primary)', margin: 0 }}>
-                        {metal.allocated ?? '—'} {metal.allocated && <span style={{ fontSize: '13px', color: 'var(--text-muted)' }}>g</span>}
-                      </p>
-                    </div>
-                  </div>
-
-                  {/* Coverage Bar */}
-                  <div style={{ marginTop: '16px' }}>
-                    <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '6px' }}>
-                      <span style={{ fontSize: '12px', color: 'var(--text-muted)' }}>{t('coverageRatio')}</span>
-                      <span className={`font-mono ${status.class}`} style={{ fontSize: '14px', fontWeight: 600 }}>
-                        {metal.ratio === null ? '—' : `${floor2(metal.ratio * 100)}%`}
-                      </span>
-                    </div>
-                    <div style={{ height: '6px', background: 'var(--bg-elevated)', borderRadius: '3px', overflow: 'hidden' }}>
-                      <div style={{
-                        height: '100%',
-                        width: `${Math.min((metal.ratio ?? 0) * 100, 100)}%`,
-                        background: (metal.ratio ?? 0) >= 1 ? 'var(--state-success)' : (metal.ratio ?? 0) >= 0.995 ? 'var(--state-warning)' : 'var(--state-danger)',
-                        borderRadius: '3px',
-                        transition: 'width 0.3s ease'
-                      }}></div>
-                    </div>
-                  </div>
+                  <p style={{ fontSize: '12px', color: 'var(--text-muted)', marginBottom: '4px' }}>{t('tokenSupply')}</p>
+                  <p className="font-mono" style={{ fontSize: '18px', fontWeight: 600, color: 'var(--text-primary)', margin: 0 }}>
+                    {supply[metal.symbol] === undefined ? '—' : `${grams.format(supply[metal.symbol]!)} g`}
+                  </p>
                 </div>
               );
             })}
@@ -233,7 +117,7 @@ export default async function ReserveVerificationPage({ params }: { params: Prom
                 {t('howVerificationWorksDesc')}
               </p>
               <p style={{ fontSize: '13px', margin: '8px 0 0 0', display: 'flex', flexWrap: 'wrap', gap: '16px' }}>
-                <a href={RESERVES_FEED_URL} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--aux-gold)' }}>{t('viewSignedReport')}</a>
+                <a href={SUPPLY_FEED_URL} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--aux-gold)' }}>{t('viewSupply')}</a>
                 <a href="https://vault.auxite.io/proof-of-reserves" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--aux-gold)' }}>{t('viewAuxrReserves')}</a>
               </p>
             </div>

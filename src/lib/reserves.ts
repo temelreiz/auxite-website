@@ -1,50 +1,29 @@
-// Live reserve figures for the Reserve Verification page.
+// Live token supply for the Reserve Verification page.
 //
-// Source: the issuer's signed self-attestation (recorded vault holdings vs.
-// on-chain token supply). These figures must never be hardcoded on the site:
-// if the feed cannot be read, the page says so instead of showing numbers.
+// Only on-chain supply is shown. Vault figures and coverage ratios stay off the
+// site until the bank has confirmed them in writing. Never hardcode figures
+// here: if the feed cannot be read, the page shows none.
 
-export const RESERVES_FEED_URL = 'https://vault.auxite.io/api/proof-of-reserves/attestation';
+export const SUPPLY_FEED_URL = 'https://vault.auxite.io/api/supply';
 
-export interface ReserveFigure {
-  supplyGrams: number;
-  vaultedGrams: number;
-  ratio: number;
-}
+export type TokenSupply = Record<string, number | undefined>;
 
-export interface ReserveSnapshot {
-  asOf: Date;
-  metals: Record<string, ReserveFigure | undefined>;
-}
-
-const isPositive = (n: unknown): n is number => typeof n === 'number' && Number.isFinite(n) && n > 0;
-
-export async function getReserveSnapshot(): Promise<ReserveSnapshot | null> {
+export async function getTokenSupply(): Promise<TokenSupply> {
   try {
-    const res = await fetch(RESERVES_FEED_URL, {
+    const res = await fetch(SUPPLY_FEED_URL, {
       next: { revalidate: 300 },
       signal: AbortSignal.timeout(10_000),
     });
-    if (!res.ok) return null;
+    if (!res.ok) return {};
     const data = await res.json();
-    const report = data?.attestation?.report;
-    if (!data?.success || !isPositive(report?.asOf) || !Array.isArray(report?.metals)) return null;
-
-    // Metals whose vault record could not be read are reported as 0 by the
-    // feed; treat them as "no data", not as a shortfall.
-    const missing: string[] = Array.isArray(data?.reserves?.missing) ? data.reserves.missing : [];
-    const metals: ReserveSnapshot['metals'] = {};
-    for (const m of report.metals) {
-      if (missing.includes(m?.symbol) || !isPositive(m?.requiredMg)) continue;
-      if (typeof m.reservesMg !== 'number' || !Number.isFinite(m.reservesMg) || m.reservesMg < 0) continue;
-      metals[m.symbol] = {
-        supplyGrams: m.requiredMg / 1000,
-        vaultedGrams: m.reservesMg / 1000,
-        ratio: m.reservesMg / m.requiredMg,
-      };
+    if (!data?.success || !Array.isArray(data.tokens)) return {};
+    const supply: TokenSupply = {};
+    for (const token of data.tokens) {
+      const total = token?.totalSupply;
+      if (typeof total === 'number' && Number.isFinite(total) && total > 0) supply[token.symbol] = total;
     }
-    return { asOf: new Date(report.asOf * 1000), metals };
+    return supply;
   } catch {
-    return null;
+    return {};
   }
 }
