@@ -1,8 +1,11 @@
 import { Link } from '@/i18n/routing';
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Image from 'next/image';
 import { pageMetadata } from '@/i18n/metadata';
+import { getReserveSnapshot, RESERVES_FEED_URL } from '@/lib/reserves';
 import type { Metadata } from 'next';
+
+export const revalidate = 300;
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -11,7 +14,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 function getCoverageStatus(ratio: number | null, t: any) {
   if (ratio === null) {
-    return { class: 'coverage-initializing', badge: 'badge-info', text: t('statusInitializing'), message: t('messageInitializing') };
+    return { class: 'coverage-initializing', badge: 'badge-info', text: t('statusUnavailable'), message: t('messageUnavailable') };
   }
   if (ratio >= 1.00) {
     return { class: 'coverage-success', badge: 'badge-success', text: t('statusFullyBacked'), message: t('messageFullyBacked') };
@@ -22,20 +25,49 @@ function getCoverageStatus(ratio: number | null, t: any) {
   return { class: 'coverage-danger', badge: 'badge-danger', text: t('statusCoverageAlert'), message: t('messageCoverageAlert') };
 }
 
-export default async function ReserveVerificationPage() {
+export default async function ReserveVerificationPage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  setRequestLocale(locale);
   const t = await getTranslations('reserveVerification');
 
+  const snapshot = await getReserveSnapshot();
+  const grams = new Intl.NumberFormat(locale, { maximumFractionDigits: 0 });
+  // Floor, never round: 99.996% must not be shown as 100.00%.
+  const decimal = new Intl.NumberFormat(locale, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const floor2 = (n: number) => decimal.format(Math.floor(n * 100 + 1e-9) / 100);
+
   const metals = [
-    { symbol: 'AUXG', name: t('gold'), supply: '1,000.00', allocated: '1,000.00', ratio: 1.00, unit: 'oz', color: 'var(--metal-gold)', icon: '/auxg_icon.png' },
-    { symbol: 'AUXS', name: t('silver'), supply: '50,000.00', allocated: '50,000.00', ratio: 1.00, unit: 'oz', color: 'var(--metal-silver)', icon: '/auxs_icon.png' },
-    { symbol: 'AUXPT', name: t('platinum'), supply: '100.00', allocated: '100.00', ratio: 1.00, unit: 'oz', color: 'var(--metal-platinum)', icon: '/auxpt_icon.png' },
-    { symbol: 'AUXPD', name: t('palladium'), supply: '50.00', allocated: '50.00', ratio: 1.00, unit: 'oz', color: 'var(--metal-palladium)', icon: '/auxpd_icon.png' },
-  ];
+    { symbol: 'AUXG', name: t('gold'), color: 'var(--metal-gold)', icon: '/auxg_icon.png' },
+    { symbol: 'AUXS', name: t('silver'), color: 'var(--metal-silver)', icon: '/auxs_icon.png' },
+    { symbol: 'AUXPT', name: t('platinum'), color: 'var(--metal-platinum)', icon: '/auxpt_icon.png' },
+    { symbol: 'AUXPD', name: t('palladium'), color: 'var(--metal-palladium)', icon: '/auxpd_icon.png' },
+  ].map((metal) => {
+    const figure = snapshot?.metals[metal.symbol];
+    return {
+      ...metal,
+      supply: figure ? grams.format(figure.supplyGrams) : null,
+      allocated: figure ? grams.format(figure.vaultedGrams) : null,
+      ratio: figure ? figure.ratio : null,
+    };
+  });
+
+  // The headline is the weakest metal, and only when all four could be read.
+  const ratios = metals.map((m) => m.ratio).filter((r): r is number => r !== null);
+  const lowestRatio = ratios.length === metals.length ? Math.min(...ratios) : null;
+  const overall = getCoverageStatus(lowestRatio, t);
+  const overallColor =
+    lowestRatio === null ? 'var(--text-muted)'
+      : lowestRatio >= 1 ? 'var(--state-success)'
+      : lowestRatio >= 0.995 ? 'var(--state-warning)'
+      : 'var(--state-danger)';
+  const asOf = snapshot
+    ? new Intl.DateTimeFormat(locale, { dateStyle: 'medium', timeStyle: 'short', timeZone: 'UTC' }).format(snapshot.asOf) + ' UTC'
+    : null;
 
   const verificationMethods = [
     { title: t('dailyTitle'), desc: t('dailyDesc') },
-    { title: t('thirdPartyTitle'), desc: t('thirdPartyDesc') },
     { title: t('vaultTitle'), desc: t('vaultDesc') },
+    { title: t('thirdPartyTitle'), desc: t('thirdPartyDesc'), pending: true },
   ];
 
   return (
@@ -77,10 +109,10 @@ export default async function ReserveVerificationPage() {
               {t('reserveRatioTitle')}
             </p>
             <p style={{ fontSize: '56px', fontWeight: 700, color: 'var(--aux-gold)', margin: '0 0 8px 0', fontFamily: "'Inter', sans-serif" }}>
-              {t('reserveRatioValue')}
+              {lowestRatio === null ? '—' : `${floor2(lowestRatio)}x`}
             </p>
             <p style={{ fontSize: '14px', color: 'var(--text-muted)', margin: 0 }}>
-              {t('reserveRatioDesc')}
+              {lowestRatio === null ? t('messageUnavailable') : t('reserveRatioDesc')}
             </p>
           </div>
 
@@ -88,8 +120,8 @@ export default async function ReserveVerificationPage() {
           <div style={{ display: 'grid', gap: '16px', marginBottom: '48px' }}>
             {verificationMethods.map((method, i) => (
               <div key={i} className="card" style={{ padding: '32px', display: 'flex', alignItems: 'flex-start', gap: '16px' }}>
-                <svg style={{ width: '20px', height: '20px', color: 'var(--aux-gold)', flexShrink: 0, marginTop: '2px' }} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                <svg style={{ width: '20px', height: '20px', color: method.pending ? 'var(--text-muted)' : 'var(--aux-gold)', flexShrink: 0, marginTop: '2px' }} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d={method.pending ? 'M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z' : 'M4.5 12.75l6 6 9-13.5'} />
                 </svg>
                 <div>
                   <h3 style={{ fontFamily: "'Inter', sans-serif", fontSize: '17px', fontWeight: 600, color: 'var(--text-primary)', margin: '0 0 8px 0' }}>
@@ -107,24 +139,26 @@ export default async function ReserveVerificationPage() {
           <div className="card" style={{ padding: '24px', marginBottom: '32px' }}>
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '16px' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-                <div style={{ width: '48px', height: '48px', borderRadius: '12px', background: 'rgba(59, 229, 140, 0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                  <svg style={{ width: '24px', height: '24px', color: 'var(--state-success)' }} fill="currentColor" viewBox="0 0 20 20">
+                <div style={{ width: '48px', height: '48px', borderRadius: '12px', background: 'var(--bg-elevated)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                  <svg style={{ width: '24px', height: '24px', color: overallColor }} fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                   </svg>
                 </div>
                 <div>
                   <p style={{ fontSize: '14px', color: 'var(--text-muted)', margin: '0 0 4px 0' }}>{t('systemStatus')}</p>
-                  <p style={{ fontSize: '18px', fontWeight: 600, color: 'var(--state-success)', margin: 0 }}>{t('allAssetsFullyBacked')}</p>
+                  <p style={{ fontSize: '18px', fontWeight: 600, color: overallColor, margin: 0 }}>{lowestRatio !== null && lowestRatio >= 1 ? t('allAssetsFullyBacked') : overall.text}</p>
                 </div>
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <span className="badge badge-success">
+                <span className="badge badge-info">
                   <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: 'currentColor' }}></span>
-                  {t('verified')}
+                  {t('issuerReported')}
                 </span>
-                <span style={{ fontSize: '13px', color: 'var(--text-muted)' }}>
-                  {t('updated')}: {t('justNow')}
-                </span>
+                {asOf && (
+                  <span style={{ fontSize: '13px', color: 'var(--text-muted)' }}>
+                    {t('updated')}: {asOf}
+                  </span>
+                )}
               </div>
             </div>
           </div>
@@ -152,13 +186,13 @@ export default async function ReserveVerificationPage() {
                     <div>
                       <p style={{ fontSize: '12px', color: 'var(--text-muted)', marginBottom: '4px' }}>{t('tokenSupply')}</p>
                       <p className="font-mono" style={{ fontSize: '18px', fontWeight: 600, color: 'var(--text-primary)', margin: 0 }}>
-                        {metal.supply} <span style={{ fontSize: '13px', color: 'var(--text-muted)' }}>{metal.unit}</span>
+                        {metal.supply ?? '—'} {metal.supply && <span style={{ fontSize: '13px', color: 'var(--text-muted)' }}>g</span>}
                       </p>
                     </div>
                     <div>
                       <p style={{ fontSize: '12px', color: 'var(--text-muted)', marginBottom: '4px' }}>{t('allocated')}</p>
                       <p className="font-mono" style={{ fontSize: '18px', fontWeight: 600, color: 'var(--text-primary)', margin: 0 }}>
-                        {metal.allocated} <span style={{ fontSize: '13px', color: 'var(--text-muted)' }}>{metal.unit}</span>
+                        {metal.allocated ?? '—'} {metal.allocated && <span style={{ fontSize: '13px', color: 'var(--text-muted)' }}>g</span>}
                       </p>
                     </div>
                   </div>
@@ -168,14 +202,14 @@ export default async function ReserveVerificationPage() {
                     <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '6px' }}>
                       <span style={{ fontSize: '12px', color: 'var(--text-muted)' }}>{t('coverageRatio')}</span>
                       <span className={`font-mono ${status.class}`} style={{ fontSize: '14px', fontWeight: 600 }}>
-                        {(metal.ratio * 100).toFixed(2)}%
+                        {metal.ratio === null ? '—' : `${floor2(metal.ratio * 100)}%`}
                       </span>
                     </div>
                     <div style={{ height: '6px', background: 'var(--bg-elevated)', borderRadius: '3px', overflow: 'hidden' }}>
                       <div style={{
                         height: '100%',
-                        width: `${Math.min(metal.ratio * 100, 100)}%`,
-                        background: metal.ratio >= 1 ? 'var(--state-success)' : metal.ratio >= 0.995 ? 'var(--state-warning)' : 'var(--state-danger)',
+                        width: `${Math.min((metal.ratio ?? 0) * 100, 100)}%`,
+                        background: (metal.ratio ?? 0) >= 1 ? 'var(--state-success)' : (metal.ratio ?? 0) >= 0.995 ? 'var(--state-warning)' : 'var(--state-danger)',
                         borderRadius: '3px',
                         transition: 'width 0.3s ease'
                       }}></div>
@@ -197,6 +231,10 @@ export default async function ReserveVerificationPage() {
               </p>
               <p style={{ color: 'var(--text-muted)', fontSize: '13px', margin: 0, lineHeight: 1.6 }}>
                 {t('howVerificationWorksDesc')}
+              </p>
+              <p style={{ fontSize: '13px', margin: '8px 0 0 0', display: 'flex', flexWrap: 'wrap', gap: '16px' }}>
+                <a href={RESERVES_FEED_URL} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--aux-gold)' }}>{t('viewSignedReport')}</a>
+                <a href="https://vault.auxite.io/proof-of-reserves" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--aux-gold)' }}>{t('viewAuxrReserves')}</a>
               </p>
             </div>
           </div>

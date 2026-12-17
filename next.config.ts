@@ -59,6 +59,17 @@ const nextConfig: NextConfig = {
         permanent: false,
       },
       {
+        // Cited by third parties and by the AUXR contract; used to be a 404.
+        source: '/proof-of-reserves',
+        destination: '/en/trust-center/reserves',
+        permanent: false,
+      },
+      {
+        source: '/:locale(en|tr|de|fr|ar|ru)/proof-of-reserves',
+        destination: '/:locale/trust-center/reserves',
+        permanent: false,
+      },
+      {
         source: '/stake',
         destination: '/en/yield',
         permanent: true,

@@ -45,6 +45,7 @@ interface HomeContentProps {
       headline: string;
       subtitle: string;
       lbma: string;
+      gramBacked: string;
       allocated: string;
       execution: string;
     };
@@ -555,7 +556,7 @@ export default function HomeContent({ t, metals, isRTL = false }: HomeContentPro
                       </div>
                       {/* Micro-badges */}
                       <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-                        {[t.metals.lbma, t.metals.allocated, t.metals.execution].map((badge, bi) => (
+                        {[metal.symbol === 'AUXG' ? t.metals.lbma : t.metals.gramBacked, t.metals.allocated, t.metals.execution].map((badge, bi) => (
                           <div key={bi} style={{
                             fontSize: 11,
                             color: 'var(--text-muted)',

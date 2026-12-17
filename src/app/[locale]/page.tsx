@@ -82,6 +82,7 @@ export default async function Home() {
           headline: t('metals.headline'),
           subtitle: t('metals.subtitle'),
           lbma: t('metals.lbma'),
+          gramBacked: t('metals.gramBacked'),
           allocated: t('metals.allocated'),
           execution: t('metals.execution'),
         },
