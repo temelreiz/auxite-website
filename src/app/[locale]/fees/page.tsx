@@ -16,6 +16,17 @@ export const revalidate = 300;
 const TRADING_FEE = 0.0035;
 const EXAMPLES = [1000, 10000];
 
+/** Buy-to-wallet / sell-from-wallet on Base: spot ± this, no trading fee. */
+const ONCHAIN_SPREAD = 0.0025;
+
+// Competitors' published retail terms, checked 2026-12-05 on their own fee
+// pages (links shown on the page). Gold only. Update the date when re-checked.
+const COMPARE_CHECKED = '2026-12-05';
+const GLINT = { url: 'https://glintpay.com/fees', fee: 0.009, vaultPerMonth: 0.0002, minGbpPerMonth: 1 };
+/** Rough GBP per USD, only to tell whether Glint's £1/month vault minimum applies. */
+const GBP_PER_USD_APPROX = 0.79;
+const BULLIONVAULT = { url: 'https://www.bullionvault.com/help/tariff.html', commission: 0.005, custodyPerYear: 0.0012, minUsdPerMonth: 4 };
+
 type Costs = { buySpread: number; sellSpread: number; roundTrip: number };
 
 function costs(prices: PublicPrices | null, metal: MetalKey): Costs | null {
@@ -97,6 +108,49 @@ export default async function FeesPage({ params }: { params: Promise<{ locale: s
 
       <Card title={t('holdTitle')}>
         <p style={{ color: 'var(--text-secondary)', fontSize: 15, lineHeight: 1.7, margin: 0 }}>{t('holdBody')}</p>
+      </Card>
+
+      <Card title={t('compareTitle')}>
+        <p style={{ color: 'var(--text-secondary)', fontSize: 15, lineHeight: 1.7, margin: '0 0 12px' }}>{t('compareIntro')}</p>
+        <DataTable
+          head={[t('colProvider'), t('colTrade'), t('colStorage'), ...EXAMPLES.map((a) => t('colYearCost', { amount: usd(a, locale) }))]}
+          rows={[
+            [
+              t('rowAuxiteApp'),
+              gold ? pct(gold.roundTrip, locale) : '—',
+              t('storageNone'),
+              ...EXAMPLES.map((a) => (gold ? usd(a * gold.roundTrip, locale) : '—')),
+            ],
+            [
+              t('rowAuxiteWallet'),
+              pct(ONCHAIN_SPREAD * 2, locale),
+              t('storageOwnWallet'),
+              ...EXAMPLES.map((a) => t('plusNetworkFee', { cost: usd(a * ONCHAIN_SPREAD * 2, locale) })),
+            ],
+            [
+              <a key="glint" href={GLINT.url} rel="nofollow noopener" target="_blank" style={{ color: 'var(--text-secondary)' }}>Glint</a>,
+              pct(GLINT.fee * 2, locale),
+              t('storageGlint', { pct: pct(GLINT.vaultPerMonth, locale), min: GLINT.minGbpPerMonth }),
+              ...EXAMPLES.map((a) => {
+                const trade = usd(a * GLINT.fee * 2, locale);
+                const monthly = (a * GLINT.vaultPerMonth);
+                // Below the minimum the vault fee is the £ floor; above it, a share of the holding.
+                return monthly * GBP_PER_USD_APPROX < GLINT.minGbpPerMonth
+                  ? t('plusGbp', { cost: trade, gbp: GLINT.minGbpPerMonth * 12 })
+                  : usd(a * GLINT.fee * 2 + monthly * 12, locale);
+              }),
+            ],
+            [
+              <a key="bv" href={BULLIONVAULT.url} rel="nofollow noopener" target="_blank" style={{ color: 'var(--text-secondary)' }}>BullionVault</a>,
+              t('bvTrade', { pct: pct(BULLIONVAULT.commission * 2, locale) }),
+              t('storageBv', { pct: pct(BULLIONVAULT.custodyPerYear, locale), min: usd(BULLIONVAULT.minUsdPerMonth, locale) }),
+              ...EXAMPLES.map((a) =>
+                t('plusSpread', { cost: usd(a * BULLIONVAULT.commission * 2 + Math.max(a * BULLIONVAULT.custodyPerYear, BULLIONVAULT.minUsdPerMonth * 12), locale) }),
+              ),
+            ],
+          ]}
+        />
+        <p style={{ fontSize: 13, color: 'var(--text-muted)', margin: '12px 0 0', lineHeight: 1.6 }}>{t('compareNote', { date: COMPARE_CHECKED })}</p>
       </Card>
 
       <Card title={t('notIncludedTitle')}>
