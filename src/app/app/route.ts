@@ -15,41 +15,11 @@
 // NOTE: the next-intl middleware matcher is ['/', '/(en|tr|de|fr|ar|ru)/:path*'],
 // so /app is NOT locale-rewritten — this handler is reached directly.
 
-import { NextRequest, NextResponse } from 'next/server';
+import { NextRequest } from 'next/server';
+import { appRedirect } from '@/lib/app-redirect';
 
 export const dynamic = 'force-dynamic';
 
-const PLAY_STORE = 'https://play.google.com/store/apps/details?id=io.auxite.vault';
-const APP_STORE = 'https://apps.apple.com/app/id6779338404';
-const WEB = 'https://auxite.io/?radio=1';
-
-// Flip to true once the iOS app is live on the App Store (then iOS → App Store).
-const IOS_LIVE = true;
-
 export function GET(req: NextRequest) {
-  const ua = (req.headers.get('user-agent') || '').toLowerCase();
-  const isAndroid = ua.includes('android');
-  const isIOS = /iphone|ipad|ipod/.test(ua);
-
-  // Collect incoming UTM params to forward.
-  const utm = new URLSearchParams();
-  req.nextUrl.searchParams.forEach((v, k) => {
-    if (k.startsWith('utm_')) utm.append(k, v);
-  });
-
-  if (isAndroid) {
-    // Play carries attribution via the install referrer.
-    const ref = utm.toString();
-    const target = ref ? `${PLAY_STORE}&referrer=${encodeURIComponent(ref)}` : PLAY_STORE;
-    return NextResponse.redirect(target, 302);
-  }
-
-  if (isIOS && IOS_LIVE) {
-    return NextResponse.redirect(APP_STORE, 302);
-  }
-
-  // iOS (app not live) + desktop/other → web radio, keeping UTM (+ radio=1).
-  const web = new URL(WEB);
-  utm.forEach((v, k) => web.searchParams.set(k, v));
-  return NextResponse.redirect(web.toString(), 302);
+  return appRedirect(req);
 }
