@@ -447,7 +447,7 @@
     "title": "هيكل",
     "titleHighlight": "الحفظ",
     "subtitle": "أين يُحتفظ بالمعدن ومن خلال مَن.",
-    "diagramClient": "ملكية العميل",
+    "diagramClient": "العميل",
     "diagramPlatform": "منصة Auxite",
     "diagramCustody": "أطراف تابعة للمُصدر",
     "diagramVault": "خزينة بنكية مؤمَّنة",

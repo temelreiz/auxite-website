@@ -541,7 +541,7 @@
     "title": "Custody",
     "titleHighlight": "Architecture",
     "subtitle": "Where the metal is held, and by whom.",
-    "diagramClient": "Client Ownership",
+    "diagramClient": "Client",
     "diagramPlatform": "Auxite Platform",
     "diagramCustody": "Parties Affiliated With the Issuer",
     "diagramVault": "Insured Bank Vault",

@@ -447,7 +447,7 @@
     "title": "Architecture",
     "titleHighlight": "de garde",
     "subtitle": "Où et par qui le métal est détenu.",
-    "diagramClient": "Propriété du client",
+    "diagramClient": "Client",
     "diagramPlatform": "Plateforme Auxite",
     "diagramCustody": "Parties affiliées à l'émetteur",
     "diagramVault": "Coffre bancaire assuré",

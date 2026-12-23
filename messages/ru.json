@@ -541,7 +541,7 @@
     "title": "Архитектура",
     "titleHighlight": "хранения",
     "subtitle": "Где и через кого хранится металл.",
-    "diagramClient": "Собственность клиента",
+    "diagramClient": "Клиент",
     "diagramPlatform": "Платформа Auxite",
     "diagramCustody": "Стороны, связанные с эмитентом",
     "diagramVault": "Застрахованное банковское хранилище",
