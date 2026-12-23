@@ -53,7 +53,7 @@ export async function pageMetadata(
   if (!description) {
     try { description = t('description' as any); } catch {}
   }
-  description = (description || 'Allocated precious metals — gold, silver, platinum, palladium — fully on-chain with proof of reserves.').slice(0, 155);
+  description = (description || 'Gold, silver, platinum and palladium tokens. One token represents one gram of physical metal.').slice(0, 155);
 
   const path = ROUTES[namespace] ?? '';
   const url = path ? `${BASE_URL}/${locale}/${path}` : `${BASE_URL}/${locale}`;

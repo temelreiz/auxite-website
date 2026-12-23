@@ -108,10 +108,8 @@ export default async function HowItWorksPage() {
   ];
 
   const comparisonRows = [
-    { feature: t('comparisonOwnership'), auxite: true, etf: false, unallocated: false },
     { feature: t('comparisonBacking'), auxite: true, etf: 'partial', unallocated: false },
     { feature: t('comparisonRedemption'), auxite: true, etf: false, unallocated: false },
-    { feature: t('comparisonSegregated'), auxite: true, etf: false, unallocated: false },
     { feature: t('comparisonTransparency'), auxite: true, etf: 'partial', unallocated: false },
   ];
 

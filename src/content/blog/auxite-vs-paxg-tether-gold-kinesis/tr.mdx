@@ -30,14 +30,14 @@ Bu yazının kalanı uzun versiyonu.
 
 ## "Tokenize edilmiş değerli metal" gerçekten ne anlama gelmeli
 
-Tutulmaya değer bir tokenize değerli metal dört çıtayı geçmeli:
+Tokenize bir değerli metal almadan önce dört şeye bakın:
 
 1. **Allocated (tahsisli) metal** — payınız seri numaralı külçelerle tanımlanmalı, bilanço üzerinde havuzlanmış bir alacak değil.
 2. **Segregated custody (ayrılmış saklama)** — müşteri metali ihraççının kendi bilançosundan yasal olarak ayrılmış olmalı; ihraççının iflası altınınızı süpürmemeli.
 3. **Bağımsız attestation** — gerçek bir denetçi (ihraççının kendi ekibi değil), metalin var olduğunu yayımlanmış bir kadansta doğrulamalı.
 4. **Çalışan bir geri alım yolu** — siz ya da sizin adınıza hareket eden bir kurum, gerçekten külçeyi alabilmeli.
 
-Bunlardan birini eksik olan şey, altın aromalı bir IOU'dur — allocated metal değil.
+Bu soruları AUXG dahil her token için sorun. Aşağıdaki tablo her birinin durumunu gösteriyor.
 
 ## Yan yana
 
@@ -47,13 +47,13 @@ Bunlardan birini eksik olan şey, altın aromalı bir IOU'dur — allocated meta
 | Hesap birimi | 1 token = 1 gram | 1 token = 1 troy ounce | 1 token = 1 troy ounce | 1 KAU = 1 gram |
 | Aynı platformda diğer metaller | Gümüş, platin, paladyum (AUXS / AUXPT / AUXPD) | Sadece altın | Sadece altın | Sadece gümüş (KAG) |
 | Vault lokasyonu | Sigortalı banka kasası | Londra (Brink's) | İsviçre | İsviçre, İngiltere, ABD |
-| Saklama modeli | Tahsisli, ayrılmış, iflastan korunmuş | Tahsisli, iflastan korunmuş | Tahsisli, ayrılmış | Tahsisli, ayrılmış |
+| Saklama modeli | İhraççıya bağlı taraflar üzerinden; iflastan korunan yapı yok | Tahsisli, iflastan korunmuş | Tahsisli, ayrılmış | Tahsisli, ayrılmış |
 | Attestation | Henüz üçüncü taraf attestation yok; zincir üstü arz kasa kayıtlarıyla mutabık | WithumSmith+Brown (aylık) | BDO (altı aylık) | Bureau Veritas / envanter denetimleri |
 | Settlement zinciri | Base (L2); Aralık 2026'dan beri BNB Chain ve Ethereum da | Ethereum L1 | Ethereum L1, Tron | Kinesis Blockchain (Stellar fork) |
 | Tipik işlem maliyeti | ~$0.01 | $2–$20 (gas'a bağlı) | $2–$20 ETH / ~$1 Tron | <$0.01 dahili |
 | İhraç ücreti | Spot üzeri spread, her işlemden önce gösterilir | %0.02 yaratım / Paxos'tan satın alımda %1.49 | Açıklanmamış; spread'e gömülü | %0.22 mint, %0.45 transfer |
 | Fiziksel geri alım | Kurye, teslim alma veya kasa transferi: 100 g+ (gümüş 31 kg+), 5–25 iş günü; nakitte alt sınır yok | Yalnızca 430 oz Londra Good Delivery külçeler | 1 kg külçeler, 4–7 gün ihbar | Kinesis Direct ile 1g+ |
-| Holding'lerde verim | Opsiyonel yapılandırılmış lease (90 / 180 / 365 gün) | Yerel olarak yok | Yok | Sahip + mint eden için ağ ücretlerinden verim |
+| Holding'lerde verim | Yok; metal programları yeni girişe kapalı | Yerel olarak yok | Yok | Sahip + mint eden için ağ ücretlerinden verim |
 | Halka açık NAV beslemesi | rwa.xyz, günlük | Paxos sitesi | Tether rezerv sayfası | Kinesis paneli |
 
 ## Her ürünün sessizce nerede yetersiz kaldığı
@@ -89,8 +89,7 @@ Daha iyi yaptığımıza inandığımız şey:
 
 - **Dört parasal metalin tamamı tek bir rayda.** AUXG, AUXS, AUXPT, AUXPD custody, settlement ve raporlamayı paylaşıyor. Altın ile gümüş arasında yeniden allokasyon tek bir on-chain işlem; sat-al gidiş-dönüşü değil.
 - **Ana zincir Base.** Base'de gerçek bir transfer yaklaşık bir sent — yani token kullanılabilir, sadece tutulabilir değil. Aralık 2026'dan beri aynı tokenlar BNB Chain ve Ethereum'da da var.
-- **Günlük NAV rwa.xyz'de yayımlanıyor**, verim oranı kamuya açık lease-rates endpoint'imizden çekiliyor.
-- **Opsiyonel yapılandırılmış verim**, 90 / 180 / 365 gün lease'ler, opt-in — varsayılan olarak açık değil. Sahibi açıkça bir lease'e girmedikçe holding'ler ödünç verilmez.
+- **Günlük NAV rwa.xyz'de yayımlanıyor**.
 
 ## "Tam tahsisli" gerçekten ne gerektirir
 
@@ -108,7 +107,7 @@ Bu dört cevaptan herhangi biri yavaş, savunmacı veya "satış ekibimizle ilet
 - **Regüle, sadece altın, Ethereum-native ve gas maliyetlerini taşımaya razı mısınız?** PAXG.
 - **Tether'a mevcut operasyonel boru hattı olan kurumsal XAUT kullanıcısı mısınız?** XAUT işe yarar.
 - **Kinesis parasal tezine kararlı ve o ekosistem içinde verim mi istiyorsunuz?** KAU.
-- **Dört metalin tamamını, Base üzerinde düşük maliyetli settlement, günlük halka açık NAV ve verim için lease seçeneği istiyor musunuz?** AUXG / AUXS / AUXPT / AUXPD.
+- **Dört metalin tamamını, Base üzerinde düşük maliyetli settlement, ve günlük halka açık NAV istiyor musunuz?** AUXG / AUXS / AUXPT / AUXPD.
 
 Tek bir "en iyi" tokenize metal yok — gerçek ödünleşmeleri olan farklı tasarım tercihleri var. Ödünleşmesini savunabildiğinizi seçin.
 

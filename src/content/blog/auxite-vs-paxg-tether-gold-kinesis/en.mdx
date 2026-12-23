@@ -30,14 +30,14 @@ The rest of this post is the long version.
 
 ## What "tokenized gold" should actually mean
 
-A tokenized precious metal worth holding has to clear four bars:
+Check four things before you hold any tokenized precious metal:
 
 1. **Allocated metal** — your share is identified by serial-numbered bars, not a pooled claim on a balance sheet.
 2. **Segregated custody** — client metal is legally separated from the issuer's own balance sheet, so an issuer insolvency doesn't sweep your gold.
 3. **Independent attestation** — a real auditor (not the issuer's own staff) confirms the metal exists at a published cadence.
 4. **A working redemption path** — you, or an institution acting for you, can actually take the bar.
 
-Anything missing one of these is a gold-flavoured IOU, not allocated metal.
+Ask these questions of every token, AUXG included. The table below shows where each one stands.
 
 ## Side-by-side
 
@@ -47,13 +47,13 @@ Anything missing one of these is a gold-flavoured IOU, not allocated metal.
 | Unit of account | 1 token = 1 gram | 1 token = 1 troy ounce | 1 token = 1 troy ounce | 1 KAU = 1 gram |
 | Other metals on same platform | Silver, platinum, palladium (AUXS / AUXPT / AUXPD) | Gold only | Gold only | Silver (KAG) only |
 | Vault location | Insured bank vault | London (Brink's) | Switzerland | Switzerland, UK, US |
-| Custody model | Allocated, segregated, bankruptcy-remote | Allocated, bankruptcy-remote | Allocated, segregated | Allocated, segregated |
+| Custody model | Held through parties affiliated with the issuer; no bankruptcy-remote structure | Allocated, bankruptcy-remote | Allocated, segregated | Allocated, segregated |
 | Attestation | No third-party attestation yet; on-chain supply reconciled with vault records | WithumSmith+Brown (monthly) | BDO (semiannual) | Bureau Veritas / inventory audits |
 | Settlement chain | Base (L2); also BNB Chain and Ethereum since Dec 2026 | Ethereum L1 | Ethereum L1, Tron | Kinesis Blockchain (Stellar fork) |
 | Transaction cost (typical) | ~$0.01 | $2–$20 (gas-dependent) | $2–$20 ETH / ~$1 Tron | <$0.01 internal |
 | Issuance fee | Spread over spot, shown before each trade | 0.02% creation / 1.49% buy via Paxos | None disclosed; built into spread | 0.22% mint, 0.45% transfer |
 | Redemption to physical | Courier, pickup or vault transfer: 100 g+ (silver 31 kg+), 5–25 business days; cash with no minimum | 430-oz London Good Delivery bars only | 1 kg bars, 4–7 day notice | 1g+ via Kinesis Direct |
-| Yield on holdings | Optional structured lease (90 / 180 / 365 day) | None native | None | Holder + minter yield from network fees |
+| Yield on holdings | None; metal programs closed to new positions | None native | None | Holder + minter yield from network fees |
 | Public NAV feed | rwa.xyz, daily | Paxos site | Tether reserves page | Kinesis dashboard |
 
 ## Where each product quietly falls short
@@ -89,8 +89,7 @@ What we believe we do better:
 
 - **All four monetary metals on one rail.** AUXG, AUXS, AUXPT, AUXPD share custody, settlement, and reporting. Reallocating between gold and silver is a single on-chain transaction, not a sell-buy round trip.
 - **Base as the home chain.** A real transfer on Base costs about a cent, so the token is usable, not just holdable. Since December 2026 the same tokens are also on BNB Chain and Ethereum.
-- **Daily NAV published to rwa.xyz**, with the yield rate sourced from our public lease-rates endpoint.
-- **Optional structured yield**, 90 / 180 / 365 day leases, opt-in, not on by default. Holdings are not lent unless the holder explicitly enters a lease.
+- **Daily NAV published to rwa.xyz**.
 
 ## What "fully allocated" actually requires
 
@@ -108,7 +107,7 @@ If any of those four answers come back slow, defensive, or "contact our sales te
 - **You want regulated, gold-only, Ethereum-native, willing to wear the gas costs?** PAXG.
 - **You're an institutional XAUT user with an existing operational pipeline to Tether?** XAUT works.
 - **You're committed to the Kinesis monetary thesis and want yield from inside that ecosystem?** KAU.
-- **You want all four metals, low-cost settlement on Base, daily public NAV, and the option to lease for yield?** AUXG / AUXS / AUXPT / AUXPD.
+- **You want all four metals, low-cost settlement on Base, and daily public NAV?** AUXG / AUXS / AUXPT / AUXPD.
 
 There's no single "best" tokenized metal — there are different design choices, each with real trade-offs. Pick the one whose trade-offs you can defend.
 
