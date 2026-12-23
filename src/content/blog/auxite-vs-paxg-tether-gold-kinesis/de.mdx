@@ -47,13 +47,13 @@ Alles, was eines dieser Kriterien vermissen lässt, ist ein goldgeschmackter Sch
 | Recheneinheit | 1 Token = 1 Gramm | 1 Token = 1 Feinunze | 1 Token = 1 Feinunze | 1 KAU = 1 Gramm |
 | Andere Metalle auf gleicher Plattform | Silber, Platin, Palladium (AUXS / AUXPT / AUXPD) | Nur Gold | Nur Gold | Nur Silber (KAG) |
 | Vault-Standort | Versicherter Banktresor | London (Brink's) | Schweiz | Schweiz, UK, US |
-| Verwahrungsmodell | Alloziert, segregiert, insolvenzfern | Alloziert, insolvenzfern | Alloziert, segregiert | Alloziert, segregiert |
+| Verwahrungsmodell | Über mit dem Emittenten verbundene Parteien; keine insolvenzgeschützte Struktur | Alloziert, insolvenzfern | Alloziert, segregiert | Alloziert, segregiert |
 | Attestation | Noch keine Drittparteien-Attestation; On-Chain-Bestand mit Tresorunterlagen abgeglichen | WithumSmith+Brown (monatlich) | BDO (halbjährlich) | Bureau Veritas / Inventar-Audits |
 | Settlement-Chain | Base (L2); seit Dez. 2026 auch BNB Chain und Ethereum | Ethereum L1 | Ethereum L1, Tron | Kinesis Blockchain (Stellar-Fork) |
 | Typische Transaktionskosten | ~$0,01 | $2–$20 (gasabhängig) | $2–$20 ETH / ~$1 Tron | <$0,01 intern |
 | Emissionsgebühr | Spread über Spot, vor jedem Trade angezeigt | 0,02% Creation / 1,49% Kauf via Paxos | Nicht offengelegt; im Spread enthalten | 0,22% Mint, 0,45% Transfer |
 | Rückgabe zu physisch | Kurier, Abholung oder Tresortransfer: ab 100 g (Silber ab 31 kg), 5–25 Werktage; bar ohne Minimum | Nur 430-oz London Good Delivery Barren | 1-kg-Barren, 4–7 Tage Vorlauf | 1g+ via Kinesis Direct |
-| Rendite auf Bestände | Optionales strukturiertes Leasing (90 / 180 / 365 Tage) | Keine nativ | Keine | Halter + Minter Rendite aus Netzwerkgebühren |
+| Rendite auf Bestände | Keine; Metallprogramme für neue Positionen geschlossen | Keine nativ | Keine | Halter + Minter Rendite aus Netzwerkgebühren |
 | Öffentlicher NAV-Feed | rwa.xyz, täglich | Paxos-Site | Tether-Reservesseite | Kinesis-Dashboard |
 
 ## Wo jedes Produkt leise zurückfällt
@@ -89,8 +89,7 @@ Was wir glauben, besser zu machen:
 
 - **Alle vier monetären Metalle auf einer Schiene.** AUXG, AUXS, AUXPT, AUXPD teilen sich Verwahrung, Settlement und Reporting. Reallokation zwischen Gold und Silber ist eine einzige On-Chain-Transaktion, kein Sell-Buy-Round-Trip.
 - **Base als Heimat-Chain.** Eine echte Übertragung auf Base kostet etwa einen Cent, also ist der Token nutzbar, nicht nur haltbar. Seit Dezember 2026 gibt es dieselben Token auch auf BNB Chain und Ethereum.
-- **Tägliches NAV auf rwa.xyz veröffentlicht**, mit dem Renditesatz aus unserem öffentlichen Lease-Rates-Endpoint.
-- **Optionale strukturierte Rendite**, 90 / 180 / 365 Tage Leases, Opt-in, nicht standardmäßig aktiv. Bestände werden nicht verliehen, es sei denn, der Halter geht ausdrücklich einen Lease ein.
+- **Tägliches NAV auf rwa.xyz veröffentlicht**.
 
 ## Was "voll alloziert" wirklich verlangt
 
@@ -108,7 +107,7 @@ Wenn eine dieser vier Antworten langsam, defensiv oder "kontaktieren Sie unser V
 - **Sie wollen reguliert, nur Gold, Ethereum-nativ und bereit, die Gaskosten zu tragen?** PAXG.
 - **Sie sind ein institutioneller XAUT-Nutzer mit bestehender operativer Pipeline zu Tether?** XAUT funktioniert.
 - **Sie sind der Kinesis-monetären These verpflichtet und wollen Rendite innerhalb dieses Ökosystems?** KAU.
-- **Sie wollen alle vier Metalle, kostengünstiges Settlement auf Base, tägliches öffentliches NAV und die Option zum Leasing für Rendite?** AUXG / AUXS / AUXPT / AUXPD.
+- **Sie wollen alle vier Metalle, kostengünstiges Settlement auf Base, und tägliches öffentliches NAV?** AUXG / AUXS / AUXPT / AUXPD.
 
 Es gibt kein einziges "bestes" tokenisiertes Metall — es gibt verschiedene Design-Entscheidungen, jede mit echten Trade-offs. Wählen Sie diejenige, deren Trade-offs Sie verteidigen können.
 

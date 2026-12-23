@@ -115,7 +115,7 @@ function buildJsonLd(locale: string) {
           width: 512,
           height: 512,
         },
-        description: 'Auxite is a digital-asset custody platform for tokenized precious metals (AUXG gold, AUXS silver, AUXPT platinum, AUXPD palladium). Buy, sell, and deploy physically allocated metals into institutional yield programs — fully on-chain with real-time proof of reserves.',
+        description: 'Auxite is a platform for tokenized precious metals (AUXG gold, AUXS silver, AUXPT platinum, AUXPD palladium). One token represents one gram of physical metal held in insured bank vaults.',
         parentOrganization: {
           '@type': 'Organization',
           '@id': 'https://auxiteglobal.com/#organization',

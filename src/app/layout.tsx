@@ -6,7 +6,7 @@ import MarketingPixels from '@/components/MarketingPixels';
 
 export const metadata: Metadata = {
   title: "Auxite – On-Chain Tokenized Precious Metals",
-  description: "Buy, sell, and deploy physically allocated gold, silver, platinum, and palladium into institutional yield programs — fully on-chain.",
+  description: "Buy, sell and hold tokenized gold, silver, platinum and palladium. One token represents one gram of physical metal held in insured bank vaults.",
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },
@@ -33,7 +33,7 @@ const jsonLd = {
         width: 512,
         height: 512,
       },
-      description: 'Auxite is a digital precious metals platform offering tokenized, physically allocated gold, silver, platinum, and palladium with institutional custody and on-chain settlement.',
+      description: 'Auxite is a digital precious metals platform offering tokenized gold, silver, platinum and palladium, one gram per token, with on-chain settlement.',
       sameAs: [
         'https://x.com/AuxiteGlobal',
       ],
@@ -48,7 +48,7 @@ const jsonLd = {
       '@id': 'https://auxite.io/#website',
       url: 'https://auxite.io',
       name: 'Auxite',
-      description: 'On-Chain Tokenized Precious Metals — Buy, sell, and deploy physically allocated gold, silver, platinum, and palladium into institutional yield programs.',
+      description: 'On-Chain Tokenized Precious Metals — Buy, sell and hold gold, silver, platinum and palladium, one gram per token.',
       publisher: { '@id': 'https://auxite.io/#organization' },
       inLanguage: ['en', 'tr', 'de', 'fr', 'ar', 'ru'],
       potentialAction: {
@@ -61,7 +61,7 @@ const jsonLd = {
       '@type': 'FinancialProduct',
       '@id': 'https://auxite.io/#auxg',
       name: 'Auxite Gold (AUXG)',
-      description: 'Tokenized, physically allocated gold sourced from LBMA-approved refineries. Each AUXG token represents 1 gram of segregated, fully allocated gold held in insured bank vaults.',
+      description: 'Tokenized gold sourced from LBMA-approved refineries. Each AUXG token represents 1 gram of physical gold held in insured bank vaults.',
       provider: { '@id': 'https://auxite.io/#organization' },
       url: 'https://auxite.io/en/metals/auxg',
       category: 'Tokenized Precious Metals',
@@ -71,7 +71,7 @@ const jsonLd = {
       '@type': 'FinancialProduct',
       '@id': 'https://auxite.io/#auxs',
       name: 'Auxite Silver (AUXS)',
-      description: 'Tokenized, physically allocated silver. Each AUXS token represents 1 gram of segregated, fully allocated silver held in insured bank vaults.',
+      description: 'Tokenized silver. Each AUXS token represents 1 gram of physical silver held in insured bank vaults.',
       provider: { '@id': 'https://auxite.io/#organization' },
       url: 'https://auxite.io/en/metals/auxs',
       category: 'Tokenized Precious Metals',
@@ -80,7 +80,7 @@ const jsonLd = {
       '@type': 'FinancialProduct',
       '@id': 'https://auxite.io/#auxpt',
       name: 'Auxite Platinum (AUXPT)',
-      description: 'Tokenized, physically allocated platinum. Each AUXPT token represents 1 gram of segregated, fully allocated platinum held in insured bank vaults.',
+      description: 'Tokenized platinum. Each AUXPT token represents 1 gram of physical platinum held in insured bank vaults.',
       provider: { '@id': 'https://auxite.io/#organization' },
       url: 'https://auxite.io/en/metals/auxpt',
       category: 'Tokenized Precious Metals',
@@ -89,7 +89,7 @@ const jsonLd = {
       '@type': 'FinancialProduct',
       '@id': 'https://auxite.io/#auxpd',
       name: 'Auxite Palladium (AUXPD)',
-      description: 'Tokenized, physically allocated palladium. Each AUXPD token represents 1 gram of segregated, fully allocated palladium held in insured bank vaults.',
+      description: 'Tokenized palladium. Each AUXPD token represents 1 gram of physical palladium held in insured bank vaults.',
       provider: { '@id': 'https://auxite.io/#organization' },
       url: 'https://auxite.io/en/metals/auxpd',
       category: 'Tokenized Precious Metals',

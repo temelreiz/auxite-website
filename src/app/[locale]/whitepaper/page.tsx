@@ -14,18 +14,20 @@ export default async function WhitepaperPage() {
   const tableOfContents = [
     { num: '01', key: 'executiveSummary' },
     { num: '02', key: 'structuralInefficiencies' },
-    { num: '03', key: 'auxiteModel' },
-    { num: '04', key: 'allocationFramework' },
-    { num: '05', key: 'custodyArchitecture' },
-    { num: '06', key: 'liquidityExecution' },
-    { num: '07', key: 'riskFramework' },
-    { num: '08', key: 'yieldPrograms' },
-    { num: '09', key: 'legalStructure' },
-    { num: '10', key: 'technologyVerification' },
-    { num: '11', key: 'auxmSettlement' },
-    { num: '12', key: 'clientProfile' },
-    { num: '13', key: 'governanceTransparency' },
-    { num: '14', key: 'conclusion' },
+    { num: '03', key: 'howItWorks' },
+    { num: '04', key: 'tokens' },
+    { num: '05', key: 'custody' },
+    { num: '06', key: 'pricing' },
+    { num: '07', key: 'risks' },
+    { num: '08', key: 'yield' },
+    { num: '09', key: 'legal' },
+    { num: '10', key: 'regulatory' },
+    { num: '11', key: 'technology' },
+    { num: '12', key: 'cash' },
+    { num: '13', key: 'users' },
+    { num: '14', key: 'team' },
+    { num: '15', key: 'governance' },
+    { num: '16', key: 'status' },
   ];
 
   return (
@@ -107,11 +109,11 @@ export default async function WhitepaperPage() {
             </h2>
 
             <p style={{ color: 'var(--text-muted)', fontSize: '14px', marginBottom: '32px' }}>
-              6 {t('pages')} • PDF • 71 KB
+              8 {t('pages')} • PDF • 134 KB
             </p>
 
             <a
-              href="/documents/Auxite_Whitepaper_V2.0.pdf"
+              href="/documents/Auxite_Whitepaper_V3.1.pdf"
               target="_blank"
               className="btn-primary"
               style={{ textDecoration: 'none' }}
