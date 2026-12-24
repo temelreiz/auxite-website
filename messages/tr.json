@@ -667,6 +667,7 @@
     }
   },
   "footer": {
+    "keyFacts": "Temel bilgiler",
     "description": "Altın, gümüş, platin ve paladyum. Her token bir gram.",
     "products": "Metaller",
     "resources": "Kaynaklar",

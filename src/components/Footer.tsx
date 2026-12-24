@@ -2,12 +2,14 @@
 
 import { Link } from '@/i18n/routing';
 import Image from 'next/image';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 
 export default function Footer() {
   const t = useTranslations('footer');
   const tNav = useTranslations('nav');
   const tCommon = useTranslations('common');
+  // The facts page is written in English and Turkish.
+  const factsLocale = useLocale() === 'tr' ? 'tr' : 'en';
   const year = new Date().getFullYear();
 
   const productLinks = [
@@ -17,7 +19,8 @@ export default function Footer() {
     { href: '/metals/auxpd', label: 'AUXPD (Palladium)' },
   ];
 
-  const resourceLinks = [
+  const resourceLinks: { href: string; label: string; locale?: 'en' | 'tr' }[] = [
+    { href: '/blog/auxite-key-facts', label: t('keyFacts'), locale: factsLocale },
     { href: '/how-it-works', label: tNav('howItWorks') },
     { href: '/whitepaper', label: tNav('whitepaper') },
     { href: '/faq', label: tNav('faq') },
@@ -136,6 +139,7 @@ export default function Footer() {
                 <li key={link.href} style={{ marginBottom: '12px' }}>
                   <Link 
                     href={link.href}
+                    locale={link.locale}
                     style={{ 
                       color: 'var(--text-muted)', 
                       fontSize: '14px', 

@@ -15,7 +15,7 @@ export function priceMetadata(opts: {
     description: opts.description.slice(0, 160),
     alternates: { canonical: url, languages: alternates(opts.path) },
     robots: opts.indexable ? { index: true, follow: true } : { index: false, follow: true },
-    openGraph: { type: 'website', url, siteName: 'Auxite', title: opts.title, description: opts.description, locale: opts.locale },
-    twitter: { card: 'summary_large_image', title: opts.title, description: opts.description },
+    openGraph: { type: 'website', url, siteName: 'Auxite', title: opts.title, description: opts.description, locale: opts.locale, images: ['https://auxite.io/api/og'] },
+    twitter: { card: 'summary_large_image', title: opts.title, description: opts.description, images: ['https://auxite.io/api/og'] },
   };
 }

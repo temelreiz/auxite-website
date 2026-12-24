@@ -48,8 +48,8 @@ export async function generateMetadata(
     title,
     description,
     alternates: { canonical: url, languages },
-    openGraph: { type: 'website', url, siteName: 'Auxite', title, description, locale },
-    twitter: { card: 'summary_large_image', title, description },
+    openGraph: { type: 'website', url, siteName: 'Auxite', title, description, locale, images: ['https://auxite.io/api/og'] },
+    twitter: { card: 'summary_large_image', title, description, images: ['https://auxite.io/api/og'] },
   });
 }
 

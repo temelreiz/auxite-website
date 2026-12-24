@@ -667,6 +667,7 @@
     }
   },
   "footer": {
+    "keyFacts": "Key facts",
     "description": "Gold, silver, platinum and palladium. One gram per token.",
     "products": "Metals",
     "resources": "Resources",

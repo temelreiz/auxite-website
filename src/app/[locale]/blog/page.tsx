@@ -36,6 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       siteName: 'Auxite',
       title,
       description,
+      images: ['https://auxite.io/api/og'],
     },
   };
 }
