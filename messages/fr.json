@@ -655,7 +655,7 @@
     "hubMetaTitle": "Prix de l'or, de l'argent, du platine et du palladium au gramme",
     "hubMetaDescription": "Prix au gramme en direct de l'or, de l'argent, du platine et du palladium en USD, EUR, TRY, AED, SAR et RUB. Achetez dès 1 gramme sur Auxite.",
     "metalTitle": "{priceOf} au gramme aujourd'hui",
-    "metalSubtitle": "Prix spot au gramme, à l'once et au kilogramme en six devises, et prix d'achat et de vente Auxite.",
+    "metalSubtitle": "Prix spot au gramme et au kilogramme en six devises, et prix d'achat et de vente Auxite.",
     "metalMetaTitle": "{priceOf} au gramme aujourd'hui, en direct",
     "metalMetaDescription": "{priceOf} au gramme en USD, EUR, TRY, AED, SAR et RUB, mis à jour toutes les quelques minutes. Achetez dès 1 gramme sur Auxite.",
     "spokeTitle": "{priceOf} au gramme {currencyIn}",

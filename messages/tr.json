@@ -749,7 +749,7 @@
     "hubMetaTitle": "Altın, Gümüş, Platin ve Paladyum Gram Fiyatı",
     "hubMetaDescription": "Altın, gümüş, platin ve paladyumun USD, EUR, TRY, AED, SAR ve RUB cinsinden canlı gram fiyatı. Auxite'te 1 gramdan başlayın.",
     "metalTitle": "{priceOf} gram fiyatı",
-    "metalSubtitle": "Altı para biriminde gram, ons ve kilogram spot fiyatı ile Auxite alış ve satış fiyatı.",
+    "metalSubtitle": "Altı para biriminde gram ve kilogram spot fiyatı ile Auxite alış ve satış fiyatı.",
     "metalMetaTitle": "{priceOf} Gram Fiyatı, Canlı",
     "metalMetaDescription": "{priceOf} gram fiyatı USD, EUR, TRY, AED, SAR ve RUB cinsinden, birkaç dakikada bir güncellenir. Auxite'te 1 gramdan alın.",
     "spokeTitle": "{priceOf} gram fiyatı ({code})",

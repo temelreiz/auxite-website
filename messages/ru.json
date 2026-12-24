@@ -749,7 +749,7 @@
     "hubMetaTitle": "Цена золота, серебра, платины и палладия за грамм сегодня",
     "hubMetaDescription": "Цена за грамм золота, серебра, платины и палладия в USD, EUR, TRY, AED, SAR и RUB онлайн. Покупайте от 1 грамма в Auxite.",
     "metalTitle": "{priceOf} за грамм сегодня",
-    "metalSubtitle": "Спотовая цена за грамм, унцию и килограмм в шести валютах и цены покупки и продажи Auxite.",
+    "metalSubtitle": "Спотовая цена за грамм и килограмм в шести валютах и цены покупки и продажи Auxite.",
     "metalMetaTitle": "{priceOf} за грамм сегодня, онлайн",
     "metalMetaDescription": "{priceOf} за грамм в USD, EUR, TRY, AED, SAR и RUB, обновляется каждые несколько минут. Покупайте от 1 грамма в Auxite.",
     "spokeTitle": "{priceOf} за грамм {currencyIn}",
