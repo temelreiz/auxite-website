@@ -1,7 +1,8 @@
 ---
-title: "Auxite vs PAXG, Tether Gold and Kinesis: How Tokenized Precious Metals Actually Compare"
-description: "An honest, side-by-side look at the four most actively traded gold-backed tokens — backing, custody, audits, fees, redemption, and where each one quietly falls short."
+title: "Auxite vs PAXG, Tether Gold, Kinesis and VeraOne: Tokenized Metals Compared"
+description: "Tokenized gold, silver, platinum and palladium compared from the issuers' own pages: unit size, regulator, reserve reports, fees and physical redemption. Checked December 2026."
 date: "2026-06-05"
+updated: "2026-12-24"
 author: "Auxite Team"
 category: "Comparison"
 tags:
@@ -9,106 +10,57 @@ tags:
   - "PAXG"
   - "Tether Gold"
   - "Kinesis"
-  - "RWA"
-hero: "/blog/auxite-vs-paxg.jpg"
+  - "VeraOne"
 ---
+**Short answer (checked 24 December 2026).** PAXG has the strongest regulation and reserve reporting of the tokens here, but covers gold only. XAUT is a large gold token with a 50-ounce minimum when you buy from the issuer. Kinesis covers gold and silver. VeraOne and Auxite both offer gold, silver, platinum and palladium in one-gram tokens.
 
-If you're researching gold-backed tokens, you've probably narrowed it down to a handful of names: **PAXG** (Paxos Gold), **XAUT** (Tether Gold), **KAU** (Kinesis Gold), and **AUXG** (Auxite Gold). They all promise "1 token = 1 unit of physical gold." They all show you a custodian. They all publish *some* form of attestation.
+We run Auxite, so read this as an issuer's comparison. Every figure about another product comes from that issuer's own pages, listed at the end. Where we could not confirm something there, the table says so.
 
-So why pick one over another?
+## Side by side
 
-Below is the comparison we wish someone had handed us when we started building Auxite — the one that doesn't dodge the awkward details. Numbers and links are accurate as of June 2026; some product specs change quietly, so always verify with the issuer before allocating real capital.
+| | **PAXG** | **XAUT** | **KAU / KAG** | **VeraOne** | **Auxite** |
+|---|---|---|---|---|---|
+| Metals | Gold | Gold | Gold, silver | Gold, silver, platinum, palladium | Gold, silver, platinum, palladium |
+| One token | 1 troy ounce | 1 troy ounce | KAU: 1 gram | 1 gram | 1 gram |
+| Issuer | Paxos | TG Commodities, S.A. de C.V. | Kinesis | CrypCool SAS, France | Aurum Ledger Limited, Hong Kong |
+| Oversight stated by the issuer | OCC (US federal) | Not confirmed | Not confirmed | Registered with the French AMF as a digital asset provider | Company registered in Hong Kong; not a regulated trust company |
+| Reserve reports | Monthly, by KPMG | Reports published on its site | Twice a year, by Bureau Veritas | Third-party audits by ALS | Custodian BullionStar, audited by Bureau Veritas twice a year; [Auxite status](/trust-center/reserves) |
+| Networks | Ethereum and others, see issuer | Ethereum, BNB Chain | Kinesis network | Ethereum | Base, BNB Chain, Ethereum |
+| Storage fee | None | None | See issuer | See issuer | None |
+| Trading cost at the issuer | See issuer | 0.25% on purchase and redemption | See issuer | Shown in the quote | About 1–1.5% spread each way plus 0.35% per trade |
+| Smallest purchase from the issuer | Fractions of an ounce | 50 ounces | See issuer | See issuer | Fractions of a gram |
+| Physical redemption | Available, see issuer | Whole bars, up to 430 ounces, delivered in Switzerland | From 100 g gold or 200 oz silver, 0.45% + $100 + delivery | Into bars, or smaller amounts through retailers | From 100 g, silver from 31 kg |
 
-## The short answer
+## Which one fits which need
 
-- **PAXG** is the most regulated and the most liquid on centralised exchanges, but it's gold-only and the on-chain footprint is Ethereum mainnet — fees and finality reflect that.
-- **XAUT** is operationally similar to PAXG with a larger but less independent custody story; redemption is theoretical for most retail holders.
-- **KAU** lives inside the Kinesis Monetary System ecosystem and pays a yield from network fees, but only inside that ecosystem; portability is limited.
-- **AUXG** (and its siblings AUXS, AUXPT, AUXPD) covers all four monetary metals, settles on Base for low fees (and since December 2026 is also on BNB Chain and Ethereum), and pairs each issuance with a daily NAV feed on rwa.xyz and on-chain supply you can check against vault records.
+- **Regulated gold with regular independent reports:** PAXG.
+- **Large gold positions, bought through exchanges:** XAUT or PAXG.
+- **Gold and silver with an established audit record:** Kinesis.
+- **Platinum or palladium in grams:** VeraOne or Auxite.
+- **Four metals in one app, on low-fee networks, with card or crypto funding:** Auxite.
 
-The rest of this post is the long version.
+## Where Auxite is weaker
 
-## What "tokenized gold" should actually mean
+- **Reserve reports.** PAXG, Kinesis and VeraOne already have a history of published reports. Auxite's record is just beginning.
+- **Legal structure.** A holder's claim is against the issuer. There is no trust or other bankruptcy-remote structure.
+- **Track record.** The current contracts date from June 2026, and the tokens are small next to PAXG and XAUT.
 
-Check four things before you hold any tokenized precious metal:
+Auxite's custodian is BullionStar in Singapore, vault account **121916**. BullionStar states that Bureau Veritas audits its customers' stored bars twice a year. Anyone can enter the account number in BullionStar's public [Live Audit Report](https://www.bullionstar.com/vault/audit) and see what it holds.
 
-1. **Allocated metal** — your share is identified by serial-numbered bars, not a pooled claim on a balance sheet.
-2. **Segregated custody** — client metal is legally separated from the issuer's own balance sheet, so an issuer insolvency doesn't sweep your gold.
-3. **Independent attestation** — a real auditor (not the issuer's own staff) confirms the metal exists at a published cadence.
-4. **A working redemption path** — you, or an institution acting for you, can actually take the bar.
+## What to check before buying any metal token
 
-Ask these questions of every token, AUXG included. The table below shows where each one stands.
+1. Who is the issuer, and what is your legal claim if it fails?
+2. Who checks that the metal exists, and how often?
+3. What is the full cost of buying and selling back, including the spread?
+4. What is the smallest amount you can take as physical metal?
+5. Which contract address is the official one?
 
-## Side-by-side
+## Questions
 
-| | **AUXG (Auxite)** | **PAXG (Paxos)** | **XAUT (Tether Gold)** | **KAU (Kinesis)** |
-|---|---|---|---|---|
-| Issuer | Aurum Ledger Ltd (Hong Kong) | Paxos Trust Company (US, NYDFS-regulated) | TG Commodities Ltd (BVI) | Kinesis Money Ltd (Cayman / Liechtenstein) |
-| Unit of account | 1 token = 1 gram | 1 token = 1 troy ounce | 1 token = 1 troy ounce | 1 KAU = 1 gram |
-| Other metals on same platform | Silver, platinum, palladium (AUXS / AUXPT / AUXPD) | Gold only | Gold only | Silver (KAG) only |
-| Vault location | Insured bank vault | London (Brink's) | Switzerland | Switzerland, UK, US |
-| Custody model | Held through parties affiliated with the issuer; no bankruptcy-remote structure | Allocated, bankruptcy-remote | Allocated, segregated | Allocated, segregated |
-| Attestation | No third-party attestation yet; on-chain supply reconciled with vault records | WithumSmith+Brown (monthly) | BDO (semiannual) | Bureau Veritas / inventory audits |
-| Settlement chain | Base (L2); also BNB Chain and Ethereum since Dec 2026 | Ethereum L1 | Ethereum L1, Tron | Kinesis Blockchain (Stellar fork) |
-| Transaction cost (typical) | ~$0.01 | $2–$20 (gas-dependent) | $2–$20 ETH / ~$1 Tron | <$0.01 internal |
-| Issuance fee | Spread over spot, shown before each trade | 0.02% creation / 1.49% buy via Paxos | None disclosed; built into spread | 0.22% mint, 0.45% transfer |
-| Redemption to physical | Courier, pickup or vault transfer: 100 g+ (silver 31 kg+), 5–25 business days; cash with no minimum | 430-oz London Good Delivery bars only | 1 kg bars, 4–7 day notice | 1g+ via Kinesis Direct |
-| Yield on holdings | None; metal programs closed to new positions | None native | None | Holder + minter yield from network fees |
-| Public NAV feed | rwa.xyz, daily | Paxos site | Tether reserves page | Kinesis dashboard |
+**Are there tokens for platinum and palladium?** Yes. VeraOne and Auxite both list one-gram tokens for each. See our guides to [tokenized platinum](/blog/tokenized-platinum-guide) and [tokenized palladium](/blog/tokenized-palladium-guide).
 
-## Where each product quietly falls short
+**Is a gram token cheaper than an ounce token?** Not by itself. The unit is smaller, so you can start with less money, but the cost depends on the spread and fees.
 
-### PAXG
+## Sources
 
-PAXG is the institutional benchmark and deserves the reputation. Paxos Trust is a chartered New York limited-purpose trust company, and the monthly attestations are the cleanest in the space. The trade-off is everything else: it's gold-only, you settle on Ethereum L1 (so a 5-gram transfer can cost more than a small purchase), and physical redemption is gated to 430-oz London Good Delivery bars — a structural choice that prices retail holders out of the redemption story.
-
-For an institution that just needs a regulated, auditable gold position on Ethereum, PAXG is hard to beat. For anyone who actually wants to move metal in and out, it's a holding instrument, not a payment one.
-
-### XAUT (Tether Gold)
-
-XAUT is operationally similar to PAXG: 1 token = 1 troy ounce, allocated bars, Swiss vault. The harder question is the **issuer**. TG Commodities is a Tether-affiliated BVI entity, attested semiannually by BDO. The metal exists; the governance and disclosure cadence are lighter than Paxos's, and BVI law gives less recourse than New York trust law if something goes wrong.
-
-Redemption is real — 1 kg bars, 4–7 day notice — but functionally retail-inaccessible. Most XAUT changes hands on centralised exchanges and is held for price exposure rather than as a claim on bars.
-
-### KAU (Kinesis Gold)
-
-Kinesis is a different design entirely: it runs its own blockchain (a Stellar fork) and pays a yield on holdings, sourced from the transaction fees of its proprietary network. Allocated metal is real, audits are conducted. The catch is **portability**. KAU lives inside the Kinesis ecosystem; it doesn't ship to mainnet liquidity, it doesn't compose with DeFi, and the yield only exists as long as the network's own transaction volume holds up.
-
-If you're committed to using Kinesis as a daily-spend metal-backed currency, the model is internally consistent. If you want a token that travels — to Base, to Ethereum, into DEX liquidity, into a custodian's reporting stack — KAU is the wrong tool.
-
-### AUXG (Auxite)
-
-We'll be direct about our own gaps because nothing here is closer to magic than the others:
-
-- **Custody concentration**: AUXG metal currently sits in a single insured bank vault. A second vault is on the roadmap, but as of this writing it's single-vault.
-- **Issuer geography**: Aurum Ledger Ltd is a Hong Kong limited company. Hong Kong is a credible commercial jurisdiction but is not a chartered trust jurisdiction the way New York is for Paxos.
-- **Attestation**: We don't have a third-party attestation yet. Reserves are shown as on-chain supply reconciled against vault records, which is weaker than PAXG's multi-year independent attestations.
-- **Bar-level allocation**: holdings are allocated from vault pools; a published serial-numbered bar list is not available yet.
-
-What we believe we do better:
-
-- **All four monetary metals on one rail.** AUXG, AUXS, AUXPT, AUXPD share custody, settlement, and reporting. Reallocating between gold and silver is a single on-chain transaction, not a sell-buy round trip.
-- **Base as the home chain.** A real transfer on Base costs about a cent, so the token is usable, not just holdable. Since December 2026 the same tokens are also on BNB Chain and Ethereum.
-- **Daily NAV published to rwa.xyz**.
-
-## What "fully allocated" actually requires
-
-A useful sanity check before allocating real money to *any* of these tokens:
-
-- **Bar list or weight list**: ask the issuer for it. Allocated metal has serial numbers.
-- **Auditor identity and engagement scope**: not just "audited" — *who*, *how often*, and *do they verify physical existence or just records*.
-- **Insolvency walk-through**: if the issuer fails tomorrow, name the legal entity that holds the bars and the trust instrument that protects them.
-- **A redemption test**: even if you have no intention of redeeming, the redemption path tells you whether the bar story is real.
-
-If any of those four answers come back slow, defensive, or "contact our sales team," that itself is information.
-
-## Practical takeaways
-
-- **You want regulated, gold-only, Ethereum-native, willing to wear the gas costs?** PAXG.
-- **You're an institutional XAUT user with an existing operational pipeline to Tether?** XAUT works.
-- **You're committed to the Kinesis monetary thesis and want yield from inside that ecosystem?** KAU.
-- **You want all four metals, low-cost settlement on Base, and daily public NAV?** AUXG / AUXS / AUXPT / AUXPD.
-
-There's no single "best" tokenized metal — there are different design choices, each with real trade-offs. Pick the one whose trade-offs you can defend.
-
-If you want to look at the AUXG side of that comparison in detail, the [Trust Center](/trust-center) lays out custody, attestation, and reserves; the [Whitepaper](/whitepaper) covers the legal and technical architecture; and [vault.auxite.io](https://vault.auxite.io) is the platform itself.
+[Paxos](https://www.paxos.com/pax-gold), [Paxos attestation reports](https://www.paxos.com/transparency/paxg), [Tether Gold FAQ](https://gold.tether.to/faq), [Kinesis fees](https://kinesis.money/about-us/fees/), [Kinesis audits](https://kinesis.money/audits/), [VeraOne](https://veraone.io/en/), [Auxite fees](https://auxite.io/en/fees), [Auxite supply feed](https://vault.auxite.io/api/supply). Product terms change, so confirm with the issuer before you buy. This page is information, not investment advice.

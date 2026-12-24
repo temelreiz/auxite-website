@@ -1,5 +1,5 @@
 import { MetadataRoute } from 'next';
-import { listAllPostParams, BLOG_LOCALES, listAllSlugs } from '@/lib/blog';
+import { listAllPostParams, postDate } from '@/lib/blog';
 import { indexablePaths } from '@/lib/prices';
 
 const primaryLocales = ['en', 'tr'];
@@ -122,7 +122,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     if (languages['en']) languages['x-default'] = languages['en'];
     sitemapEntries.push({
       url,
-      lastModified: new Date(),
+      lastModified: new Date(postDate(slug, locale)),
       changeFrequency: 'monthly',
       priority: primaryLocales.includes(locale) ? 0.7 : 0.5,
       alternates: { languages },

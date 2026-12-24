@@ -15,6 +15,7 @@ export interface BlogPostFrontmatter {
   title: string;
   description: string;
   date: string; // ISO 8601, e.g. "2026-06-05"
+  updated?: string; // last content check, ISO 8601
   author: string; // author slug, e.g. "auxite-team"
   hero?: string; // path under /public, e.g. "/blog/auxite-vs-paxg.jpg"
   tags?: string[];
@@ -124,6 +125,12 @@ export function listPosts(locale: string): BlogPostSummary[] {
   }
 
   return summaries.sort((a, b) => (a.date < b.date ? 1 : -1));
+}
+
+/** When a post's content last changed, for the sitemap. */
+export function postDate(slug: string, locale: BlogLocale): string {
+  const fm = matter(readPostFile(slug, locale)?.raw ?? '').data as Partial<BlogPostFrontmatter>;
+  return fm.updated ?? fm.date ?? '2026-06-05';
 }
 
 /**
