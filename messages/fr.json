@@ -573,6 +573,7 @@
     }
   },
   "footer": {
+    "keyFacts": "Auxite en bref",
     "description": "Or, argent, platine et palladium. Un gramme par token.",
     "products": "Métaux",
     "resources": "Ressources",

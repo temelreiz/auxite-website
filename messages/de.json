@@ -573,6 +573,7 @@
     }
   },
   "footer": {
+    "keyFacts": "Fakten zu Auxite",
     "description": "Gold, Silber, Platin und Palladium. Ein Gramm pro Token.",
     "products": "Metalle",
     "resources": "Ressourcen",

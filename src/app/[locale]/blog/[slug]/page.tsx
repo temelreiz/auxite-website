@@ -26,7 +26,21 @@ marked.setOptions({ gfm: true, breaks: false });
 // Posts link to pages as /fees; without a language in front that is a 404.
 const NO_LOCALE = new RegExp(`href="/(?!/|(?:${routing.locales.join('|')})(?:[/"#?]))(?![^"]*\\.[a-z0-9]+")`, 'g');
 const renderBody = (body: string, locale: string) =>
-  (marked.parse(body, { async: false }) as string).replace(NO_LOCALE, `href="/${locale}/`);
+  (marked.parse(body, { async: false }) as string)
+    .replace(NO_LOCALE, `href="/${locale}/`)
+    // A two-column fact table has no headings; drop the empty bar.
+    .replace(/<thead>\s*<tr>\s*(?:<th>\s*<\/th>\s*)+<\/tr>\s*<\/thead>/g, '');
+
+// "**Question?** Answer" paragraphs, the way posts write their questions.
+const readFaq = (body: string) =>
+  [...body.matchAll(/^\*\*([^*\n]+[?؟])\*\* (.+)$/gm)].map(([, question, answer]) => ({
+    '@type': 'Question',
+    name: question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: answer.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*`]/g, ''),
+    },
+  }));
 
 const BASE_URL = 'https://auxite.io';
 
@@ -79,7 +93,7 @@ export async function generateMetadata({
       title: post.title,
       description: post.description,
       images: [ogImage],
-      creator: '@auxite',
+      creator: '@AuxiteGlobal',
     },
   };
 }
@@ -113,10 +127,11 @@ export default async function BlogPostPage({
     publisher: {
       '@type': 'Organization',
       name: 'Auxite',
-      logo: { '@type': 'ImageObject', url: `${BASE_URL}/logo.png` },
+      logo: { '@type': 'ImageObject', url: `${BASE_URL}/auxite-wallet-logo.png` },
     },
     inLanguage: locale,
   };
+  const faq = readFaq(post.body);
 
   // Show language switcher when the post exists in more than one locale.
   const otherLocales = post.availableLocales.filter((l) => l !== post.locale);
@@ -128,6 +143,14 @@ export default async function BlogPostPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
       />
+      {faq.length > 0 && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq }),
+          }}
+        />
+      )}
 
       <section className="mobile-pt" style={{ paddingTop: '160px', paddingBottom: '80px', position: 'relative', overflow: 'hidden' }}>
         <div className="hero-grid-overlay"></div>

@@ -61,7 +61,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: t('title'),
       description: t('description'),
       images: [`${baseUrl}/api/og`],
-      creator: '@auxite',
+      creator: '@AuxiteGlobal',
     },
     alternates: {
       languages: {
@@ -121,6 +121,7 @@ function buildJsonLd(locale: string) {
           '@id': 'https://auxiteglobal.com/#organization',
           name: 'Aurum Ledger Limited',
           alternateName: ['Auxite Global'],
+          leiCode: '984500E5EA42B2D4EB97',
           url: 'https://auxiteglobal.com',
         },
         sameAs: [

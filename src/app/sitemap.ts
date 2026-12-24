@@ -76,7 +76,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
       sitemapEntries.push({
         url,
-        lastModified: new Date(),
         changeFrequency: getChangeFrequency(page),
         priority: getPagePriority(page, locale),
         alternates: {

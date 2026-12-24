@@ -36,24 +36,17 @@ export async function pageMetadata(
   overrides: Partial<Metadata> = {},
 ): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace });
-  const titleParts: string[] = [];
-
-  try { titleParts.push(t('title')); } catch {}
-  try {
-    const h = t('titleHighlight');
-    if (h) titleParts.push(h);
-  } catch {}
+  // A missing key makes t() return the key itself, which then shows up as the
+  // page title in search results. Ask first.
+  const read = (key: string) => (t.has(key as any) ? t(key as any) : '');
+  const titleParts = [read('title'), read('titleHighlight')].filter(Boolean);
 
   // Parent layout template `%s | Auxite` will append the suffix automatically.
   const pageTitle = stripHighlight(titleParts.join(' '));
   const fullTitle = pageTitle || 'Auxite | The Digital Form of Tradition';
 
-  let description = '';
-  try { description = t('subtitle'); } catch {}
-  if (!description) {
-    try { description = t('description' as any); } catch {}
-  }
-  description = (description || 'Gold, silver, platinum and palladium tokens. One token represents one gram of physical metal.').slice(0, 155);
+  const text = read('subtitle') || read('description') || read('warningContent');
+  const description = (text || 'Gold, silver, platinum and palladium tokens. One token represents one gram of physical metal.').slice(0, 155);
 
   const path = ROUTES[namespace] ?? '';
   const url = path ? `${BASE_URL}/${locale}/${path}` : `${BASE_URL}/${locale}`;
@@ -80,11 +73,13 @@ export async function pageMetadata(
       title: fullTitle,
       description,
       locale,
+      images: [`${BASE_URL}/api/og`],
     },
     twitter: {
       card: 'summary_large_image',
       title: fullTitle,
       description,
+      images: [`${BASE_URL}/api/og`],
     },
     ...overrides,
   };
