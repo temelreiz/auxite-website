@@ -22,7 +22,7 @@ Official contracts on Base:
 - [Fees](https://auxite.io/en/fees): live spread and round-trip cost per metal
 - [Reserve verification](https://auxite.io/en/trust-center/reserves): what has and has not been verified
 - [Risk](https://auxite.io/en/trust-center/risk): risks for holders
-- [Whitepaper](https://auxite.io/documents/Auxite_Whitepaper_V3.1.pdf): full description
+- [Whitepaper](https://auxite.io/documents/Auxite_Whitepaper_V3.2.pdf): full description
 
 ## Guides
 
