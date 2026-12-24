@@ -10,19 +10,23 @@
 
 import { notFound } from 'next/navigation';
 import { marked } from 'marked';
-import { Link } from '@/i18n/routing';
+import { Link, routing } from '@/i18n/routing';
 import { getTranslations } from 'next-intl/server';
 import type { Metadata } from 'next';
 import {
   getPost,
   listAllPostParams,
-
   type BlogLocale,
 } from '@/lib/blog';
 
 // GFM gives us tables (the post has a comparison table) + strikethrough
 // + autolinks. `breaks: false` keeps standard paragraph behavior.
 marked.setOptions({ gfm: true, breaks: false });
+
+// Posts link to pages as /fees; without a language in front that is a 404.
+const NO_LOCALE = new RegExp(`href="/(?!/|(?:${routing.locales.join('|')})(?:[/"#?]))(?![^"]*\\.[a-z0-9]+")`, 'g');
+const renderBody = (body: string, locale: string) =>
+  (marked.parse(body, { async: false }) as string).replace(NO_LOCALE, `href="/${locale}/`);
 
 const BASE_URL = 'https://auxite.io';
 
@@ -235,7 +239,7 @@ export default async function BlogPostPage({
               without sanitizing. */}
           <div
             className="blog-content"
-            dangerouslySetInnerHTML={{ __html: marked.parse(post.body, { async: false }) as string }}
+            dangerouslySetInnerHTML={{ __html: renderBody(post.body, locale) }}
           />
 
           {/* CTA footer */}
