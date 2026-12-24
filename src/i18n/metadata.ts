@@ -13,7 +13,6 @@ const ROUTES: Record<string, string> = {
   vaults: 'vaults',
   faq: 'faq',
   contact: 'contact',
-  team: 'team',
   roadmap: 'roadmap',
   legal: 'legal',
   terms: 'legal/terms',

@@ -160,7 +160,7 @@ export default function SupportChat() {
         <button
           onClick={() => setOpen(true)}
           aria-label={t.open}
-          className="fixed bottom-5 right-5 z-[60] flex h-14 w-14 items-center justify-center rounded-full bg-[#C6A15B] text-[#0B0F1A] shadow-lg shadow-black/40 transition hover:opacity-90"
+          className="fixed bottom-5 right-5 z-[60] flex h-14 w-14 items-center justify-center rounded-full bg-[#C6A15B] text-[#07122e] shadow-lg shadow-black/40 transition hover:opacity-90"
         >
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
             <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
@@ -169,10 +169,10 @@ export default function SupportChat() {
       )}
 
       {open && (
-        <div dir={rtl ? "rtl" : "ltr"} className="fixed bottom-5 right-5 z-[60] flex h-[min(560px,calc(100vh-2.5rem))] w-[min(380px,calc(100vw-2.5rem))] flex-col overflow-hidden rounded-2xl border border-[#2a3142] bg-[#0d131d] shadow-2xl shadow-black/50">
-          <div className="flex items-center justify-between border-b border-[#2a3142] bg-[#0B0F1A] px-4 py-3">
+        <div dir={rtl ? "rtl" : "ltr"} className="fixed bottom-5 right-5 z-[60] flex h-[min(560px,calc(100vh-2.5rem))] w-[min(380px,calc(100vw-2.5rem))] flex-col overflow-hidden rounded-2xl border border-[#26376a] bg-[#0d1b3e] shadow-2xl shadow-black/50">
+          <div className="flex items-center justify-between border-b border-[#26376a] bg-[#07122e] px-4 py-3">
             <div className="flex items-center gap-2">
-              <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#C6A15B] text-sm font-bold text-[#0B0F1A]">A</span>
+              <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#C6A15B] text-sm font-bold text-[#07122e]">A</span>
               <p className="text-sm font-semibold text-white">{t.title}</p>
             </div>
             <button onClick={() => setOpen(false)} aria-label={t.close} className="text-slate-400 hover:text-white">
@@ -181,14 +181,14 @@ export default function SupportChat() {
           </div>
 
           <div ref={scrollRef} className="flex-1 space-y-3 overflow-y-auto px-4 py-4 text-sm">
-            <div className="rounded-lg bg-[#161d2b] px-3 py-2 text-slate-200">{t.greeting}</div>
+            <div className="rounded-lg bg-[#162650] px-3 py-2 text-slate-200">{t.greeting}</div>
             {messages.map((m, i) => (
               <div key={i} className={m.role === "user" ? "flex justify-end" : "flex justify-start"}>
                 <div
                   className={
                     m.role === "user"
-                      ? "max-w-[85%] whitespace-pre-wrap rounded-lg bg-[#C6A15B] px-3 py-2 text-[#0B0F1A]"
-                      : "max-w-[85%] whitespace-pre-wrap rounded-lg bg-[#161d2b] px-3 py-2 text-slate-200"
+                      ? "max-w-[85%] whitespace-pre-wrap rounded-lg bg-[#C6A15B] px-3 py-2 text-[#07122e]"
+                      : "max-w-[85%] whitespace-pre-wrap rounded-lg bg-[#162650] px-3 py-2 text-slate-200"
                   }
                 >
                   {m.content || (busy && i === messages.length - 1 ? "…" : "")}
@@ -203,7 +203,7 @@ export default function SupportChat() {
             </a>
           </div>
 
-          <div className="flex items-end gap-2 border-t border-[#2a3142] bg-[#0B0F1A] px-3 py-3">
+          <div className="flex items-end gap-2 border-t border-[#26376a] bg-[#07122e] px-3 py-3">
             <textarea
               value={input}
               onChange={(e) => setInput(e.target.value)}
@@ -215,18 +215,18 @@ export default function SupportChat() {
               }}
               rows={1}
               placeholder={t.placeholder}
-              className="max-h-28 flex-1 resize-none rounded-lg border border-[#2a3142] bg-[#0d131d] px-3 py-2 text-sm text-white placeholder-slate-500 focus:border-[#C6A15B] focus:outline-none"
+              className="max-h-28 flex-1 resize-none rounded-lg border border-[#26376a] bg-[#0d1b3e] px-3 py-2 text-sm text-white placeholder-slate-500 focus:border-[#C6A15B] focus:outline-none"
             />
             <button
               onClick={() => void send()}
               disabled={busy || !input.trim()}
               aria-label="Send"
-              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#C6A15B] text-[#0B0F1A] hover:opacity-90 disabled:opacity-40"
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#C6A15B] text-[#07122e] hover:opacity-90 disabled:opacity-40"
             >
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m22 2-7 20-4-9-9-4Z" /><path d="M22 2 11 13" /></svg>
             </button>
           </div>
-          <p className="bg-[#0B0F1A] px-3 pb-2 text-[10px] leading-tight text-slate-500">{t.disclaimer}</p>
+          <p className="bg-[#07122e] px-3 pb-2 text-[10px] leading-tight text-slate-500">{t.disclaimer}</p>
         </div>
       )}
     </>

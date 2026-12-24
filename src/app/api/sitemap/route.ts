@@ -25,7 +25,6 @@ const pages = [
   '/whitepaper',
   '/vaults',
   '/roadmap',
-  '/team',
   '/legal',
   '/legal/terms',
   '/legal/privacy',

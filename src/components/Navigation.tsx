@@ -57,7 +57,7 @@ export default function Navigation() {
         right: 0,
         zIndex: 50,
         padding: '16px 0',
-        background: isScrolled ? 'rgba(11, 14, 17, 0.95)' : 'transparent',
+        background: isScrolled ? 'rgba(7, 18, 46, 0.96)' : 'transparent',
         backdropFilter: isScrolled ? 'blur(20px)' : 'none',
         WebkitBackdropFilter: isScrolled ? 'blur(20px)' : 'none',
         borderBottom: isScrolled ? '1px solid var(--line)' : 'none',
@@ -137,7 +137,6 @@ export default function Navigation() {
                   fontWeight: 600,
                   fontSize: '13px',
                   textDecoration: 'none',
-                  boxShadow: '0 4px 16px rgba(201,162,77,0.25)'
                 }}
               >
                 {t('launchApp')}

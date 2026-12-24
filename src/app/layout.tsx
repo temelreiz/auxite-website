@@ -143,7 +143,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-        <meta name="theme-color" content="#0B1121" />
+        <meta name="theme-color" content="#07122e" />
         {/* Microsoft Ads UET (tag 187285572). Ads land here, so this page stores the
             msclkid; the sign_up / purchase events fire on vault.auxite.io. Consent
             starts denied unless the visitor already accepted (src/lib/consent.ts). */}
@@ -179,7 +179,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body style={{ fontFamily: "'Inter', sans-serif", margin: 0, padding: 0, background: '#0B1121', color: '#E8E8E8' }}>
+      <body style={{ fontFamily: "'Inter', sans-serif", margin: 0, padding: 0, background: '#07122e', color: '#E8E8E8' }}>
         {/* Google Tag Manager (noscript) */}
         <noscript>
           <iframe

@@ -7,6 +7,7 @@
 // domain) cannot be tied back to the ad.
 
 import { useEffect, useState } from 'react';
+import s from './site.module.css';
 
 const REGISTER = 'https://vault.auxite.io/auth/register';
 const KEEP = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'gbraid', 'wbraid', 'msclkid'];
@@ -25,11 +26,6 @@ export default function BasketCta({ label }: { label: string }) {
   }, []);
 
   return (
-    <a href={href} className="btn-primary" style={{ textDecoration: 'none' }}>
-      {label}
-      <svg style={{ width: '16px', height: '16px' }} fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-      </svg>
-    </a>
+    <a href={href} className={s.button}>{label}</a>
   );
 }

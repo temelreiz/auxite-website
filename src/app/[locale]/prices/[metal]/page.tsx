@@ -6,7 +6,7 @@ import {
   CURRENCIES, METALS, METAL_KEYS, convert, formatMoney, formatUtc, getHistory, getPrices, isIndexable, isMetal, vaultCta, type MetalKey,
 } from '@/lib/prices';
 import { priceMetadata } from '@/lib/prices-meta';
-import { Breadcrumbs, Card, Cta, DataTable, LinkList, PageShell, Sparkline, Stat } from '@/components/prices/PriceBlocks';
+import { Breadcrumbs, Card, Cta, DataTable, LinkList, PageShell, Sparkline, PriceHead, Stats } from '@/components/prices/PriceBlocks';
 
 export const revalidate = 300;
 
@@ -50,23 +50,14 @@ export default async function MetalPricePage({ params }: { params: Promise<Param
         ]}
       />
 
-      <div style={{ marginBottom: 28 }}>
-        <span className="badge badge-gold" style={{ display: 'inline-flex' }}>{t('badge')}</span>
-        <h1 style={{ fontFamily: "'Inter', sans-serif", fontSize: 36, fontWeight: 700, color: 'var(--text-primary)', margin: '16px 0 12px', lineHeight: 1.15 }}>
-          {t('metalTitle', { priceOf: t(`metal.${metal}`) })}
-        </h1>
-        <p style={{ color: 'var(--text-secondary)', fontSize: 16, lineHeight: 1.7, margin: '0 0 6px' }}>{t('metalSubtitle')}</p>
-        {prices?.spotAsOf ? (
-          <p style={{ fontSize: 13, color: 'var(--text-muted)', margin: 0 }}>{t('updated', { time: formatUtc(prices.spotAsOf, locale) })}</p>
-        ) : null}
-      </div>
+      <PriceHead title={t('metalTitle', { priceOf: t(`metal.${metal}`) })} lead={t('metalSubtitle')} note={prices?.spotAsOf ? t('updated', { time: formatUtc(prices.spotAsOf, locale) }) : null} />
 
-      <div className="grid-3" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 16, marginBottom: 20 }}>
-        <Stat label={t('spot')} value={usd(q?.spotUsdPerGram)} />
-        <Stat label={t('auxiteBuy')} value={usd(q?.buyUsdPerGram)} />
-        <Stat label={t('auxiteSell')} value={usd(q?.sellUsdPerGram)} />
-      </div>
-      <p style={{ fontSize: 13, color: 'var(--text-muted)', margin: '0 0 24px' }}>{t('spreadNote')}</p>
+      <Stats items={[
+        { label: t('spot'), value: usd(q?.spotUsdPerGram) },
+        { label: t('auxiteBuy'), value: usd(q?.buyUsdPerGram) },
+        { label: t('auxiteSell'), value: usd(q?.sellUsdPerGram) },
+      ]} />
+      <p style={{ fontSize: 14, color: 'var(--text-muted)', margin: '0 0 24px' }}>{t('spreadNote')}</p>
 
       <Card title={t('otherCurrencies')}>
         <DataTable
@@ -75,7 +66,7 @@ export default async function MetalPricePage({ params }: { params: Promise<Param
             const g = convert(q?.spotUsdPerGram, c, prices);
             const f = (grams: number) => (g !== null ? formatMoney(g * grams, c, locale)! : '—');
             return [
-              <Link key={c} href={`/prices/${metal}/${c}`} style={{ color: 'var(--aux-gold, #C6A15B)' }}>{`${t(`currency.${c}.name`)} (${c.toUpperCase()})`}</Link>,
+              <Link key={c} href={`/prices/${metal}/${c}`}>{`${t(`currency.${c}.name`)} (${c.toUpperCase()})`}</Link>,
               f(1),
               f(31.1035),
               f(1000),
@@ -87,11 +78,11 @@ export default async function MetalPricePage({ params }: { params: Promise<Param
       {histVals.length >= 7 && (
         <Card title={t('historyTitle')}>
           <Sparkline values={histVals} label={t('historyTitle')} />
-          <div className="grid-3" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 16 }}>
-            <Stat label={t('high')} value={usd(history?.high)} />
-            <Stat label={t('low')} value={usd(history?.low)} />
-            <Stat label={t('average')} value={usd(history?.average)} />
-          </div>
+          <Stats items={[
+            { label: t('high'), value: usd(history?.high) },
+            { label: t('low'), value: usd(history?.low) },
+            { label: t('average'), value: usd(history?.average) },
+          ]} />
         </Card>
       )}
 
@@ -105,7 +96,7 @@ export default async function MetalPricePage({ params }: { params: Promise<Param
         ]}
       />
 
-      <p style={{ fontSize: 12, color: 'var(--text-muted)', lineHeight: 1.6 }}>{t('disclaimer')}</p>
+      <p style={{ fontSize: 14, color: 'var(--text-muted)', lineHeight: 1.6 }}>{t('disclaimer')}</p>
     </PageShell>
   );
 }

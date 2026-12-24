@@ -7,7 +7,7 @@
 //     gesture (otherwise autoplay is blocked after the ~10–30s generation).
 //   • voice      — periodic spoken market update (/api/radio/audio) that DUCKS
 //     the music while it plays, then restores it. Music is primary; the first
-//     market update only comes after a few minutes (or the 📢 button).
+//     market update only comes after a few minutes (or the button).
 // Off by default. The ✕ hides it for the current view (comes back on reload).
 
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -160,10 +160,10 @@ export default function RadioWidget() {
   return (
     <div className="fixed bottom-4 left-4 z-[60] select-none">
       {open && (
-        <div className="mb-2 w-72 rounded-2xl bg-zinc-900/95 backdrop-blur border border-[#BFA181]/30 shadow-2xl shadow-black/40 p-4 text-white">
+        <div className="mb-2 w-72 rounded-2xl bg-[#0d1b3e] backdrop-blur border border-[#BFA181]/30 shadow-2xl shadow-black/40 p-4 text-white">
           <div className="flex items-center justify-between mb-3">
             <div className="flex items-center gap-2">
-              <span className={`text-lg ${on ? "animate-pulse" : ""}`}>📻</span>
+              <span className={`text-lg ${on ? "animate-pulse" : ""}`}><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><path d="M4 10v4M8 6v12M12 9v6M16 4v16M20 10v4" /></svg></span>
               <div>
                 <div className="text-sm font-semibold leading-none">Auxite Radio</div>
                 <div className="text-[10px] text-[#BFA181] mt-0.5">{speaking ? (segTitle || "On air…") : on ? "♪ Music" : highlight ? "👇 Tap play to listen" : TAGLINE[lang]}</div>
@@ -180,11 +180,11 @@ export default function RadioWidget() {
                 : <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>}
             </button>
             <button onClick={playStationId} disabled={!on || speaking}
-              className="px-3 py-2 rounded-lg bg-zinc-800 hover:bg-zinc-700 disabled:opacity-40 text-xs font-medium" title="Station ID">📢 Now</button>
+              className="px-3 py-2 rounded-lg bg-[#162650] hover:bg-[#1d3063] disabled:opacity-40 text-xs font-medium" title="Station ID">Now</button>
             <div className="flex gap-1 ml-auto">
               {LANGS.map((l) => (
                 <button key={l.id} onClick={() => pickLang(l.id)}
-                  className={`px-1.5 py-1 rounded-md text-[11px] font-medium ${lang === l.id ? "bg-[#BFA181] text-black" : "bg-zinc-800 text-slate-300 hover:bg-zinc-700"}`}>{l.label}</button>
+                  className={`px-1.5 py-1 rounded-md text-[11px] font-medium ${lang === l.id ? "bg-[#BFA181] text-black" : "bg-[#162650] text-slate-300 hover:bg-[#1d3063]"}`}>{l.label}</button>
               ))}
             </div>
           </div>
@@ -193,8 +193,8 @@ export default function RadioWidget() {
 
       <div className="flex items-center gap-1">
         <button onClick={() => setOpen((o) => !o)}
-          className={`group flex items-center gap-2 rounded-full pl-3 pr-4 py-2 bg-zinc-900/95 border border-[#BFA181]/40 shadow-lg text-white hover:border-[#BFA181] transition ${on ? "ring-2 ring-[#BFA181]/50" : ""}`}>
-          <span className={`text-base ${on ? "animate-pulse" : ""}`}>📻</span>
+          className={`group flex items-center gap-2 rounded-full pl-3 pr-4 py-2 bg-[#0d1b3e] border border-[#BFA181]/40 shadow-lg text-white hover:border-[#BFA181] transition ${on ? "ring-2 ring-[#BFA181]/50" : ""}`}>
+          <span className={`text-base ${on ? "animate-pulse" : ""}`}><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><path d="M4 10v4M8 6v12M12 9v6M16 4v16M20 10v4" /></svg></span>
           <span className="text-xs font-medium">{on ? (speaking ? "Update" : "On air") : "Radio"}</span>
         </button>
         {!open && (

@@ -6,7 +6,7 @@ import {
   isCurrency, isIndexable, isMetal, rateSource, vaultCta, type CurrencyKey, type MetalKey,
 } from '@/lib/prices';
 import { priceMetadata } from '@/lib/prices-meta';
-import { Breadcrumbs, Card, Cta, DataTable, LinkList, PageShell, Sparkline, Stat } from '@/components/prices/PriceBlocks';
+import { Breadcrumbs, Card, Cta, DataTable, LinkList, PageShell, Sparkline, PriceHead, Stats } from '@/components/prices/PriceBlocks';
 
 export const revalidate = 300;
 
@@ -68,26 +68,17 @@ export default async function MetalCurrencyPricePage({ params }: { params: Promi
         ]}
       />
 
-      <div style={{ marginBottom: 28 }}>
-        <span className="badge badge-gold" style={{ marginBottom: 16, display: 'inline-flex' }}>{t('badge')}</span>
-        <h1 style={{ fontFamily: "'Inter', sans-serif", fontSize: 36, fontWeight: 700, color: 'var(--text-primary)', margin: '12px 0 12px', lineHeight: 1.15 }}>
-          {t.has(`local.${metal}_${currency}.title`) ? t(`local.${metal}_${currency}.title`) : t('spokeTitle', vars)}
-        </h1>
-        <p className="font-mono text-gold-gradient" style={{ fontSize: 40, fontWeight: 700, margin: '0 0 6px' }}>
-          {spotLocal !== null ? formatMoney(spotLocal, currency, locale) : t('unavailable')}
-        </p>
-        <p style={{ fontSize: 13, color: 'var(--text-muted)', margin: 0 }}>
-          {t('spot')}
-          {prices?.spotAsOf ? ` · ${t('updated', { time: formatUtc(prices.spotAsOf, locale) })}` : ''}
-        </p>
-      </div>
+      <PriceHead
+        title={t.has(`local.${metal}_${currency}.title`) ? t(`local.${metal}_${currency}.title`) : t('spokeTitle', vars)}
+        note={prices?.spotAsOf ? t('updated', { time: formatUtc(prices.spotAsOf, locale) }) : null}
+      />
 
-      <div className="grid-3" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 16, marginBottom: 20 }}>
-        <Stat label={t('spot')} value={money(q?.spotUsdPerGram)} />
-        <Stat label={t('auxiteBuy')} value={money(q?.buyUsdPerGram)} />
-        <Stat label={t('auxiteSell')} value={money(q?.sellUsdPerGram)} />
-      </div>
-      <p style={{ fontSize: 13, color: 'var(--text-muted)', margin: '0 0 24px' }}>{t('spreadNote')}</p>
+      <Stats items={[
+        { label: t('spot'), value: money(q?.spotUsdPerGram) },
+        { label: t('auxiteBuy'), value: money(q?.buyUsdPerGram) },
+        { label: t('auxiteSell'), value: money(q?.sellUsdPerGram) },
+      ]} />
+      <p style={{ fontSize: 14, color: 'var(--text-muted)', margin: '0 0 24px' }}>{t('spreadNote')}</p>
 
       <Card title={t('weightTitle')}>
         <DataTable
@@ -113,11 +104,11 @@ export default async function MetalCurrencyPricePage({ params }: { params: Promi
         {histVals.length >= 7 ? (
           <>
             <Sparkline values={histVals} label={t('historyTitle')} />
-            <div className="grid-3" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 16 }}>
-              <Stat label={t('high')} value={toLocal(history?.high)} />
-              <Stat label={t('low')} value={toLocal(history?.low)} />
-              <Stat label={t('average')} value={toLocal(history?.average)} />
-            </div>
+            <Stats items={[
+              { label: t('high'), value: toLocal(history?.high) },
+              { label: t('low'), value: toLocal(history?.low) },
+              { label: t('average'), value: toLocal(history?.average) },
+            ]} />
           </>
         ) : (
           <p style={{ color: 'var(--text-muted)', fontSize: 14, margin: 0 }}>{t('collecting')}</p>
@@ -142,7 +133,7 @@ export default async function MetalCurrencyPricePage({ params }: { params: Promi
         ]}
       />
 
-      <p style={{ fontSize: 12, color: 'var(--text-muted)', lineHeight: 1.6 }}>{t('disclaimer')}</p>
+      <p style={{ fontSize: 14, color: 'var(--text-muted)', lineHeight: 1.6 }}>{t('disclaimer')}</p>
     </PageShell>
   );
 }

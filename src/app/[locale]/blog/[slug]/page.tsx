@@ -13,6 +13,8 @@ import { marked } from 'marked';
 import { Link, routing } from '@/i18n/routing';
 import { getTranslations } from 'next-intl/server';
 import type { Metadata } from 'next';
+import { Close } from '@/components/Page';
+import s from '@/components/site.module.css';
 import {
   getPost,
   listAllPostParams,
@@ -133,11 +135,14 @@ export default async function BlogPostPage({
   };
   const faq = readFaq(post.body);
 
+  const minutes = (n: number) => new Intl.NumberFormat(`${locale}-u-nu-latn`, { style: 'unit', unit: 'minute', unitDisplay: 'long' }).format(n);
+  const day = (d: string) => new Date(d).toLocaleDateString(`${locale}-u-nu-latn`, { year: 'numeric', month: 'long', day: 'numeric' });
+
   // Show language switcher when the post exists in more than one locale.
   const otherLocales = post.availableLocales.filter((l) => l !== post.locale);
 
   return (
-    <div style={{ background: 'var(--bg-primary)', minHeight: '100vh' }}>
+    <>
       {/* eslint-disable-next-line @next/next/no-head-element */}
       <script
         type="application/ld+json"
@@ -152,163 +157,32 @@ export default async function BlogPostPage({
         />
       )}
 
-      <section className="mobile-pt" style={{ paddingTop: '160px', paddingBottom: '80px', position: 'relative', overflow: 'hidden' }}>
-        <div className="hero-grid-overlay"></div>
-        <div className="vignette"></div>
-
-        <article className="mobile-padding" style={{ maxWidth: '760px', margin: '0 auto', padding: '0 24px', position: 'relative', zIndex: 1 }}>
-          {/* Breadcrumb back to index */}
-          <div style={{ marginBottom: '32px' }}>
-            <Link
-              href="/blog"
-              style={{ fontSize: '13px', color: 'var(--gold-primary)', textDecoration: 'none', fontWeight: 500 }}
-            >
-              ← {t('backToIndex')}
-            </Link>
-          </div>
-
-          {/* Header */}
-          <header style={{ marginBottom: '48px' }}>
-            {post.category && (
-              <div style={{
-                fontSize: '11px',
-                fontWeight: 600,
-                letterSpacing: '0.08em',
-                textTransform: 'uppercase',
-                color: 'var(--gold-primary)',
-                marginBottom: '16px',
-              }}>
-                {post.category}
-              </div>
-            )}
-
-            <h1 style={{
-              fontFamily: "'Inter', sans-serif",
-              fontSize: '40px',
-              fontWeight: 700,
-              color: 'var(--text-primary)',
-              marginBottom: '20px',
-              letterSpacing: '-0.02em',
-              lineHeight: 1.15,
-            }}>
-              {post.title}
-            </h1>
-
-            <p style={{
-              fontSize: '18px',
-              color: 'var(--text-secondary)',
-              lineHeight: 1.6,
-              marginBottom: '24px',
-            }}>
-              {post.description}
-            </p>
-
-            <div style={{
-              display: 'flex',
-              flexWrap: 'wrap',
-              gap: '16px',
-              alignItems: 'center',
-              fontSize: '13px',
-              color: 'var(--text-tertiary)',
-            }}>
-              <time dateTime={post.updated ?? post.date}>
-                {new Date(post.updated ?? post.date).toLocaleDateString(locale, { year: 'numeric', month: 'long', day: 'numeric' })}
-              </time>
-              <span>•</span>
-              <span>{post.readingMinutes} min read</span>
-              <span>•</span>
-              <span>{t('byAuthor', { author: post.author })}</span>
-            </div>
-
-            {otherLocales.length > 0 && (
-              <div style={{ marginTop: '24px', display: 'flex', flexWrap: 'wrap', gap: '8px', alignItems: 'center', fontSize: '12px' }}>
-                <span style={{ color: 'var(--text-tertiary)' }}>{t('alsoAvailableIn')}</span>
-                {otherLocales.map((l) => (
-                  <Link
-                    key={l}
-                    href={`/blog/${slug}`}
-                    locale={l}
-                    style={{
-                      color: 'var(--gold-primary)',
-                      textDecoration: 'none',
-                      padding: '4px 10px',
-                      border: '1px solid var(--border-subtle)',
-                      borderRadius: '999px',
-                      fontWeight: 500,
-                    }}
-                  >
-                    {l.toUpperCase()}
-                  </Link>
-                ))}
-              </div>
-            )}
-          </header>
-
-          {/* Hero image */}
-          {post.hero && (
-            <div style={{ marginBottom: '48px', borderRadius: '16px', overflow: 'hidden' }}>
-              <img
-                src={post.hero}
-                alt={post.title}
-                style={{ width: '100%', height: 'auto', display: 'block' }}
-              />
-            </div>
-          )}
-
-          {/* Body — rendered server-side from markdown to HTML. We trust
-              our own content (it goes through the admin publish endpoint
-              with auth, and lives in our repo), so dangerouslySetInnerHTML
-              here is safe; do not extend this to user-submitted content
-              without sanitizing. */}
-          <div
-            className="blog-content"
-            dangerouslySetInnerHTML={{ __html: renderBody(post.body, locale) }}
-          />
-
-          {/* CTA footer */}
-          <footer style={{
-            marginTop: '64px',
-            padding: '32px',
-            border: '1px solid var(--border-subtle)',
-            borderRadius: '16px',
-            background: 'var(--bg-secondary)',
-            textAlign: 'center',
-          }}>
-            <h3 style={{ fontSize: '20px', fontWeight: 600, color: 'var(--text-primary)', marginBottom: '8px' }}>
-              {t('ctaTitle')}
-            </h3>
-            <p style={{ fontSize: '14px', color: 'var(--text-secondary)', marginBottom: '20px' }}>
-              {t('ctaDescription')}
-            </p>
-            <a
-              href="https://vault.auxite.io"
-              className="btn btn-gold"
-              style={{ display: 'inline-block', padding: '12px 32px', fontWeight: 600 }}
-            >
-              {t('ctaButton')}
-            </a>
-          </footer>
-
-          {post.tags && post.tags.length > 0 && (
-            <div style={{ marginTop: '32px', display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
-              {post.tags.map((tag) => (
-                <span
-                  key={tag}
-                  style={{
-                    fontSize: '12px',
-                    color: 'var(--text-tertiary)',
-                    padding: '4px 12px',
-                    border: '1px solid var(--border-subtle)',
-                    borderRadius: '999px',
-                  }}
-                >
-                  #{tag}
-                </span>
+      <article className={`${s.head} ${s.wrap}`}>
+        <header className={s.solo}>
+          <Link className={s.back} href="/blog">{t('backToIndex')}</Link>
+          <h1 style={{ fontSize: 'clamp(32px, 4vw, 50px)' }}>{post.title}</h1>
+          <p className={s.lead}>{post.description}</p>
+          <p className={s.meta}>
+            <time dateTime={post.updated ?? post.date}>{day(post.updated ?? post.date)}</time>, {minutes(post.readingMinutes)}, {t('byAuthor', { author: post.author })}
+          </p>
+          {otherLocales.length > 0 && (
+            <p className={s.meta}>
+              {t('alsoAvailableIn')}{' '}
+              {otherLocales.map((l) => (
+                <Link key={l} href={`/blog/${slug}`} locale={l} style={{ color: 'var(--text-primary)', marginInlineStart: 10 }}>{l.toUpperCase()}</Link>
               ))}
-            </div>
+            </p>
           )}
-        </article>
-      </section>
-    </div>
+        </header>
+
+        {post.hero && <img src={post.hero} alt={post.title} style={{ width: '100%', height: 'auto', display: 'block', borderRadius: 6, margin: '40px 0 0' }} />}
+
+        {/* Rendered on the server from our own markdown files. Do not reuse
+            this for user-submitted content without sanitizing. */}
+        <div className={`blog-content ${s.solo}`} style={{ marginTop: 40 }} dangerouslySetInnerHTML={{ __html: renderBody(post.body, locale) }} />
+      </article>
+
+      <Close vault title={t('ctaTitle')} text={t('ctaDescription')} button={t('ctaButton')} />
+    </>
   );
 }

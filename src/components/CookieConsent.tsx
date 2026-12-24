@@ -121,7 +121,7 @@ export default function CookieConsent() {
         style={{
           maxWidth: '680px',
           margin: '0 auto',
-          background: '#0F172A',
+          background: '#0d1b3e',
           border: '1px solid rgba(148,163,184,0.25)',
           borderRadius: '16px',
           boxShadow: '0 20px 50px rgba(0,0,0,0.5)',
@@ -151,7 +151,7 @@ export default function CookieConsent() {
             onClick={() => save(true)}
             style={{
               padding: '10px 18px',
-              background: '#2F6F62',
+              background: '#1d3063',
               color: '#fff',
               fontSize: '14px',
               fontWeight: 600,

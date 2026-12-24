@@ -3,15 +3,15 @@
 
 :root {
   /* Institutional Dark Theme - Wealth Grade */
-  --bg-primary: #080A0D;
-  --bg-secondary: #0F1318;
-  --bg-tertiary: #161B24;
-  --bg-elevated: #1E242F;
+  --bg-primary: #07122e;
+  --bg-secondary: #0d1b3e;
+  --bg-tertiary: #162650;
+  --bg-elevated: #1d3063;
   
   /* Text */
   --text-primary: #F5F7FA;
-  --text-secondary: #8B90A0;
-  --text-muted: #6E7485;
+  --text-secondary: #b4bfd8;
+  --text-muted: #8f9cbc;
   
   /* Auxite Gold (use sparingly) */
   --aux-gold: #C9A24D;
@@ -19,8 +19,8 @@
   --aux-gold-deep: #A67C2A;
   
   /* Lines & Borders */
-  --line: #2A2F3A;
-  --line-soft: #1E2431;
+  --line: #26376a;
+  --line-soft: #1a2a56;
   
   /* States */
   --state-success: #3BE58C;
@@ -47,12 +47,9 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Gold Gradient Text */
+/* Formerly a gradient; headings are one colour now. */
 .text-gold-gradient {
-  background: linear-gradient(135deg, var(--aux-gold) 0%, var(--aux-gold-soft) 50%, var(--aux-gold) 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: inherit;
 }
 
 /* Glass Effect */
@@ -199,7 +196,7 @@ body {
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(11, 14, 17, 0.98);
+  background: rgba(7, 18, 46, 0.98);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   z-index: 100;
@@ -498,13 +495,7 @@ body {
 
 /* Subtle Grid Overlay */
 .hero-grid-overlay {
-  position: absolute;
-  inset: 0;
-  background-image: 
-    linear-gradient(rgba(201,162,77,0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(201,162,77,0.03) 1px, transparent 1px);
-  background-size: 60px 60px;
-  pointer-events: none;
+  display: none;
 }
 
 /* Metal Glint Effect */
@@ -528,10 +519,7 @@ body {
 
 /* Vignette Effect */
 .vignette {
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse at center, transparent 40%, var(--bg-primary) 100%);
-  pointer-events: none;
+  display: none;
 }
 
 /* === TABLES (Trust Center) === */
@@ -678,8 +666,8 @@ body {
 .blog-content h2 {
   font-family: 'Inter', sans-serif;
   font-size: 28px;
-  font-weight: 700;
-  letter-spacing: -0.01em;
+  font-weight: 600;
+  letter-spacing: -0.02em;
   margin-top: 48px;
   margin-bottom: 16px;
   color: var(--text-primary);
@@ -700,7 +688,7 @@ body {
 }
 
 .blog-content a {
-  color: var(--gold-primary);
+  color: var(--aux-gold);
   text-decoration: underline;
   text-underline-offset: 2px;
 }
@@ -724,7 +712,7 @@ body {
   font-family: 'JetBrains Mono', 'Menlo', monospace;
   font-size: 14px;
   background: var(--bg-secondary);
-  border: 1px solid var(--border-subtle);
+  border: 1px solid var(--line);
   border-radius: 4px;
   padding: 2px 6px;
   color: var(--text-primary);
@@ -732,7 +720,7 @@ body {
 
 .blog-content pre {
   background: var(--bg-secondary);
-  border: 1px solid var(--border-subtle);
+  border: 1px solid var(--line);
   border-radius: 8px;
   padding: 16px;
   overflow-x: auto;
@@ -760,7 +748,7 @@ body {
 .blog-content th,
 .blog-content td {
   padding: 10px 14px;
-  border: 1px solid var(--border-subtle);
+  border: 1px solid var(--line);
   text-align: left;
   color: var(--text-secondary);
   vertical-align: top;
@@ -772,7 +760,7 @@ body {
 }
 
 .blog-content blockquote {
-  border-left: 3px solid var(--gold-primary);
+  border-left: 3px solid var(--aux-gold);
   padding-left: 16px;
   margin: 24px 0;
   font-style: italic;
@@ -781,7 +769,7 @@ body {
 
 .blog-content hr {
   border: 0;
-  border-top: 1px solid var(--border-subtle);
+  border-top: 1px solid var(--line);
   margin: 40px 0;
 }
 
@@ -793,7 +781,7 @@ body {
 }
 [dir="rtl"] .blog-content blockquote {
   border-left: 0;
-  border-right: 3px solid var(--gold-primary);
+  border-right: 3px solid var(--aux-gold);
   padding-left: 0;
   padding-right: 16px;
 }

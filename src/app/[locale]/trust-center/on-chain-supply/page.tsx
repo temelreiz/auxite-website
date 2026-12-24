@@ -1,5 +1,6 @@
 import { redirect } from 'next/navigation';
 
-export default function OnChainSupplyPage() {
-  redirect('/trust-center/reserves');
+export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  redirect(`/${locale}/trust-center/reserves`);
 }
