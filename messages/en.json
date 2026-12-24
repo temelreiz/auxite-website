@@ -48,7 +48,7 @@
     },
     "whatIsAuxite": {
       "headline": "A Modern Infrastructure for Precious Metals Ownership",
-      "text": "Auxite offers gold, silver, platinum and palladium as on-chain tokens. One token represents one gram of physical metal, held in insured bank vaults through parties affiliated with the issuer."
+      "text": "Auxite offers gold, silver, platinum and palladium as on-chain tokens. One token represents one gram of physical metal, held in insured bank vaults."
     },
     "howItWorks": {
       "headline": "How the Platform Works",
@@ -72,7 +72,7 @@
     "custody": {
       "headline": "How the Metal Is Held",
       "bullet1": "The metal is held as physical bars in insured bank vaults.",
-      "bullet2": "The metal is held through parties affiliated with the issuer. They are not independent custodians.",
+      "bullet2": "Auxite's custodian is BullionStar in Singapore, vault account number 121916. Bars are listed in BullionStar's public Live Audit Report as they are delivered.",
       "bullet3": "Token supply is visible on-chain.",
       "bullet4": "Independent reserve report planned for Q1 2027.",
       "cta": "Learn About Our Custody Framework"
@@ -242,7 +242,7 @@
     "step5Desc": "The metal is held as physical bars in insured bank vaults.",
     "step5Detail1": "Physical bars",
     "step5Detail2": "Insured Bank Vaults",
-    "step5Detail3": "Held through affiliated parties",
+    "step5Detail3": "Custodian: BullionStar",
     "step6Title": "Manage or Redeem",
     "step6Desc": "You can hold, transfer, sell or request physical redemption, subject to minimum amounts.",
     "step6Detail1": "Hold or transfer",
@@ -313,7 +313,7 @@
     "a6": "Yes, you can request physical redemption for larger holdings. Contact support for details.",
     "securityTitle": "Security",
     "q7": "How are the vaults secured?",
-    "a7": "The metal is held in a bank vault with 24/7 surveillance, through parties affiliated with the issuer. The vault is insured, but holders may have no direct claim under that insurance.",
+    "a7": "The metal is held in a bank vault with 24/7 surveillance. The vault is insured, but holders may have no direct claim under that insurance.",
     "q8": "How can I verify my holdings?",
     "a8": "The issuer reconciles token supply with its own vault records. No independent reserve report has been issued yet; one is planned for Q1 2027.",
     "q9": "What happens if Auxite shuts down?",
@@ -503,7 +503,7 @@
       "contract": "Smart Contract",
       "contractDesc": "No independent smart-contract audit has been published yet.",
       "custody": "Custody Risk",
-      "custodyDesc": "The metal is held through parties affiliated with the issuer. They are not independent custodians.",
+      "custodyDesc": "Auxite's custodian is BullionStar in Singapore, vault account number 121916. Bars are listed in BullionStar's public Live Audit Report as they are delivered.",
       "regulatory": "Regulatory",
       "regulatoryDesc": "Laws may change affecting products.",
       "staking": "Yield Program Risk",
@@ -543,9 +543,9 @@
     "subtitle": "Where the metal is held, and by whom.",
     "diagramClient": "Client",
     "diagramPlatform": "Auxite Platform",
-    "diagramCustody": "Parties Affiliated With the Issuer",
-    "diagramVault": "Insured Bank Vault",
-    "diagramCaption": "The metal is held through parties affiliated with the issuer. They are not independent custodians.",
+    "diagramCustody": "BullionStar, Singapore",
+    "diagramVault": "Vault Account 121916",
+    "diagramCaption": "Auxite's custodian is BullionStar in Singapore, vault account number 121916. Bars are listed in BullionStar's public Live Audit Report as they are delivered. The account is held by Auxite Kıymetli Madenler Ticaret A.Ş., an affiliate of the issuer.",
     "allocatedTitle": "1 Token = 1 Gram",
     "allocatedDesc": "Each token represents one gram of the named metal under the issuer's stated model.",
     "bankruptcyTitle": "No Bankruptcy-Remote Structure",
@@ -627,7 +627,7 @@
     "q5": "How is pricing sourced?",
     "a5": "Through institutional OTC liquidity providers and globally recognized bullion market participants.",
     "q6": "Is custody independent?",
-    "a6": "The metal is held through parties affiliated with the issuer. They are not independent custodians.",
+    "a6": "Auxite's custodian is BullionStar in Singapore, vault account number 121916. Bars are listed in BullionStar's public Live Audit Report as they are delivered.",
     "q7": "How are reserves verified?",
     "a7": "The issuer reconciles token supply with its own vault records. No independent reserve report has been issued yet; one is planned for Q1 2027.",
     "q8": "What is the minimum allocation?",
