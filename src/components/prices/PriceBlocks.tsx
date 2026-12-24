@@ -5,17 +5,19 @@ import { Link } from '@/i18n/routing';
 import RiskNotice from '@/components/RiskNotice';
 import { BASE_URL } from '@/lib/prices';
 import type { ReactNode } from 'react';
+import s from '../site.module.css';
 
 export function PageShell({ children }: { children: ReactNode }) {
+  return <div className={`${s.head} ${s.wrap}`} style={{ paddingInline: 24 }}>{children}</div>;
+}
+
+export function PriceHead({ title, lead, note, children }: { title: string; lead?: string; note?: string | null; children?: ReactNode }) {
   return (
-    <div style={{ background: 'var(--bg-primary)', minHeight: '100vh' }}>
-      <section className="mobile-pt" style={{ paddingTop: '140px', paddingBottom: '80px', position: 'relative', overflow: 'hidden' }}>
-        <div className="hero-grid-overlay"></div>
-        <div className="vignette"></div>
-        <div className="mobile-padding" style={{ maxWidth: '960px', margin: '0 auto', padding: '0 24px', position: 'relative', zIndex: 1 }}>
-          {children}
-        </div>
-      </section>
+    <div style={{ marginBottom: 48 }}>
+      <h1>{title}</h1>
+      {lead && <p className={s.lead}>{lead}</p>}
+      {children}
+      {note && <p className={s.meta}>{note}</p>}
     </div>
   );
 }
@@ -33,7 +35,7 @@ export function Breadcrumbs({ locale, items }: { locale: string; items: Array<{ 
     })),
   };
   return (
-    <nav aria-label="breadcrumb" style={{ fontSize: 13, color: 'var(--text-muted)', marginBottom: 24 }}>
+    <nav aria-label="breadcrumb" style={{ fontSize: 15, color: 'var(--text-muted)', marginBottom: 24 }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {items.map((it, i) => (
         <span key={it.href}>
@@ -50,51 +52,23 @@ export function Breadcrumbs({ locale, items }: { locale: string; items: Array<{ 
 }
 
 export function Card({ title, children }: { title?: string; children: ReactNode }) {
-  return (
-    <div className="card" style={{ padding: '28px', marginBottom: '20px' }}>
-      {title && (
-        <h2 style={{ fontFamily: "'Inter', sans-serif", fontSize: 18, fontWeight: 600, color: 'var(--text-primary)', margin: '0 0 16px' }}>
-          {title}
-        </h2>
-      )}
-      {children}
-    </div>
-  );
+  return <div className={s.block}>{title && <h2>{title}</h2>}<div>{children}</div></div>;
 }
 
-export function DataTable({ head, rows }: { head: string[]; rows: Array<Array<ReactNode>> }) {
+/** `prose` tables hold sentences, so their cells read from the start edge. */
+export function DataTable({ head, rows, prose }: { head: string[]; rows: Array<Array<ReactNode>>; prose?: boolean }) {
   return (
-    <div style={{ overflowX: 'auto' }}>
-      <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 14 }}>
-        <thead>
-          <tr>
-            {head.map((h) => (
-              <th key={h} style={{ textAlign: 'start', padding: '10px 12px', color: 'var(--text-muted)', fontWeight: 500, borderBottom: '1px solid var(--line)' }}>{h}</th>
-            ))}
-          </tr>
-        </thead>
-        <tbody>
-          {rows.map((r, i) => (
-            <tr key={i}>
-              {r.map((c, j) => (
-                <td key={j} className={j > 0 ? 'font-mono' : undefined} style={{ padding: '10px 12px', color: 'var(--text-primary)', borderBottom: '1px solid var(--line)' }}>{c}</td>
-              ))}
-            </tr>
-          ))}
-        </tbody>
+    <div className={s.tableWrap}>
+      <table className={`${s.table} ${prose ? s.prose : ''}`}>
+        <thead><tr>{head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
+        <tbody>{rows.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j}>{c}</td>)}</tr>)}</tbody>
       </table>
     </div>
   );
 }
 
-export function Stat({ label, value, note }: { label: string; value: string; note?: string }) {
-  return (
-    <div className="card" style={{ padding: '20px', textAlign: 'center' }}>
-      <p style={{ fontSize: 12, color: 'var(--text-muted)', margin: '0 0 8px' }}>{label}</p>
-      <p className="font-mono" style={{ fontSize: 22, fontWeight: 700, color: 'var(--text-primary)', margin: 0 }}>{value}</p>
-      {note && <p style={{ fontSize: 12, color: 'var(--text-muted)', margin: '6px 0 0' }}>{note}</p>}
-    </div>
-  );
+export function Stats({ items }: { items: Array<{ label: string; value: string }> }) {
+  return <dl className={s.stats}>{items.map((x) => <div key={x.label}><dt>{x.label}</dt><dd>{x.value}</dd></div>)}</dl>;
 }
 
 /** Small server-rendered SVG line of daily values (needs at least two points). */
@@ -115,11 +89,10 @@ export function Sparkline({ values, label }: { values: number[]; label: string }
 
 export function Cta({ title, body, button, href }: { title: string; body: string; button: string; href: string }) {
   return (
-    <div className="card" style={{ padding: '32px', marginBottom: '20px', textAlign: 'center' }}>
-      <h2 style={{ fontFamily: "'Inter', sans-serif", fontSize: 20, fontWeight: 600, color: 'var(--text-primary)', margin: '0 0 10px' }}>{title}</h2>
-      <p style={{ color: 'var(--text-secondary)', fontSize: 15, lineHeight: 1.7, margin: '0 0 20px' }}>{body}</p>
-      <a href={href} className="btn-primary" style={{ textDecoration: 'none', display: 'inline-flex' }}>{button}</a>
-      <RiskNotice />
+    <div className={s.panel}>
+      <div><h2>{title}</h2><p>{body}</p></div>
+      <a href={href} className={s.button}>{button}</a>
+      <RiskNotice align="left" />
     </div>
   );
 }
@@ -127,11 +100,7 @@ export function Cta({ title, body, button, href }: { title: string; body: string
 export function LinkList({ title, links }: { title: string; links: Array<{ label: string; href: string }> }) {
   return (
     <Card title={title}>
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
-        {links.map((l) => (
-          <Link key={l.href} href={l.href} className="btn-tertiary" style={{ display: 'inline-flex' }}>{l.label}</Link>
-        ))}
-      </div>
+      <div className={s.links}>{links.map((l) => <Link key={l.href} href={l.href} className={s.link}>{l.label}</Link>)}</div>
     </Card>
   );
 }

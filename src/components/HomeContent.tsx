@@ -6,7 +6,7 @@ import type { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
 import RiskNotice from '@/components/RiskNotice';
 import { METALS, METAL_KEYS, VAULT_URL, formatMoney, formatUtc, type PublicPrices } from '@/lib/prices';
-import s from './home.module.css';
+import s from './site.module.css';
 
 type T = Awaited<ReturnType<typeof getTranslations>>;
 

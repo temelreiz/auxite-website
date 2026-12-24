@@ -3,7 +3,7 @@ import { Link } from '@/i18n/routing';
 import type { Metadata } from 'next';
 import { METAL_KEYS, formatUtc, getPrices, VAULT_URL, type MetalKey, type PublicPrices } from '@/lib/prices';
 import { priceMetadata } from '@/lib/prices-meta';
-import { Breadcrumbs, Card, Cta, DataTable, PageShell } from '@/components/prices/PriceBlocks';
+import { Breadcrumbs, Card, Cta, DataTable, PageShell, PriceHead } from '@/components/prices/PriceBlocks';
 
 // What it costs to buy and sell metal on Auxite, computed from the live
 // buy/sell prices the wallet publishes (same feed as the gram-price pages) and
@@ -49,19 +49,11 @@ export default async function FeesPage({ params }: { params: Promise<{ locale: s
     <PageShell>
       <Breadcrumbs locale={locale} items={[{ label: t('breadcrumb'), href: '/fees' }]} />
 
-      <div style={{ marginBottom: 28 }}>
-        <span className="badge badge-gold" style={{ display: 'inline-flex' }}>{t('badge')}</span>
-        <h1 style={{ fontFamily: "'Inter', sans-serif", fontSize: 40, fontWeight: 700, color: 'var(--text-primary)', margin: '16px 0 12px', lineHeight: 1.15 }}>
-          {t('title')}
-        </h1>
-        <p style={{ color: 'var(--text-secondary)', fontSize: 16, lineHeight: 1.7, margin: '0 0 6px' }}>{t('subtitle')}</p>
-        {prices?.spotAsOf ? (
-          <p style={{ fontSize: 13, color: 'var(--text-muted)', margin: 0 }}>{t('updated', { time: formatUtc(prices.spotAsOf, locale) })}</p>
-        ) : null}
-      </div>
+      <PriceHead title={t('title')} lead={t('subtitle')} note={prices?.spotAsOf ? t('updated', { time: formatUtc(prices.spotAsOf, locale) }) : null} />
 
       <Card title={t('whatYouPayTitle')}>
         <DataTable
+          prose
           head={[t('colItem'), t('colCost')]}
           rows={[
             [t('itemSpread'), t('itemSpreadValue')],
@@ -76,13 +68,13 @@ export default async function FeesPage({ params }: { params: Promise<{ locale: s
         <DataTable
           head={[t('colMetal'), t('colBuySpread'), t('colSellSpread'), t('colRoundTrip')]}
           rows={rows.map(({ m, c }) => [
-            <Link key={m} href={`/prices/${m}`} style={{ color: 'var(--aux-gold, #C6A15B)' }}>{t(`metal.${m}`)}</Link>,
+            <Link key={m} href={`/prices/${m}`}>{t(`metal.${m}`)}</Link>,
             c ? pct(c.buySpread, locale) : '—',
             c ? pct(c.sellSpread, locale) : '—',
             c ? pct(c.roundTrip, locale) : '—',
           ])}
         />
-        <p style={{ fontSize: 13, color: 'var(--text-muted)', margin: '12px 0 0', lineHeight: 1.6 }}>{t('liveNote')}</p>
+        <p style={{ fontSize: 14, color: 'var(--text-muted)', margin: '12px 0 0', lineHeight: 1.6 }}>{t('liveNote')}</p>
       </Card>
 
       {gold ? (
@@ -91,16 +83,16 @@ export default async function FeesPage({ params }: { params: Promise<{ locale: s
             head={[t('colAmount'), t('colBack'), t('colCostUsd')]}
             rows={EXAMPLES.map((a) => [usd(a, locale), usd(a * (1 - gold.roundTrip), locale), usd(a * gold.roundTrip, locale)])}
           />
-          <p style={{ fontSize: 13, color: 'var(--text-muted)', margin: '12px 0 0', lineHeight: 1.6 }}>{t('exampleNote')}</p>
+          <p style={{ fontSize: 14, color: 'var(--text-muted)', margin: '12px 0 0', lineHeight: 1.6 }}>{t('exampleNote')}</p>
         </Card>
       ) : null}
 
       <Card title={t('holdTitle')}>
-        <p style={{ color: 'var(--text-secondary)', fontSize: 15, lineHeight: 1.7, margin: 0 }}>{t('holdBody')}</p>
+        <p style={{ color: 'var(--text-secondary)', fontSize: 17, lineHeight: 1.65, margin: 0 }}>{t('holdBody')}</p>
       </Card>
 
       <Card title={t('notIncludedTitle')}>
-        <p style={{ color: 'var(--text-secondary)', fontSize: 15, lineHeight: 1.7, margin: 0 }}>{t('notIncludedBody')}</p>
+        <p style={{ color: 'var(--text-secondary)', fontSize: 17, lineHeight: 1.65, margin: 0 }}>{t('notIncludedBody')}</p>
       </Card>
 
       <Cta
@@ -110,7 +102,7 @@ export default async function FeesPage({ params }: { params: Promise<{ locale: s
         href={`${VAULT_URL}/?utm_source=seo&utm_medium=organic&utm_campaign=fees&utm_content=fees`}
       />
 
-      <p style={{ fontSize: 12, color: 'var(--text-muted)', lineHeight: 1.6 }}>{t('disclaimer')}</p>
+      <p style={{ fontSize: 14, color: 'var(--text-muted)', lineHeight: 1.6 }}>{t('disclaimer')}</p>
     </PageShell>
   );
 }

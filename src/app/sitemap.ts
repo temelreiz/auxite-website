@@ -38,7 +38,6 @@ const lowPriorityPages = [
   '/faq',
   '/contact',
   '/roadmap',
-  '/team',
   '/legal',
   '/legal/terms',
   '/legal/privacy',

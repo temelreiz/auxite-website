@@ -1,10 +1,10 @@
-// Blog index — lists posts available in the active locale, newest first.
-// Layout style mirrors the existing whitepaper/trust-center pages so the
-// blog feels native to the rest of auxite.io.
+// Blog index: posts available in the active locale, newest first.
 
 import { Link } from '@/i18n/routing';
 import { getTranslations } from 'next-intl/server';
 import type { Metadata } from 'next';
+import { Head } from '@/components/Page';
+import s from '@/components/site.module.css';
 import { listPosts, BLOG_LOCALES } from '@/lib/blog';
 
 const BASE_URL = 'https://auxite.io';
@@ -46,143 +46,42 @@ export default async function BlogIndexPage({ params }: { params: Promise<{ loca
   const t = await getTranslations({ locale, namespace: 'blog' });
   const posts = listPosts(locale);
 
+  const [first, ...rest] = posts;
+  const minutes = (n: number) => new Intl.NumberFormat(`${locale}-u-nu-latn`, { style: 'unit', unit: 'minute', unitDisplay: 'long' }).format(n);
+  const day = (d: string) => new Date(d).toLocaleDateString(`${locale}-u-nu-latn`, { year: 'numeric', month: 'long', day: 'numeric' });
+
   return (
-    <div style={{ background: 'var(--bg-primary)', minHeight: '100vh' }}>
-      <section className="mobile-pt" style={{ paddingTop: '160px', paddingBottom: '80px', position: 'relative', overflow: 'hidden' }}>
-        <div className="hero-grid-overlay"></div>
-        <div className="vignette"></div>
-
-        <div className="mobile-padding" style={{ maxWidth: '1100px', margin: '0 auto', padding: '0 24px', position: 'relative', zIndex: 1 }}>
-          <div style={{ textAlign: 'center', marginBottom: '64px' }}>
-            <div className="badge badge-gold" style={{ marginBottom: '24px' }}>
-              <svg style={{ width: '14px', height: '14px' }} fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" />
-              </svg>
-              {t('badge')}
+    <>
+      <Head title={`${t('indexTitle')} ${t('indexTitleHighlight')}`} lead={t('indexDescription')} />
+      <div className={s.wrap} style={{ paddingBottom: 'clamp(56px, 7vw, 104px)' }}>
+        {!first && <p className={s.lead}>{t('emptyTitle')}</p>}
+        {first && (
+          <Link className={s.lead1} href={`/blog/${first.slug}`}>
+            {first.hero && <img src={first.hero} alt="" decoding="async" />}
+            <div>
+              <h2>{first.title}</h2>
+              <p>{first.description}</p>
+              <span className={s.when}><time dateTime={first.date}>{day(first.date)}</time>, {minutes(first.readingMinutes)}</span>
             </div>
-
-            <h1 style={{
-              fontFamily: "'Inter', sans-serif",
-              fontSize: '48px',
-              fontWeight: 700,
-              color: 'var(--text-primary)',
-              marginBottom: '20px',
-              letterSpacing: '-0.02em',
-              lineHeight: 1.1,
-            }}>
-              {t('indexTitle')} <span className="text-gold-gradient">{t('indexTitleHighlight')}</span>
-            </h1>
-
-            <p style={{
-              fontFamily: "'Inter', sans-serif",
-              fontSize: '18px',
-              color: 'var(--text-secondary)',
-              maxWidth: '680px',
-              margin: '0 auto',
-              lineHeight: 1.6,
-            }}>
-              {t('indexDescription')}
-            </p>
-          </div>
-
-          {posts.length === 0 ? (
-            <div style={{
-              textAlign: 'center',
-              padding: '64px 24px',
-              border: '1px solid var(--border-subtle)',
-              borderRadius: '16px',
-              color: 'var(--text-secondary)',
-            }}>
-              <p style={{ fontSize: '16px', marginBottom: '8px' }}>{t('emptyTitle')}</p>
-              <p style={{ fontSize: '14px' }}>{t('emptyHint')}</p>
-            </div>
-          ) : (
-            <div style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))',
-              gap: '24px',
-            }}>
-              {posts.map((post) => (
-                <Link
-                  key={post.slug}
-                  href={`/blog/${post.slug}`}
-                  style={{
-                    textDecoration: 'none',
-                    color: 'inherit',
-                    border: '1px solid var(--border-subtle)',
-                    borderRadius: '16px',
-                    overflow: 'hidden',
-                    background: 'var(--bg-secondary)',
-                    display: 'flex',
-                    flexDirection: 'column',
-                    transition: 'transform 0.2s ease, border-color 0.2s ease',
-                  }}
-                  className="blog-card"
-                >
-                  {post.hero && (
-                    // Plain <img> here — Next/Image needs a known width and
-                    // posts ship arbitrary aspect ratios. Lazy + decoding
-                    // hints keep CWV impact minimal.
-                    <img
-                      src={post.hero}
-                      alt={post.title}
-                      loading="lazy"
-                      decoding="async"
-                      style={{ width: '100%', aspectRatio: '16/9', objectFit: 'cover' }}
-                    />
-                  )}
-                  <div style={{ padding: '24px', display: 'flex', flexDirection: 'column', flex: 1 }}>
-                    {post.category && (
-                      <div style={{
-                        fontSize: '11px',
-                        fontWeight: 600,
-                        letterSpacing: '0.08em',
-                        textTransform: 'uppercase',
-                        color: 'var(--gold-primary)',
-                        marginBottom: '12px',
-                      }}>
-                        {post.category}
-                      </div>
-                    )}
-                    <h2 style={{
-                      fontFamily: "'Inter', sans-serif",
-                      fontSize: '22px',
-                      fontWeight: 600,
-                      color: 'var(--text-primary)',
-                      marginBottom: '12px',
-                      lineHeight: 1.3,
-                    }}>
-                      {post.title}
-                    </h2>
-                    <p style={{
-                      fontSize: '14px',
-                      color: 'var(--text-secondary)',
-                      lineHeight: 1.6,
-                      marginBottom: '16px',
-                      flex: 1,
-                    }}>
-                      {post.description}
-                    </p>
-                    <div style={{
-                      display: 'flex',
-                      justifyContent: 'space-between',
-                      alignItems: 'center',
-                      fontSize: '12px',
-                      color: 'var(--text-tertiary)',
-                      marginTop: 'auto',
-                    }}>
-                      <time dateTime={post.date}>
-                        {new Date(post.date).toLocaleDateString(locale, { year: 'numeric', month: 'long', day: 'numeric' })}
-                      </time>
-                      <span>{post.readingMinutes} min read</span>
-                    </div>
+          </Link>
+        )}
+        {rest.length > 0 && (
+          <ul className={s.rows} style={{ marginTop: 56 }}>
+            {rest.map((post) => (
+              <li key={post.slug}>
+                <Link className={s.post} href={`/blog/${post.slug}`}>
+                  {post.hero && <img src={post.hero} alt="" loading="lazy" decoding="async" />}
+                  <div>
+                    <h2>{post.title}</h2>
+                    <p>{post.description}</p>
+                    <span className={s.when}><time dateTime={post.date}>{day(post.date)}</time>, {minutes(post.readingMinutes)}</span>
                   </div>
                 </Link>
-              ))}
-            </div>
-          )}
-        </div>
-      </section>
-    </div>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </>
   );
 }

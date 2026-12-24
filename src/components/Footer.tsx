@@ -97,7 +97,6 @@ export default function Footer() {
               fontSize: '13px', 
               fontWeight: 600, 
               color: 'var(--text-primary)',
-              textTransform: 'uppercase',
               letterSpacing: '0.1em',
               marginBottom: '20px'
             }}>
@@ -128,7 +127,6 @@ export default function Footer() {
               fontSize: '13px', 
               fontWeight: 600, 
               color: 'var(--text-primary)',
-              textTransform: 'uppercase',
               letterSpacing: '0.1em',
               marginBottom: '20px'
             }}>
@@ -160,7 +158,6 @@ export default function Footer() {
               fontSize: '13px', 
               fontWeight: 600, 
               color: 'var(--text-primary)',
-              textTransform: 'uppercase',
               letterSpacing: '0.1em',
               marginBottom: '20px'
             }}>
@@ -191,7 +188,6 @@ export default function Footer() {
               fontSize: '13px', 
               fontWeight: 600, 
               color: 'var(--text-primary)',
-              textTransform: 'uppercase',
               letterSpacing: '0.1em',
               marginBottom: '20px'
             }}>
