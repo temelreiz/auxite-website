@@ -134,7 +134,6 @@ export function formatUtc(ts: number, locale: string): string {
 export const WEIGHTS = [
   { key: 'g1', grams: 1 },
   { key: 'g10', grams: 10 },
-  { key: 'oz', grams: 31.1035 },
   { key: 'g100', grams: 100 },
   { key: 'kg', grams: 1000 },
 ] as const;

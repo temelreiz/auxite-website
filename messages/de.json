@@ -655,7 +655,7 @@
     "hubMetaTitle": "Gold-, Silber-, Platin- & Palladiumpreis pro Gramm",
     "hubMetaDescription": "Live-Preis pro Gramm für Gold, Silber, Platin und Palladium in USD, EUR, TRY, AED, SAR und RUB. Bei Auxite ab 1 Gramm kaufen.",
     "metalTitle": "{priceOf} pro Gramm heute",
-    "metalSubtitle": "Spotpreis pro Gramm, Unze und Kilogramm in sechs Währungen sowie Auxites Kauf- und Verkaufspreis.",
+    "metalSubtitle": "Spotpreis pro Gramm und Kilogramm in sechs Währungen sowie Auxites Kauf- und Verkaufspreis.",
     "metalMetaTitle": "{priceOf} pro Gramm heute, live",
     "metalMetaDescription": "{priceOf} pro Gramm in USD, EUR, TRY, AED, SAR und RUB, alle paar Minuten aktualisiert. Bei Auxite ab 1 Gramm kaufen.",
     "spokeTitle": "{priceOf} pro Gramm {currencyIn}",
@@ -696,7 +696,6 @@
     "weights": {
       "g1": "1 Gramm",
       "g10": "10 Gramm",
-      "oz": "1 Feinunze (31,1035 g)",
       "g100": "100 Gramm",
       "kg": "1 Kilogramm"
     },
