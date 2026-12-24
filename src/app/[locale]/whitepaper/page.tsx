@@ -113,7 +113,7 @@ export default async function WhitepaperPage() {
             </p>
 
             <a
-              href="/documents/Auxite_Whitepaper_V3.1.pdf"
+              href="/documents/Auxite_Whitepaper_V3.2.pdf"
               target="_blank"
               className="btn-primary"
               style={{ textDecoration: 'none' }}

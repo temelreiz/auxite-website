@@ -16,8 +16,8 @@ const nextConfig: NextConfig = {
       {
         // Earlier metals whitepapers claimed independent custody and legal
         // segregation; v3.1 withdraws those statements.
-        source: '/documents/:file(Auxite_Whitepaper_V2.0.pdf|Auxite_Whitepaper_v1.0.pdf)',
-        destination: '/documents/Auxite_Whitepaper_V3.1.pdf',
+        source: '/documents/:file(Auxite_Whitepaper_V3.1.pdf|Auxite_Whitepaper_V2.0.pdf|Auxite_Whitepaper_v1.0.pdf)',
+        destination: '/documents/Auxite_Whitepaper_V3.2.pdf',
         permanent: false,
       },
       {
