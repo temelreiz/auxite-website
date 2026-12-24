@@ -16,7 +16,7 @@ import type { Metadata } from 'next';
 import {
   getPost,
   listAllPostParams,
-  BLOG_LOCALES,
+
   type BlogLocale,
 } from '@/lib/blog';
 
@@ -65,6 +65,7 @@ export async function generateMetadata({
       title: post.title,
       description: post.description,
       publishedTime: post.date,
+      modifiedTime: post.updated ?? post.date,
       authors: [post.author],
       tags: post.tags,
       images: [{ url: ogImage, width: 1200, height: 630, alt: post.title }],
@@ -103,7 +104,7 @@ export default async function BlogPostPage({
     description: post.description,
     image: [ogImage],
     datePublished: post.date,
-    dateModified: post.date,
+    dateModified: post.updated ?? post.date,
     author: { '@type': 'Organization', name: 'Auxite', url: BASE_URL },
     publisher: {
       '@type': 'Organization',
@@ -183,8 +184,8 @@ export default async function BlogPostPage({
               fontSize: '13px',
               color: 'var(--text-tertiary)',
             }}>
-              <time dateTime={post.date}>
-                {new Date(post.date).toLocaleDateString(locale, { year: 'numeric', month: 'long', day: 'numeric' })}
+              <time dateTime={post.updated ?? post.date}>
+                {new Date(post.updated ?? post.date).toLocaleDateString(locale, { year: 'numeric', month: 'long', day: 'numeric' })}
               </time>
               <span>•</span>
               <span>{post.readingMinutes} min read</span>

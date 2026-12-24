@@ -1,114 +1,66 @@
 ---
-title: "Auxite vs PAXG, Tether Gold ve Kinesis: Tokenize Edilmiş Değerli Metaller Gerçekten Nasıl Karşılaştırılır"
-description: "Aktif olarak işlem gören dört altın destekli token'in dürüst karşılaştırması — teminat, saklama, denetim, ücretler, geri alım ve her birinin sessizce nerede yetersiz kaldığı."
+title: "Auxite, PAXG, Tether Gold, Kinesis ve VeraOne: Token Metaller Karşılaştırması"
+description: "Altın, gümüş, platin ve paladyum token'ları ihraççıların kendi sayfalarından karşılaştırıldı: birim, denetleyici, rezerv raporu, ücret ve fiziki teslim. Aralık 2026'da kontrol edildi."
 date: "2026-06-05"
+updated: "2026-12-24"
 author: "Auxite Ekibi"
 category: "Karşılaştırma"
 tags:
-  - "tokenize altın"
+  - "token altın"
   - "PAXG"
   - "Tether Gold"
   - "Kinesis"
-  - "RWA"
-hero: "/blog/auxite-vs-paxg.jpg"
+  - "VeraOne"
 ---
+**Kısa cevap (24 Aralık 2026'da kontrol edildi).** Buradaki token'lar içinde düzenlemesi ve rezerv raporları en güçlü olan PAXG'dir, ama yalnız altın sunar. XAUT büyük bir altın token'ıdır; ihraççıdan alımda alt sınır 50 onstur. Kinesis altın ve gümüş sunar. VeraOne ve Auxite ise altın, gümüş, platin ve paladyumu bir gramlık token'larla sunar.
 
-Altın destekli token araştırıyorsanız listeyi büyük ihtimalle birkaç isme indirmişsinizdir: **PAXG** (Paxos Gold), **XAUT** (Tether Gold), **KAU** (Kinesis Gold) ve **AUXG** (Auxite Gold). Hepsi "1 token = 1 birim fiziksel altın" sözü verir. Hepsi bir saklama kuruluşunu (custodian) gösterir. Hepsi *bir tür* doğrulama yayımlar.
-
-Peki neden birini diğerine tercih edesiniz?
-
-Aşağıdaki karşılaştırma, Auxite'ı kurmaya başladığımızda birinin bize verseydi diye dileyeceğimiz türden — rahatsız edici detayları atlamayan türden. Sayılar ve linkler Haziran 2026 itibarıyla doğru; ürün özellikleri sessizce değişebiliyor, gerçek sermaye allokasyonundan önce ihraççıdan doğrulayın.
-
-## Kısa cevap
-
-- **PAXG** en regüle ve merkezi borsalarda en likit olanı, ama sadece altın ve on-chain ayağı Ethereum mainnet — ücretler ve finality bunu yansıtıyor.
-- **XAUT** operasyonel olarak PAXG'ye benziyor, daha büyük ama daha az bağımsız bir custody hikayesi var; geri alım çoğu perakende sahibi için teorik.
-- **KAU** Kinesis Monetary System ekosistemi içinde yaşıyor ve ağ ücretlerinden bir verim ödüyor — ama sadece o ekosistemde; taşınabilirliği sınırlı.
-- **AUXG** (ve kardeşleri AUXS, AUXPT, AUXPD) dört parasal metalin tamamını kapsıyor, düşük ücretler için Base üzerinde settle oluyor (Aralık 2026'dan beri BNB Chain ve Ethereum'da da var) ve her ihracı rwa.xyz'deki günlük NAV beslemesi ve kasa kayıtlarıyla karşılaştırılabilen zincir üstü arzla eşleştiriyor.
-
-Bu yazının kalanı uzun versiyonu.
-
-## "Tokenize edilmiş değerli metal" gerçekten ne anlama gelmeli
-
-Tokenize bir değerli metal almadan önce dört şeye bakın:
-
-1. **Allocated (tahsisli) metal** — payınız seri numaralı külçelerle tanımlanmalı, bilanço üzerinde havuzlanmış bir alacak değil.
-2. **Segregated custody (ayrılmış saklama)** — müşteri metali ihraççının kendi bilançosundan yasal olarak ayrılmış olmalı; ihraççının iflası altınınızı süpürmemeli.
-3. **Bağımsız attestation** — gerçek bir denetçi (ihraççının kendi ekibi değil), metalin var olduğunu yayımlanmış bir kadansta doğrulamalı.
-4. **Çalışan bir geri alım yolu** — siz ya da sizin adınıza hareket eden bir kurum, gerçekten külçeyi alabilmeli.
-
-Bu soruları AUXG dahil her token için sorun. Aşağıdaki tablo her birinin durumunu gösteriyor.
+Auxite'ı biz işletiyoruz; bu yazıyı bir ihraççının karşılaştırması olarak okuyun. Diğer ürünlerle ilgili bilgiler kendi sayfalarından alındı ve sonda listelendi. Orada doğrulayamadığımız bilgiyi tabloda belirttik.
 
 ## Yan yana
 
-| | **AUXG (Auxite)** | **PAXG (Paxos)** | **XAUT (Tether Gold)** | **KAU (Kinesis)** |
-|---|---|---|---|---|
-| İhraççı | Aurum Ledger Ltd (Hong Kong) | Paxos Trust Company (ABD, NYDFS regülasyonu) | TG Commodities Ltd (BVI) | Kinesis Money Ltd (Cayman / Liechtenstein) |
-| Hesap birimi | 1 token = 1 gram | 1 token = 1 troy ounce | 1 token = 1 troy ounce | 1 KAU = 1 gram |
-| Aynı platformda diğer metaller | Gümüş, platin, paladyum (AUXS / AUXPT / AUXPD) | Sadece altın | Sadece altın | Sadece gümüş (KAG) |
-| Vault lokasyonu | Sigortalı banka kasası | Londra (Brink's) | İsviçre | İsviçre, İngiltere, ABD |
-| Saklama modeli | İhraççıya bağlı taraflar üzerinden; iflastan korunan yapı yok | Tahsisli, iflastan korunmuş | Tahsisli, ayrılmış | Tahsisli, ayrılmış |
-| Attestation | Henüz üçüncü taraf attestation yok; zincir üstü arz kasa kayıtlarıyla mutabık | WithumSmith+Brown (aylık) | BDO (altı aylık) | Bureau Veritas / envanter denetimleri |
-| Settlement zinciri | Base (L2); Aralık 2026'dan beri BNB Chain ve Ethereum da | Ethereum L1 | Ethereum L1, Tron | Kinesis Blockchain (Stellar fork) |
-| Tipik işlem maliyeti | ~$0.01 | $2–$20 (gas'a bağlı) | $2–$20 ETH / ~$1 Tron | <$0.01 dahili |
-| İhraç ücreti | Spot üzeri spread, her işlemden önce gösterilir | %0.02 yaratım / Paxos'tan satın alımda %1.49 | Açıklanmamış; spread'e gömülü | %0.22 mint, %0.45 transfer |
-| Fiziksel geri alım | Kurye, teslim alma veya kasa transferi: 100 g+ (gümüş 31 kg+), 5–25 iş günü; nakitte alt sınır yok | Yalnızca 430 oz Londra Good Delivery külçeler | 1 kg külçeler, 4–7 gün ihbar | Kinesis Direct ile 1g+ |
-| Holding'lerde verim | Yok; metal programları yeni girişe kapalı | Yerel olarak yok | Yok | Sahip + mint eden için ağ ücretlerinden verim |
-| Halka açık NAV beslemesi | rwa.xyz, günlük | Paxos sitesi | Tether rezerv sayfası | Kinesis paneli |
+| | **PAXG** | **XAUT** | **KAU / KAG** | **VeraOne** | **Auxite** |
+|---|---|---|---|---|---|
+| Metaller | Altın | Altın | Altın, gümüş | Altın, gümüş, platin, paladyum | Altın, gümüş, platin, paladyum |
+| Bir token | 1 ons | 1 ons | KAU: 1 gram | 1 gram | 1 gram |
+| İhraççı | Paxos | TG Commodities, S.A. de C.V. | Kinesis | CrypCool SAS, Fransa | Aurum Ledger Limited, Hong Kong |
+| İhraççının belirttiği denetleyici | OCC (ABD federal) | Doğrulanamadı | Doğrulanamadı | Fransa AMF'ye dijital varlık sağlayıcısı olarak kayıtlı | Hong Kong'da kayıtlı şirket; denetlenen bir trust şirketi değil |
+| Rezerv raporu | Aylık, KPMG | Raporlar sitesinde | Yılda iki kez, Bureau Veritas | ALS'nin denetimleri | Saklayan BullionStar, Bureau Veritas yılda iki kez denetler; [Auxite durumu](/trust-center/reserves) |
+| Ağlar | Ethereum ve diğerleri, ihraççıya bakın | Ethereum, BNB Chain | Kinesis ağı | Ethereum | Base, BNB Chain, Ethereum |
+| Saklama ücreti | Yok | Yok | İhraççıya bakın | İhraççıya bakın | Yok |
+| İhraççıda işlem maliyeti | İhraççıya bakın | Alımda ve geri alımda %0,25 | İhraççıya bakın | Teklifte gösterilir | Her yönde yaklaşık %1–1,5 fiyat farkı ve işlem başına %0,35 |
+| İhraççıdan en küçük alım | Onsun kesirleri | 50 ons | İhraççıya bakın | İhraççıya bakın | Gramın kesirleri |
+| Fiziki teslim | Var, ihraççıya bakın | Bütün külçe, 430 onsa kadar, İsviçre'de teslim | 100 g altın veya 200 ons gümüşten, %0,45 + 100 $ + teslimat | Külçe olarak veya perakendecilerle daha küçük miktarlar | 100 gramdan, gümüşte 31 kg'dan |
 
-## Her ürünün sessizce nerede yetersiz kaldığı
+## Hangisi hangi ihtiyaca uyar
 
-### PAXG
+- **Düzenli bağımsız raporu olan, denetlenen altın:** PAXG.
+- **Borsalardan alınan büyük altın pozisyonu:** XAUT veya PAXG.
+- **Yerleşik denetim geçmişi olan altın ve gümüş:** Kinesis.
+- **Gram bazında platin veya paladyum:** VeraOne veya Auxite.
+- **Tek uygulamada dört metal, düşük ücretli ağlar, kart veya kripto ile ödeme:** Auxite.
 
-PAXG kurumsal kıyas noktası ve bu itibarı hak ediyor. Paxos Trust New York eyaletinde charter'lı bir sınırlı amaçlı trust company; aylık attestation'lar sektörün en temizleri. Karşılığında her şeyi alıyorsunuz: sadece altın, Ethereum L1'de settle oluyorsunuz (5 gramlık bir transfer küçük bir alımdan pahalı olabilir) ve fiziksel geri alım 430 oz Londra Good Delivery külçelere kapatılmış — perakende sahiplerini geri alım hikayesinden yapısal olarak fiyatlandıran bir tercih.
+## Auxite'ın zayıf olduğu yerler
 
-Sadece regüle, denetlenebilir bir altın pozisyonuna Ethereum'da ihtiyacı olan bir kurum için PAXG zor yenilir. Aslında metali içeri/dışarı taşımak isteyen herkes için ise bu bir tutma enstrümanı, ödeme enstrümanı değil.
+- **Rezerv raporu.** PAXG, Kinesis ve VeraOne'ın yayımlanmış rapor geçmişi var. Auxite'ın geçmişi henüz yeni.
+- **Hukuki yapı.** Token sahibinin alacağı ihraççıdandır. Trust veya iflastan korunan başka bir yapı yok.
+- **Geçmiş.** Güncel kontratlar Haziran 2026 tarihli ve token'lar PAXG ile XAUT'un yanında küçük.
 
-### XAUT (Tether Gold)
+Auxite'ın saklama kuruluşu Singapur'daki BullionStar'dır, kasa hesap numarası **121916**. BullionStar, müşterilerin saklanan külçelerini Bureau Veritas'ın yılda iki kez denetlediğini belirtir. Hesap numarasını BullionStar'ın herkese açık [Live Audit Report](https://www.bullionstar.com/vault/audit) sayfasına yazan herkes içeriğini görür.
 
-XAUT operasyonel olarak PAXG'ye benziyor: 1 token = 1 troy ounce, tahsisli külçeler, İsviçre vault'u. Daha zor soru **ihraççı**. TG Commodities BVI'de kurulu Tether bağlı bir kuruluş; BDO tarafından altı ayda bir attest ediliyor. Metal var; yönetişim ve açıklama kadansı Paxos'unkinden daha hafif ve BVI hukuku bir şeyler ters giderse New York trust hukukundan daha az koruma sağlıyor.
+## Metal token almadan önce sorulacaklar
 
-Geri alım gerçek — 1 kg külçeler, 4-7 gün ihbar — ama işlevsel olarak perakendeye erişilemez durumda. XAUT'un çoğu merkezi borsalarda el değiştiriyor ve külçe üzerinde bir hak olarak değil, fiyat maruziyeti olarak tutuluyor.
+1. İhraççı kim ve batarsa hukuken neyi talep edebilirsiniz?
+2. Metalin var olduğunu kim, ne sıklıkla kontrol ediyor?
+3. Fiyat farkı dahil, alıp geri satmanın toplam maliyeti ne?
+4. Fiziki olarak alabileceğiniz en küçük miktar ne?
+5. Resmi kontrat adresi hangisi?
 
-### KAU (Kinesis Gold)
+## Sorular
 
-Kinesis tamamen farklı bir tasarım: kendi blok zincirini çalıştırıyor (bir Stellar fork) ve holding'lere kendi tescilli ağının işlem ücretlerinden bir verim ödüyor. Tahsisli metal gerçek, denetimler yapılıyor. Açmaz **taşınabilirlik**. KAU Kinesis ekosisteminde yaşıyor; mainnet likiditesine taşınmıyor, DeFi ile composable değil ve verim sadece ağın kendi işlem hacmi sürdüğü sürece var.
+**Platin ve paladyum token'ı var mı?** Evet. VeraOne ve Auxite her ikisi için de bir gramlık token sunuyor. [Token platin](/blog/tokenized-platinum-guide) ve [token paladyum](/blog/tokenized-palladium-guide) rehberlerimize bakın.
 
-Kinesis'i günlük harcanan, metal destekli bir para birimi olarak kullanmaya kararlıysanız model içsel olarak tutarlı. Eğer Base'e, Ethereum'a, DEX likiditesine, bir custodian'ın raporlama yığınına seyahat eden bir token istiyorsanız KAU yanlış araç.
+**Gram token'ı ons token'ından ucuz mu?** Tek başına değil. Birim küçük olduğu için daha az parayla başlanır; maliyeti fiyat farkı ve ücretler belirler.
 
-### AUXG (Auxite)
+## Kaynaklar
 
-Kendi açıklarımız konusunda doğrudan olacağız çünkü buradaki hiçbir şey diğerlerinden daha sihirli değil:
-
-- **Custody konsantrasyonu**: AUXG metali şu anda tek bir sigortalı banka kasasında duruyor. Roadmap'te ikinci bir kasa var ama bu yazı yazılırken tek kasadayız.
-- **İhraççı coğrafyası**: Aurum Ledger Ltd Hong Kong limited şirketi. Hong Kong güvenilir bir ticari yetki alanı ama Paxos için New York'un olduğu gibi charter'lı bir trust yetki alanı değil.
-- **Attestation**: Henüz üçüncü taraf attestation'ımız yok. Rezervler, kasa kayıtlarıyla mutabakatı yapılan zincir üstü arz olarak gösteriliyor; bu, PAXG'nin çok yıllık bağımsız attestation'larından daha zayıf.
-- **Külçe bazında tahsis**: varlıklar kasa havuzlarından tahsis ediliyor; seri numaralı yayımlanmış bir külçe listesi henüz yok.
-
-Daha iyi yaptığımıza inandığımız şey:
-
-- **Dört parasal metalin tamamı tek bir rayda.** AUXG, AUXS, AUXPT, AUXPD custody, settlement ve raporlamayı paylaşıyor. Altın ile gümüş arasında yeniden allokasyon tek bir on-chain işlem; sat-al gidiş-dönüşü değil.
-- **Ana zincir Base.** Base'de gerçek bir transfer yaklaşık bir sent — yani token kullanılabilir, sadece tutulabilir değil. Aralık 2026'dan beri aynı tokenlar BNB Chain ve Ethereum'da da var.
-- **Günlük NAV rwa.xyz'de yayımlanıyor**.
-
-## "Tam tahsisli" gerçekten ne gerektirir
-
-Bu token'lardan *herhangi birine* gerçek para allokasyondan önce yararlı bir sağduyu kontrolü:
-
-- **Külçe listesi veya ağırlık listesi**: ihraççıdan isteyin. Tahsisli metalin seri numaraları olur.
-- **Denetçi kimliği ve angajman kapsamı**: sadece "denetlendi" değil — *kim*, *ne sıklıkta* ve *fiziksel varlığı mı yoksa sadece kayıtları mı doğruluyor*.
-- **İflas senaryosu**: ihraççı yarın iflas ederse, külçeleri tutan yasal varlığı ve onları koruyan trust enstrümanını adlandırın.
-- **Bir geri alım testi**: geri almak niyetiniz olmasa bile, geri alım yolu külçe hikayesinin gerçek olup olmadığını söyler.
-
-Bu dört cevaptan herhangi biri yavaş, savunmacı veya "satış ekibimizle iletişime geçin" diye dönerse, o cevap kendi başına bir bilgidir.
-
-## Pratik çıkarımlar
-
-- **Regüle, sadece altın, Ethereum-native ve gas maliyetlerini taşımaya razı mısınız?** PAXG.
-- **Tether'a mevcut operasyonel boru hattı olan kurumsal XAUT kullanıcısı mısınız?** XAUT işe yarar.
-- **Kinesis parasal tezine kararlı ve o ekosistem içinde verim mi istiyorsunuz?** KAU.
-- **Dört metalin tamamını, Base üzerinde düşük maliyetli settlement, ve günlük halka açık NAV istiyor musunuz?** AUXG / AUXS / AUXPT / AUXPD.
-
-Tek bir "en iyi" tokenize metal yok — gerçek ödünleşmeleri olan farklı tasarım tercihleri var. Ödünleşmesini savunabildiğinizi seçin.
-
-AUXG tarafını detaylı incelemek isterseniz, [Trust Center](/trust-center) custody, attestation ve rezervleri ortaya koyuyor; [Whitepaper](/whitepaper) yasal ve teknik mimariyi kapsıyor; ve [vault.auxite.io](https://vault.auxite.io) platformun kendisi.
+[Paxos](https://www.paxos.com/pax-gold), [Paxos attestation reports](https://www.paxos.com/transparency/paxg), [Tether Gold FAQ](https://gold.tether.to/faq), [Kinesis fees](https://kinesis.money/about-us/fees/), [Kinesis audits](https://kinesis.money/audits/), [VeraOne](https://veraone.io/en/), [Auxite fees](https://auxite.io/en/fees), [Auxite supply feed](https://vault.auxite.io/api/supply). Ürün koşulları değişebilir, almadan önce ihraççıdan doğrulayın. Bu sayfa bilgi amaçlıdır, yatırım tavsiyesi değildir.

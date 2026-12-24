@@ -1,0 +1,43 @@
+# Auxite
+
+> Auxite is a platform for buying, selling and holding gold, silver, platinum and palladium by the gram. Each metal has its own token (AUXG, AUXS, AUXPT, AUXPD) and one token represents one gram. The issuer is Aurum Ledger Limited, Hong Kong. Available on the web, iOS and Android.
+
+- Networks: Base (home chain), BNB Chain, Ethereum
+- Cost: about 1-1.5% either side of spot depending on the metal, plus 0.35% per trade; no storage fee
+- Physical delivery: from 100 g; silver from 31 kg
+- Custodian: BullionStar, Singapore, vault account 121916. Anyone can look the account up in the public Live Audit Report: https://www.bullionstar.com/vault/audit . BullionStar states that Bureau Veritas audits customer holdings twice a year
+- A holder's claim is against the issuer; there is no bankruptcy-remote structure
+- Use circulating supply, not total supply, for customer holdings: most issued tokens are in issuer wallets
+- The contracts deployed on 9 June 2026 are the official ones; earlier contracts with the same symbols are superseded
+
+Official contracts on Base:
+- AUXG (gold): 0xCef9D7593E8Ba796eE05C54B8983B7749bB1218a
+- AUXS (silver): 0xB0aC63aeD12b5A0Ee710618D99444bf126068c1a
+- AUXPT (platinum): 0x39F314fb20668997A2ADDaB1eA9236e0072D5E2D
+- AUXPD (palladium): 0x6e4837fCf158D15ABFdf90b3954D041D452BE832
+
+## Key pages
+
+- [Key facts](https://auxite.io/en/blog/auxite-key-facts): issuer, contracts, fees, custody, supply
+- [Fees](https://auxite.io/en/fees): live spread and round-trip cost per metal
+- [Reserve verification](https://auxite.io/en/trust-center/reserves): what has and has not been verified
+- [Risk](https://auxite.io/en/trust-center/risk): risks for holders
+- [Whitepaper](https://auxite.io/documents/Auxite_Whitepaper_V3.1.pdf): full description
+
+## Guides
+
+- [Comparison with PAXG, Tether Gold, Kinesis and VeraOne](https://auxite.io/en/blog/auxite-vs-paxg-tether-gold-kinesis)
+- [Tokenized platinum](https://auxite.io/en/blog/tokenized-platinum-guide)
+- [Tokenized palladium](https://auxite.io/en/blog/tokenized-palladium-guide)
+
+## Data
+
+- [Supply feed, JSON](https://vault.auxite.io/api/supply): total and circulating supply, contracts, excluded wallets
+- [Gram prices, JSON](https://vault.auxite.io/api/public/metal-prices): spot, buy and sell price per gram
+- [Gold](https://auxite.io/en/prices/gold), [silver](https://auxite.io/en/prices/silver), [platinum](https://auxite.io/en/prices/platinum), [palladium](https://auxite.io/en/prices/palladium) price pages
+
+## Optional
+
+- [Contract history](https://vault.auxite.io/proof-of-reserves)
+- [App Store](https://apps.apple.com/app/id6779338404)
+- [Google Play](https://play.google.com/store/apps/details?id=io.auxite.vault)
