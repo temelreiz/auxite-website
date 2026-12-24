@@ -61,14 +61,14 @@ export default async function MetalPricePage({ params }: { params: Promise<Param
 
       <Card title={t('otherCurrencies')}>
         <DataTable
-          head={['', t('weights.g1'), t('weights.oz'), t('weights.kg')]}
+          head={['', t('weights.g1'), t('weights.g100'), t('weights.kg')]}
           rows={CURRENCIES.map((c) => {
             const g = convert(q?.spotUsdPerGram, c, prices);
             const f = (grams: number) => (g !== null ? formatMoney(g * grams, c, locale)! : '—');
             return [
               <Link key={c} href={`/prices/${metal}/${c}`}>{`${t(`currency.${c}.name`)} (${c.toUpperCase()})`}</Link>,
               f(1),
-              f(31.1035),
+              f(100),
               f(1000),
             ];
           })}
