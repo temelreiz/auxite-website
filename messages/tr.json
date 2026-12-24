@@ -48,7 +48,7 @@
     },
     "whatIsAuxite": {
       "headline": "Kıymetli Maden Sahipliği İçin Modern Bir Altyapı",
-      "text": "Auxite altın, gümüş, platin ve paladyumu zincir üzerinde token olarak sunar. Bir token, ihraççıya bağlı taraflar üzerinden sigortalı banka kasalarında tutulan bir gram fiziksel metali temsil eder."
+      "text": "Auxite altın, gümüş, platin ve paladyumu zincir üzerinde token olarak sunar. Bir token, sigortalı banka kasalarında tutulan bir gram fiziksel metali temsil eder."
     },
     "howItWorks": {
       "headline": "Platform Nasıl Çalışır",
@@ -72,7 +72,7 @@
     "custody": {
       "headline": "Metal Nasıl Tutuluyor",
       "bullet1": "Metal, sigortalı banka kasalarında fiziksel külçe olarak tutulur.",
-      "bullet2": "Metal, ihraççıya bağlı taraflar üzerinden tutulur. Bu taraflar bağımsız saklamacı değildir.",
+      "bullet2": "Auxite'ın saklama kuruluşu Singapur'daki BullionStar'dır, kasa hesap numarası 121916'dır. Külçeler teslim edildikçe BullionStar'ın herkese açık Live Audit Report sayfasında listelenir.",
       "bullet3": "Token arzı zincirde görülebilir.",
       "bullet4": "Bağımsız rezerv raporu 2027'nin ilk çeyreği için planlanıyor.",
       "cta": "Saklama Çerçevemizi İnceleyin"
@@ -242,7 +242,7 @@
     "step5Desc": "Metal, sigortalı banka kasalarında fiziksel külçe olarak tutulur.",
     "step5Detail1": "Fiziksel külçe",
     "step5Detail2": "Sigortalı Banka Kasaları",
-    "step5Detail3": "Bağlı taraflar üzerinden",
+    "step5Detail3": "Saklayan: BullionStar",
     "step6Title": "Yönetim veya Fiziksel Teslimat",
     "step6Desc": "Metali tutabilir, transfer edebilir, satabilir veya alt sınırlar dahilinde fiziksel teslim isteyebilirsiniz.",
     "step6Detail1": "Tutma veya transfer",
@@ -313,7 +313,7 @@
     "a6": "Evet, daha büyük tutarlar için fiziksel çekim talep edebilirsiniz. Detaylar için destek ile iletişime geçin.",
     "securityTitle": "Güvenlik",
     "q7": "Kasalar nasıl güvence altına alınıyor?",
-    "a7": "Metal, 7/24 gözetim altındaki bir banka kasasında, ihraççıya bağlı taraflar üzerinden tutulur. Kasa sigortalıdır; ancak token sahiplerinin bu sigortadan doğrudan talep hakkı olmayabilir.",
+    "a7": "Metal, 7/24 gözetim altındaki bir banka kasasında tutulur. Kasa sigortalıdır; ancak token sahiplerinin bu sigortadan doğrudan talep hakkı olmayabilir.",
     "q8": "Varlıklarımı nasıl doğrularım?",
     "a8": "İhraççı, token arzını kendi kasa kayıtlarıyla karşılaştırır. Henüz bağımsız bir rezerv raporu yayımlanmadı; 2027'nin ilk çeyreği için planlanıyor.",
     "q9": "Auxite kapanırsa ne olur?",
@@ -503,7 +503,7 @@
       "contract": "Akıllı Sözleşme",
       "contractDesc": "Henüz bağımsız bir akıllı sözleşme denetimi yayımlanmadı.",
       "custody": "Saklama Riski",
-      "custodyDesc": "Metal, ihraççıya bağlı taraflar üzerinden tutulur. Bu taraflar bağımsız saklamacı değildir.",
+      "custodyDesc": "Auxite'ın saklama kuruluşu Singapur'daki BullionStar'dır, kasa hesap numarası 121916'dır. Külçeler teslim edildikçe BullionStar'ın herkese açık Live Audit Report sayfasında listelenir.",
       "regulatory": "Düzenleyici",
       "regulatoryDesc": "Yasalar değişerek ürünleri etkileyebilir.",
       "staking": "Getiri Programı Riski",
@@ -543,9 +543,9 @@
     "subtitle": "Metal nerede ve kimin üzerinden tutuluyor.",
     "diagramClient": "Müşteri",
     "diagramPlatform": "Auxite Platformu",
-    "diagramCustody": "İhraççıya Bağlı Taraflar",
-    "diagramVault": "Sigortalı Banka Kasası",
-    "diagramCaption": "Metal, ihraççıya bağlı taraflar üzerinden tutulur. Bu taraflar bağımsız saklamacı değildir.",
+    "diagramCustody": "BullionStar, Singapur",
+    "diagramVault": "Kasa Hesabı 121916",
+    "diagramCaption": "Auxite'ın saklama kuruluşu Singapur'daki BullionStar'dır, kasa hesap numarası 121916'dır. Külçeler teslim edildikçe BullionStar'ın herkese açık Live Audit Report sayfasında listelenir. Hesap, ihraççının bağlı şirketi Auxite Kıymetli Madenler Ticaret A.Ş. adınadır.",
     "allocatedTitle": "1 Token = 1 Gram",
     "allocatedDesc": "İhraççının beyan ettiği modele göre her token, adı geçen metalin bir gramını temsil eder.",
     "bankruptcyTitle": "İflastan Korunan Yapı Yok",
@@ -627,7 +627,7 @@
     "q5": "Fiyatlandırma nasıl sağlanır?",
     "a5": "Kurumsal OTC likidite sağlayıcıları ve küresel olarak tanınan külçe piyasası katılımcıları aracılığıyla.",
     "q6": "Saklama bağımsız mı?",
-    "a6": "Metal, ihraççıya bağlı taraflar üzerinden tutulur. Bu taraflar bağımsız saklamacı değildir.",
+    "a6": "Auxite'ın saklama kuruluşu Singapur'daki BullionStar'dır, kasa hesap numarası 121916'dır. Külçeler teslim edildikçe BullionStar'ın herkese açık Live Audit Report sayfasında listelenir.",
     "q7": "Rezervler nasıl doğrulanır?",
     "a7": "İhraççı, token arzını kendi kasa kayıtlarıyla karşılaştırır. Henüz bağımsız bir rezerv raporu yayımlanmadı; 2027'nin ilk çeyreği için planlanıyor.",
     "q8": "Minimum tahsis tutarı nedir?",

@@ -48,7 +48,7 @@
     },
     "whatIsAuxite": {
       "headline": "Une infrastructure moderne pour la propriété de métaux précieux",
-      "text": "Auxite propose l'or, l'argent, le platine et le palladium sous forme de tokens on-chain. Un token représente un gramme de métal physique, détenu dans des coffres bancaires assurés par l'intermédiaire de parties affiliées à l'émetteur."
+      "text": "Auxite propose l'or, l'argent, le platine et le palladium sous forme de tokens on-chain. Un token représente un gramme de métal physique, détenu dans des coffres bancaires assurés."
     },
     "howItWorks": {
       "headline": "Comment fonctionne la plateforme",
@@ -72,7 +72,7 @@
     "custody": {
       "headline": "Comment le métal est détenu",
       "bullet1": "Le métal est détenu sous forme de lingots physiques dans des coffres bancaires assurés.",
-      "bullet2": "Le métal est détenu par l'intermédiaire de parties affiliées à l'émetteur. Ce ne sont pas des dépositaires indépendants.",
+      "bullet2": "Le dépositaire d'Auxite est BullionStar, à Singapour, compte de coffre numéro 121916. Les lingots figurent dans le Live Audit Report public de BullionStar au fur et à mesure de leur livraison.",
       "bullet3": "L'offre de tokens est visible on-chain.",
       "bullet4": "Rapport de réserve indépendant prévu pour le T1 2027.",
       "cta": "Découvrir notre cadre de garde"
@@ -218,7 +218,7 @@
     "step5Desc": "Le métal est détenu sous forme de lingots physiques dans des coffres bancaires assurés.",
     "step5Detail1": "Lingots physiques",
     "step5Detail2": "Coffres bancaires assurés",
-    "step5Detail3": "Détenus via des parties affiliées",
+    "step5Detail3": "Dépositaire : BullionStar",
     "step6Title": "Gérer ou racheter",
     "step6Desc": "Vous pouvez conserver, transférer, vendre ou demander un rachat physique, sous réserve de montants minimaux.",
     "step6Detail1": "Conserver ou transférer",
@@ -289,7 +289,7 @@
     "a6": "Oui, vous pouvez demander un rachat physique pour des avoirs plus importants.",
     "securityTitle": "Sécurité",
     "q7": "Comment les coffres sont-ils sécurisés ?",
-    "a7": "Le métal est détenu dans un coffre bancaire sous surveillance 24h/24, par l'intermédiaire de parties affiliées à l'émetteur. Le coffre est assuré, mais les détenteurs peuvent n'avoir aucun droit direct au titre de cette assurance.",
+    "a7": "Le métal est détenu dans un coffre bancaire sous surveillance 24h/24. Le coffre est assuré, mais les détenteurs peuvent n'avoir aucun droit direct au titre de cette assurance.",
     "q8": "Comment puis-je vérifier mes avoirs ?",
     "a8": "L'émetteur rapproche l'offre de tokens de ses propres registres de coffre. Aucun rapport de réserve indépendant n'a encore été publié ; il est prévu pour le T1 2027.",
     "q9": "Que se passe-t-il si Auxite ferme ?",
@@ -449,9 +449,9 @@
     "subtitle": "Où et par qui le métal est détenu.",
     "diagramClient": "Client",
     "diagramPlatform": "Plateforme Auxite",
-    "diagramCustody": "Parties affiliées à l'émetteur",
-    "diagramVault": "Coffre bancaire assuré",
-    "diagramCaption": "Le métal est détenu par l'intermédiaire de parties affiliées à l'émetteur. Ce ne sont pas des dépositaires indépendants.",
+    "diagramCustody": "BullionStar, Singapour",
+    "diagramVault": "Compte de coffre 121916",
+    "diagramCaption": "Le dépositaire d'Auxite est BullionStar, à Singapour, compte de coffre numéro 121916. Les lingots figurent dans le Live Audit Report public de BullionStar au fur et à mesure de leur livraison. Le titulaire du compte est Auxite Kıymetli Madenler Ticaret A.Ş., société affiliée à l'émetteur.",
     "allocatedTitle": "1 token = 1 gramme",
     "allocatedDesc": "Selon le modèle déclaré par l'émetteur, chaque token représente un gramme du métal désigné.",
     "bankruptcyTitle": "Pas de structure protégée contre la faillite",
@@ -533,7 +533,7 @@
     "q5": "Comment les prix sont-ils établis ?",
     "a5": "Par l'intermédiaire de fournisseurs de liquidité institutionnels OTC et de participants reconnus des marchés mondiaux de lingots.",
     "q6": "La garde est-elle indépendante ?",
-    "a6": "Le métal est détenu par l'intermédiaire de parties affiliées à l'émetteur. Ce ne sont pas des dépositaires indépendants.",
+    "a6": "Le dépositaire d'Auxite est BullionStar, à Singapour, compte de coffre numéro 121916. Les lingots figurent dans le Live Audit Report public de BullionStar au fur et à mesure de leur livraison.",
     "q7": "Comment les réserves sont-elles vérifiées ?",
     "a7": "L'émetteur rapproche l'offre de tokens de ses propres registres de coffre. Aucun rapport de réserve indépendant n'a encore été publié ; il est prévu pour le T1 2027.",
     "q8": "Quel est le montant minimum d'allocation ?",
