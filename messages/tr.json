@@ -52,14 +52,14 @@
     },
     "howItWorks": {
       "headline": "Platform Nasıl Çalışır",
-      "fund": "Fonlama",
+      "fund": "Para yükleyin",
       "fundDesc": "Kartla ödeyin ya da kripto ile fonlayın.",
-      "allocate": "Tahsis",
+      "allocate": "Metal alın",
       "allocateDesc": "Ödemeden önce gösterilen fiyatla metal alın.",
-      "store": "Saklama",
+      "store": "Saklansın",
       "storeDesc": "Metal, sigortalı banka kasalarında fiziksel külçe olarak tutulur.",
-      "redeem": "İade",
-      "redeemDesc": "Fiziksel teslimat alın veya sorunsuzca likide edin."
+      "redeem": "Satın veya teslim alın",
+      "redeemDesc": "Gösterilen fiyattan satın ya da fiziksel teslimat isteyin."
     },
     "metals": {
       "headline": "Mevcut Metaller",

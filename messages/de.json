@@ -54,12 +54,12 @@
       "headline": "So funktioniert die Plattform",
       "fund": "Einzahlen",
       "fundDesc": "Per Karte zahlen oder mit Krypto einzahlen.",
-      "allocate": "Allokieren",
+      "allocate": "Kaufen",
       "allocateDesc": "Kaufen Sie Metall zu dem Preis, der vor der Zahlung angezeigt wird.",
       "store": "Verwahren",
       "storeDesc": "Das Metall wird als physische Barren in versicherten Banktresoren gehalten.",
-      "redeem": "Einlösen",
-      "redeemDesc": "Physische Lieferung entgegennehmen oder nahtlos liquidieren."
+      "redeem": "Verkaufen oder liefern lassen",
+      "redeemDesc": "Zum angezeigten Preis verkaufen oder physische Lieferung anfordern."
     },
     "metals": {
       "headline": "Verfügbare Metalle",

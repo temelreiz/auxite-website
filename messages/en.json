@@ -52,14 +52,14 @@
     },
     "howItWorks": {
       "headline": "How the Platform Works",
-      "fund": "Fund",
+      "fund": "Add funds",
       "fundDesc": "Pay by card or fund with crypto.",
-      "allocate": "Allocate",
+      "allocate": "Buy",
       "allocateDesc": "Buy metal at the price shown before you pay.",
       "store": "Store",
       "storeDesc": "The metal is held as physical bars in insured bank vaults.",
-      "redeem": "Redeem",
-      "redeemDesc": "Take physical delivery or liquidate seamlessly."
+      "redeem": "Sell or take delivery",
+      "redeemDesc": "Sell at the price shown, or request physical delivery."
     },
     "metals": {
       "headline": "Available Metals",

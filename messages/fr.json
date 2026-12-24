@@ -52,14 +52,14 @@
     },
     "howItWorks": {
       "headline": "Comment fonctionne la plateforme",
-      "fund": "Financer",
+      "fund": "Alimenter",
       "fundDesc": "Payez par carte ou alimentez votre compte en crypto.",
-      "allocate": "Allouer",
+      "allocate": "Acheter",
       "allocateDesc": "Achetez du métal au prix affiché avant le paiement.",
-      "store": "Stocker",
+      "store": "Conserver",
       "storeDesc": "Le métal est détenu sous forme de lingots physiques dans des coffres bancaires assurés.",
-      "redeem": "Racheter",
-      "redeemDesc": "Prendre livraison physique ou liquider de manière transparente."
+      "redeem": "Vendre ou se faire livrer",
+      "redeemDesc": "Vendez au prix affiché ou demandez une livraison physique."
     },
     "metals": {
       "headline": "Métaux disponibles",
