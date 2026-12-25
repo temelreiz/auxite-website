@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Auxite | Die digitale Form der Tradition",
-    "description": "Tokenisiertes Gold, Silber, Platin und Palladium kaufen, verkaufen und halten. Ein Token steht für ein Gramm physisches Metall in versicherten Banktresoren.",
+    "description": "Tokenisiertes Gold, Silber, Platin und Palladium kaufen, verkaufen und halten. Ein Token steht für ein Gramm physisches Metall. Verwahrer: BullionStar, Singapur.",
     "keywords": "tokenisiertes Gold, tokenisiertes Silber, tokenisiertes Platin, tokenisiertes Palladium, Edelmetalle, Blockchain, physisches Metall"
   },
   "nav": {
@@ -35,7 +35,7 @@
     "hero": {
       "headline": "Vier Edelmetalle. Ein Konto.",
       "line1": "Kaufen Sie Gold, Silber, Platin und Palladium schon mit kleinen Beträgen.",
-      "line2": "Physisches Metall in versicherten Banktresoren.",
+      "line2": "Physisches Metall. Verwahrer: BullionStar, Singapur.",
       "line3": "Alle Bestände sind in Ihrem Konto sichtbar.",
       "ctaPrimary": "Plattform betreten",
       "ctaSecondary": "Mit einem Spezialisten sprechen"
@@ -43,12 +43,12 @@
     "trustBadges": {
       "fullyAllocated": "1 Token = 1 Gramm",
       "segregated": "Physische Barren",
-      "bankruptcyRemote": "Versicherte Banktresore",
+      "bankruptcyRemote": "Verwahrer: BullionStar",
       "independentlyCustodied": "On-Chain-Tokenbestand"
     },
     "whatIsAuxite": {
       "headline": "Eine moderne Infrastruktur für Edelmetallbesitz",
-      "text": "Auxite bietet Gold, Silber, Platin und Palladium als On-Chain-Token an. Ein Token steht für ein Gramm physisches Metall, das in versicherten Banktresoren gehalten wird."
+      "text": "Auxite bietet Gold, Silber, Platin und Palladium als On-Chain-Token an. Ein Token steht für ein Gramm physisches Metall. Der Verwahrer von Auxite ist BullionStar in Singapur."
     },
     "howItWorks": {
       "headline": "So funktioniert die Plattform",
@@ -57,7 +57,7 @@
       "allocate": "Kaufen",
       "allocateDesc": "Kaufen Sie Metall zu dem Preis, der vor der Zahlung angezeigt wird.",
       "store": "Verwahren",
-      "storeDesc": "Das Metall wird als physische Barren in versicherten Banktresoren gehalten.",
+      "storeDesc": "Der Verwahrer von Auxite ist BullionStar in Singapur.",
       "redeem": "Verkaufen oder liefern lassen",
       "redeemDesc": "Zum angezeigten Preis verkaufen oder physische Lieferung anfordern."
     },
@@ -71,7 +71,7 @@
     },
     "custody": {
       "headline": "Wie das Metall gehalten wird",
-      "bullet1": "Das Metall wird als physische Barren in versicherten Banktresoren gehalten.",
+      "bullet1": "Ein Token steht für ein Gramm physisches Metall.",
       "bullet2": "Auxites Verwahrstelle ist BullionStar in Singapur, Tresorkontonummer 121916. Barren werden im öffentlichen Live Audit Report von BullionStar aufgeführt, sobald sie geliefert sind.",
       "bullet3": "Der Tokenbestand ist on-chain sichtbar.",
       "bullet4": "Unabhängiger Reservebericht für Q1 2027 geplant.",
@@ -115,17 +115,17 @@
     "badge": "1 Token = 1 Gramm physisches Metall",
     "title": "Tokenisierte",
     "titleHighlight": "Metalle",
-    "subtitle": "Jeder Token steht für 1 Gramm physisches Metall in versicherten Banktresoren.",
+    "subtitle": "Ein Token steht für ein Gramm physisches Metall. Verwahrer: BullionStar, Singapur.",
     "gold": "Gold",
     "silver": "Silber",
     "platinum": "Platin",
     "palladium": "Palladium",
-    "goldDesc": "Das am weitesten verbreitete Edelmetall. Jeder Token = 1 Gramm Gold aus einer LBMA-zertifizierten Raffinerie, verwahrt in einem versicherten Banktresor.",
-    "silverDesc": "Einzigartige Kombination aus Geldwert und industrieller Nachfrage. Jeder Token = 1 Gramm Silber in sicheren Tresoren.",
+    "goldDesc": "Das am weitesten verbreitete Edelmetall. Jeder Token = 1 Gramm Gold aus einer LBMA-zertifizierten Raffinerie.",
+    "silverDesc": "Einzigartige Kombination aus Geldwert und industrieller Nachfrage. Jeder Token = 1 Gramm physisches Silber.",
     "platinumDesc": "30x seltener als Gold, geschätzt für industrielle Anwendungen. Jeder Token = 1 Gramm Platin.",
     "palladiumDesc": "Kritische Rolle in Katalysatoren treibt die Nachfrage. Jeder Token = 1 Gramm Palladium.",
     "infoTitle": "Physische Deckung",
-    "infoDesc": "Jeder Token ist 1:1 durch physisches Metall in versicherten Banktresoren gedeckt. Jederzeit on-chain überprüfbar.",
+    "infoDesc": "Jeder Token ist 1:1 durch physisches Metall gedeckt. Verwahrer: BullionStar, Singapur. Das Token-Angebot ist jederzeit on-chain sichtbar.",
     "cta": "Handel starten"
   },
   "metalDetail": {
@@ -144,20 +144,20 @@
     "weight": "Gewicht",
     "storage": "Lagerung",
     "weightValue": "1 Gramm / Token",
-    "storageValue": "Versicherte Banktresore",
+    "storageValue": "BullionStar, Singapur",
     "aboutTitle": "Über {symbol}",
-    "aboutContent": "{symbol} steht für {metal} auf der Blockchain. Jeder Token steht für ein Gramm physisches {metal} in versicherten Banktresoren. In der Auxite-App können Sie kaufen, verkaufen, übertragen und Ihre Bestände einsehen.",
+    "aboutContent": "{symbol} steht für {metal} auf der Blockchain. Jeder Token steht für ein Gramm physisches {metal}. Der Verwahrer von Auxite ist BullionStar in Singapur. In der Auxite-App können Sie kaufen, verkaufen, übertragen und Ihre Bestände einsehen.",
     "featuresTitle": "Hauptmerkmale",
     "feature1Title": "1:1 Physische Deckung",
-    "feature1Desc": "Jeder Token durch echtes Metall in sicheren Tresoren gedeckt",
+    "feature1Desc": "Jeder Token ist durch echtes Metall gedeckt",
     "feature2Title": "On-Chain Verifizierung",
     "feature2Desc": "Das Token-Angebot ist jederzeit on-chain sichtbar",
-    "feature3Title": "Versicherte Banktresore",
-    "feature3Desc": "Das Metall wird in versicherten Banktresoren gehalten.",
+    "feature3Title": "Verwahrer: BullionStar",
+    "feature3Desc": "Der Verwahrer von Auxite ist BullionStar in Singapur.",
     "feature4Title": "Sofortiger Handel",
     "feature4Desc": "Kaufen, verkaufen oder übertragen Sie 24/7 auf Base, BNB Chain und Ethereum",
     "metaTitle": "{metal} ({symbol}): 1 Gramm physisches {metal} pro Token",
-    "metaDescription": "{metal} ab 1 Gramm kaufen. Jeder {symbol}-Token steht für ein Gramm physisches {metal} in versicherten Banktresoren. Jederzeit auf Auxite kaufen und verkaufen."
+    "metaDescription": "{metal} ab 1 Gramm kaufen. Jeder {symbol}-Token steht für ein Gramm physisches {metal}. Verwahrer: BullionStar, Singapur. Jederzeit auf Auxite kaufen und verkaufen."
   },
   "buySell": {
     "badge": "Vollständig On-Chain Ausführung",
@@ -215,9 +215,9 @@
     "step4Detail2": "In Ihrem Konto erfasst",
     "step4Detail3": "Anspruch gegen den Emittenten",
     "step5Title": "Verwahren",
-    "step5Desc": "Das Metall wird als physische Barren in versicherten Banktresoren gehalten.",
+    "step5Desc": "Der Verwahrer von Auxite ist BullionStar in Singapur.",
     "step5Detail1": "Physische Barren",
-    "step5Detail2": "Versicherte Banktresore",
+    "step5Detail2": "Tresorkonto 121916",
     "step5Detail3": "Verwahrstelle: BullionStar",
     "step6Title": "Verkaufen oder liefern lassen",
     "step6Desc": "Sie können halten, übertragen, verkaufen oder ab Mindestmengen die physische Auslieferung beantragen.",
@@ -256,14 +256,14 @@
   },
   "vaults": {
     "badge": "Sichere Verwahrung",
-    "title": "Versicherte",
-    "titleHighlight": "Banktresore",
-    "subtitle": "Das Metall wird in versicherten Banktresoren gehalten.",
+    "title": "Verwahrer:",
+    "titleHighlight": "BullionStar",
+    "subtitle": "Der Verwahrer von Auxite ist BullionStar in Singapur.",
     "securityTitle": "Sicherheitsmerkmale",
-    "security1Title": "24/7 Überwachung",
-    "security1Desc": "Rund-um-die-Uhr-Überwachung",
-    "security2Title": "Versicherter Tresor",
-    "security2Desc": "Durch die Tresorversicherung der Bank gedeckt",
+    "security1Title": "Öffentliche Barrenliste",
+    "security1Desc": "Jeder kann das Tresorkonto 121916 im Live Audit Report von BullionStar nachsehen",
+    "security2Title": "Zwei Prüfungen im Jahr",
+    "security2Desc": "Nach Angaben von BullionStar prüft Bureau Veritas die eingelagerten Barren der Kunden zweimal im Jahr.",
     "security3Title": "Regelmäßiger Abgleich",
     "security3Desc": "Tresoraufzeichnungen werden mit dem On-Chain-Angebot abgeglichen",
     "cta": "Transparenzzentrum ansehen"
@@ -275,7 +275,7 @@
     "subtitle": "Finden Sie Antworten auf häufige Fragen zu Auxite.",
     "generalTitle": "Allgemein",
     "q1": "Was ist Auxite?",
-    "a1": "Auxite ist eine Plattform zum Kaufen, Verkaufen und Halten tokenisierter Edelmetalle. Jeder Token steht für 1 Gramm physisches Metall in versicherten Banktresoren.",
+    "a1": "Auxite ist eine Plattform zum Kaufen, Verkaufen und Halten tokenisierter Edelmetalle. Ein Token steht für ein Gramm physisches Metall. Der Verwahrer von Auxite ist BullionStar in Singapur.",
     "q2": "Wie funktioniert Tokenisierung?",
     "a2": "Beim Kauf werden die Gramm in Ihrem Konto erfasst. Ein Token steht für ein Gramm physisches Metall; Ihr Anspruch richtet sich gegen den Emittenten.",
     "q3": "Ist meine Investition sicher?",
@@ -289,7 +289,7 @@
     "a6": "Ja, Sie können physische Einlösung für größere Bestände anfordern.",
     "securityTitle": "Sicherheit",
     "q7": "Wie sind die Tresore gesichert?",
-    "a7": "Das Metall wird in einem rund um die Uhr überwachten Banktresor gehalten. Der Tresor ist versichert, Inhaber haben daraus aber möglicherweise keinen direkten Anspruch.",
+    "a7": "Der Verwahrer von Auxite ist BullionStar in Singapur. Nach Angaben von BullionStar prüft Bureau Veritas die eingelagerten Barren der Kunden zweimal im Jahr. Inhaber haben aus der Versicherung des Tresors möglicherweise keinen direkten Anspruch.",
     "q8": "Wie kann ich meine Bestände verifizieren?",
     "a8": "Der Emittent gleicht den Tokenbestand mit seinen eigenen Tresorunterlagen ab. Ein unabhängiger Reservebericht liegt noch nicht vor; er ist für Q1 2027 geplant.",
     "q9": "Was passiert, wenn Auxite schließt?",
@@ -414,7 +414,7 @@
     "section3Title": "Regulatorisches Risiko",
     "section3Content": "Vorschriften zu digitalen Vermögenswerten entwickeln sich weiter.",
     "section4Title": "Verwahrungsrisiko",
-    "section4Content": "Auch wenn unsere Metalle in versicherten Banktresoren verwahrt werden, birgt die Verwahrung physischer Vermögenswerte inhärente Risiken."
+    "section4Content": "Die Verwahrung physischer Vermögenswerte birgt auch bei einem professionellen Verwahrer inhärente Risiken."
   },
   "trustCenter": {
     "badge": "Verwahrung & Transparenz",
@@ -435,7 +435,7 @@
     "institutionalFaq": "Institutionelle FAQ",
     "institutionalFaqDesc": "Antworten auf die Fragen, die institutionelle Allokierer vor einer Kapitalzusage stellen.",
     "safeguardsTitle": "Strukturelle Absicherungen",
-    "safeguard1": "Versicherte Banktresore",
+    "safeguard1": "Verwahrer: BullionStar",
     "safeguard2": "1 Token = 1 Gramm",
     "safeguard3": "On-Chain-Tokenbestand",
     "safeguard4": "Keine Weiterverpfändung",
@@ -477,10 +477,10 @@
     "howVerificationWorksDesc": "Die obigen Zahlen geben die Anzahl der auf der Blockchain ausgegebenen Token an (1 Token = 1 Gramm). Sie zeigen nur die Token-Menge und sind kein Reservenachweis.",
     "ctaPrimary": "Mit unserem institutionellen Desk sprechen",
     "viewAuxrReserves": "AUXR-Reserven (separat ausgewiesen)",
-    "storageTitle": "Banktresore",
-    "storageDesc": "Nach Angaben von Auxite wird das physische Metall in Banktresoren gelagert.",
-    "bankConfirmationTitle": "Bankbestätigung ausstehend",
-    "bankConfirmationDesc": "Tresorbestände und Deckungsquoten werden hier veröffentlicht, sobald die Bank sie schriftlich bestätigt hat.",
+    "storageTitle": "Verwahrer: BullionStar",
+    "storageDesc": "Auxites Verwahrstelle ist BullionStar in Singapur, Tresorkontonummer 121916. Barren werden im öffentlichen Live Audit Report von BullionStar aufgeführt, sobald sie geliefert sind.",
+    "bankConfirmationTitle": "Tresorbestände ausstehend",
+    "bankConfirmationDesc": "Tresorbestände und Deckungsquoten werden hier veröffentlicht, sobald Barren im Live Audit Report von BullionStar aufgeführt sind.",
     "viewSupply": "Token-Menge ansehen (JSON)"
   },
   "riskFramework": {
@@ -529,7 +529,7 @@
     "q3": "Was passiert, wenn Auxite ausfällt?",
     "a3": "Es gibt keinen Trust und keine andere insolvenzgeschützte Struktur. Fällt der Emittent aus, haben Inhaber möglicherweise keinen direkten Anspruch auf das Metall.",
     "q4": "Wo wird das Metall gelagert?",
-    "a4": "Das Metall wird in versicherten Banktresoren gehalten.",
+    "a4": "Der Verwahrer von Auxite ist BullionStar in Singapur. Nach Angaben von BullionStar prüft Bureau Veritas die eingelagerten Barren der Kunden zweimal im Jahr.",
     "q5": "Wie wird die Preisbildung vorgenommen?",
     "a5": "Über institutionelle OTC-Liquiditätsanbieter und weltweit anerkannte Bullion-Marktteilnehmer.",
     "q6": "Ist die Verwahrung unabhängig?",
@@ -685,7 +685,7 @@
     "rateEcb": "Referenzkurs der Europäischen Zentralbank vom {date}.",
     "rateCbr": "Offizieller Kurs der Bank von Russland vom {date}.",
     "ctaTitle": "Physisches Metall ab 1 Gramm besitzen",
-    "ctaBody": "Jeder Token steht für 1 Gramm physisches Metall in versicherten Banktresoren.",
+    "ctaBody": "Ein Token steht für ein Gramm physisches Metall. Verwahrer: BullionStar, Singapur.",
     "ctaButton": "Bei Auxite starten",
     "otherCurrencies": "In anderen Währungen",
     "otherMetals": "Andere Metalle {currencyIn}",

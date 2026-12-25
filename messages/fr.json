@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Auxite | La forme numérique de la tradition",
-    "description": "Achetez, vendez et détenez de l'or, de l'argent, du platine et du palladium tokenisés. Un token représente un gramme de métal physique détenu dans des coffres bancaires assurés.",
+    "description": "Achetez, vendez et détenez de l'or, de l'argent, du platine et du palladium tokenisés. Un token représente un gramme de métal physique. Dépositaire : BullionStar, Singapour.",
     "keywords": "or tokenisé, argent tokenisé, platine tokenisé, palladium tokenisé, métaux précieux, blockchain, métal physique"
   },
   "nav": {
@@ -35,7 +35,7 @@
     "hero": {
       "headline": "Quatre métaux précieux. Un seul compte.",
       "line1": "Achetez de l'or, de l'argent, du platine et du palladium dès de petits montants.",
-      "line2": "Métal physique, conservé dans des coffres bancaires assurés.",
+      "line2": "Métal physique. Dépositaire : BullionStar, Singapour.",
       "line3": "Tous vos avoirs sont visibles dans votre compte.",
       "ctaPrimary": "Accéder à la plateforme",
       "ctaSecondary": "Parler à un spécialiste"
@@ -43,12 +43,12 @@
     "trustBadges": {
       "fullyAllocated": "1 token = 1 gramme",
       "segregated": "Lingots physiques",
-      "bankruptcyRemote": "Coffres bancaires assurés",
+      "bankruptcyRemote": "Dépositaire : BullionStar",
       "independentlyCustodied": "Offre de tokens on-chain"
     },
     "whatIsAuxite": {
       "headline": "Une infrastructure moderne pour la propriété de métaux précieux",
-      "text": "Auxite propose l'or, l'argent, le platine et le palladium sous forme de tokens on-chain. Un token représente un gramme de métal physique, détenu dans des coffres bancaires assurés."
+      "text": "Auxite propose l'or, l'argent, le platine et le palladium sous forme de tokens on-chain. Un token représente un gramme de métal physique. Le dépositaire d'Auxite est BullionStar, à Singapour."
     },
     "howItWorks": {
       "headline": "Comment fonctionne la plateforme",
@@ -57,7 +57,7 @@
       "allocate": "Acheter",
       "allocateDesc": "Achetez du métal au prix affiché avant le paiement.",
       "store": "Conserver",
-      "storeDesc": "Le métal est détenu sous forme de lingots physiques dans des coffres bancaires assurés.",
+      "storeDesc": "Le dépositaire d'Auxite est BullionStar, à Singapour.",
       "redeem": "Vendre ou se faire livrer",
       "redeemDesc": "Vendez au prix affiché ou demandez une livraison physique."
     },
@@ -71,7 +71,7 @@
     },
     "custody": {
       "headline": "Comment le métal est détenu",
-      "bullet1": "Le métal est détenu sous forme de lingots physiques dans des coffres bancaires assurés.",
+      "bullet1": "Un token représente un gramme de métal physique.",
       "bullet2": "Le dépositaire d'Auxite est BullionStar, à Singapour, compte de coffre numéro 121916. Les lingots figurent dans le Live Audit Report public de BullionStar au fur et à mesure de leur livraison.",
       "bullet3": "L'offre de tokens est visible on-chain.",
       "bullet4": "Rapport de réserve indépendant prévu pour le T1 2027.",
@@ -115,17 +115,17 @@
     "badge": "1 Token = 1 Gramme de métal physique",
     "title": "Métaux",
     "titleHighlight": "Tokenisés",
-    "subtitle": "Chaque token représente 1 gramme de métal physique détenu dans des coffres bancaires assurés.",
+    "subtitle": "Un token représente un gramme de métal physique. Dépositaire : BullionStar, Singapour.",
     "gold": "Or",
     "silver": "Argent",
     "platinum": "Platine",
     "palladium": "Palladium",
-    "goldDesc": "Le métal précieux le plus détenu. Chaque token = 1 gramme d'or issu d'une raffinerie agréée LBMA, conservé dans un coffre bancaire assuré.",
-    "silverDesc": "Combinaison unique de valeur monétaire et de demande industrielle. Chaque token = 1 gramme d'argent dans des coffres sécurisés.",
+    "goldDesc": "Le métal précieux le plus détenu. Chaque token = 1 gramme d'or issu d'une raffinerie agréée LBMA.",
+    "silverDesc": "Combinaison unique de valeur monétaire et de demande industrielle. Chaque token = 1 gramme d'argent physique.",
     "platinumDesc": "30 fois plus rare que l'or, prisé pour les applications industrielles. Chaque token = 1 gramme de platine.",
     "palladiumDesc": "Rôle critique dans les convertisseurs catalytiques. Chaque token = 1 gramme de palladium.",
     "infoTitle": "Adossement physique",
-    "infoDesc": "Chaque token est adossé 1:1 à du métal physique conservé dans des coffres bancaires assurés. Vérifiable à tout moment on-chain.",
+    "infoDesc": "Chaque token est adossé 1:1 à du métal physique. Dépositaire : BullionStar, Singapour. L'offre de tokens est visible on-chain à tout moment.",
     "cta": "Commencer le trading"
   },
   "metalDetail": {
@@ -144,20 +144,20 @@
     "weight": "Poids",
     "storage": "Stockage",
     "weightValue": "1 Gramme / Token",
-    "storageValue": "Coffres bancaires assurés",
+    "storageValue": "BullionStar, Singapour",
     "aboutTitle": "À propos de {symbol}",
-    "aboutContent": "{symbol} représente {metal} sur la blockchain. Chaque token représente un gramme de {metal} physique détenu dans des coffres bancaires assurés. Dans l'application Auxite, vous pouvez acheter, vendre, transférer et consulter vos avoirs.",
+    "aboutContent": "{symbol} représente {metal} sur la blockchain. Chaque token représente un gramme de {metal} physique. Le dépositaire d'Auxite est BullionStar, à Singapour. Dans l'application Auxite, vous pouvez acheter, vendre, transférer et consulter vos avoirs.",
     "featuresTitle": "Caractéristiques clés",
     "feature1Title": "Adossement physique 1:1",
-    "feature1Desc": "Chaque token adossé par du métal réel dans des coffres sécurisés",
+    "feature1Desc": "Chaque token est adossé à du métal réel",
     "feature2Title": "Vérification On-Chain",
     "feature2Desc": "L'offre de jetons est visible on-chain à tout moment",
-    "feature3Title": "Coffres bancaires assurés",
-    "feature3Desc": "Le métal est détenu dans des coffres bancaires assurés.",
+    "feature3Title": "Dépositaire : BullionStar",
+    "feature3Desc": "Le dépositaire d'Auxite est BullionStar, à Singapour.",
     "feature4Title": "Trading Instantané",
     "feature4Desc": "Achetez, vendez ou transférez 24/7 sur Base, BNB Chain et Ethereum",
     "metaTitle": "{metal} ({symbol}) : 1 gramme de métal physique par token",
-    "metaDescription": "Achetez du métal ({metal}) dès 1 gramme. Chaque token {symbol} représente un gramme de métal physique détenu dans des coffres bancaires assurés. Achetez et vendez à tout moment sur Auxite."
+    "metaDescription": "Achetez du métal ({metal}) dès 1 gramme. Chaque token {symbol} représente un gramme de métal physique. Dépositaire : BullionStar, Singapour. Achetez et vendez à tout moment sur Auxite."
   },
   "buySell": {
     "badge": "Exécution entièrement On-Chain",
@@ -215,9 +215,9 @@
     "step4Detail2": "Enregistré sur votre compte",
     "step4Detail3": "Créance sur l'émetteur",
     "step5Title": "Conserver",
-    "step5Desc": "Le métal est détenu sous forme de lingots physiques dans des coffres bancaires assurés.",
+    "step5Desc": "Le dépositaire d'Auxite est BullionStar, à Singapour.",
     "step5Detail1": "Lingots physiques",
-    "step5Detail2": "Coffres bancaires assurés",
+    "step5Detail2": "Compte de coffre 121916",
     "step5Detail3": "Dépositaire : BullionStar",
     "step6Title": "Vendre ou se faire livrer",
     "step6Desc": "Vous pouvez conserver, transférer, vendre ou demander un rachat physique, sous réserve de montants minimaux.",
@@ -256,14 +256,14 @@
   },
   "vaults": {
     "badge": "Garde sécurisée",
-    "title": "Coffres",
-    "titleHighlight": "bancaires assurés",
-    "subtitle": "Le métal est détenu dans des coffres bancaires assurés.",
+    "title": "Dépositaire :",
+    "titleHighlight": "BullionStar",
+    "subtitle": "Le dépositaire d'Auxite est BullionStar, à Singapour.",
     "securityTitle": "Caractéristiques de sécurité",
-    "security1Title": "Surveillance 24/7",
-    "security1Desc": "Surveillance permanente",
-    "security2Title": "Coffre assuré",
-    "security2Desc": "Couvert par l'assurance du coffre de la banque",
+    "security1Title": "Liste publique des lingots",
+    "security1Desc": "Chacun peut consulter le compte de coffre 121916 dans le Live Audit Report de BullionStar",
+    "security2Title": "Deux audits par an",
+    "security2Desc": "BullionStar indique que Bureau Veritas audite deux fois par an les lingots conservés pour ses clients.",
     "security3Title": "Rapprochement régulier",
     "security3Desc": "Registres du coffre rapprochés de l'offre on-chain",
     "cta": "Voir le Centre de transparence"
@@ -275,7 +275,7 @@
     "subtitle": "Trouvez des réponses aux questions courantes sur Auxite.",
     "generalTitle": "Général",
     "q1": "Qu'est-ce qu'Auxite ?",
-    "a1": "Auxite est une plateforme d'achat, de vente et de détention de métaux précieux tokenisés. Chaque token représente 1 gramme de métal physique détenu dans des coffres bancaires assurés.",
+    "a1": "Auxite est une plateforme d'achat, de vente et de détention de métaux précieux tokenisés. Un token représente un gramme de métal physique. Le dépositaire d'Auxite est BullionStar, à Singapour.",
     "q2": "Comment fonctionne la tokenisation ?",
     "a2": "Lors de l'achat, les grammes sont enregistrés sur votre compte. Un token représente un gramme de métal physique et votre droit s'exerce contre l'émetteur.",
     "q3": "Mon investissement est-il sécurisé ?",
@@ -289,7 +289,7 @@
     "a6": "Oui, vous pouvez demander un rachat physique pour des avoirs plus importants.",
     "securityTitle": "Sécurité",
     "q7": "Comment les coffres sont-ils sécurisés ?",
-    "a7": "Le métal est détenu dans un coffre bancaire sous surveillance 24h/24. Le coffre est assuré, mais les détenteurs peuvent n'avoir aucun droit direct au titre de cette assurance.",
+    "a7": "Le dépositaire d'Auxite est BullionStar, à Singapour. BullionStar indique que Bureau Veritas audite deux fois par an les lingots conservés pour ses clients. Les détenteurs peuvent n'avoir aucun droit direct au titre de l'assurance du coffre.",
     "q8": "Comment puis-je vérifier mes avoirs ?",
     "a8": "L'émetteur rapproche l'offre de tokens de ses propres registres de coffre. Aucun rapport de réserve indépendant n'a encore été publié ; il est prévu pour le T1 2027.",
     "q9": "Que se passe-t-il si Auxite ferme ?",
@@ -414,7 +414,7 @@
     "section3Title": "Risque réglementaire",
     "section3Content": "Les réglementations sur les actifs numériques évoluent.",
     "section4Title": "Risque de garde",
-    "section4Content": "Bien que nos métaux soient conservés dans des coffres bancaires assurés, la garde d'actifs physiques comporte des risques inhérents."
+    "section4Content": "La garde d'actifs physiques comporte des risques inhérents, même chez un dépositaire professionnel."
   },
   "trustCenter": {
     "badge": "Garde & Transparence",
@@ -435,7 +435,7 @@
     "institutionalFaq": "FAQ institutionnelle",
     "institutionalFaqDesc": "Réponses aux questions que les allocataires institutionnels posent avant d'engager des capitaux.",
     "safeguardsTitle": "Garanties structurelles",
-    "safeguard1": "Coffres bancaires assurés",
+    "safeguard1": "Dépositaire : BullionStar",
     "safeguard2": "1 token = 1 gramme",
     "safeguard3": "Offre de tokens on-chain",
     "safeguard4": "Aucun réhypothécage",
@@ -477,10 +477,10 @@
     "howVerificationWorksDesc": "Les chiffres ci-dessus correspondent au nombre de jetons émis sur la blockchain (1 jeton = 1 gramme). Ils indiquent uniquement l'offre de jetons et ne constituent pas une preuve de réserves.",
     "ctaPrimary": "Contacter notre desk institutionnel",
     "viewAuxrReserves": "Réserves AUXR (déclarées séparément)",
-    "storageTitle": "Coffres bancaires",
-    "storageDesc": "Auxite déclare que le métal physique est conservé dans des coffres bancaires.",
-    "bankConfirmationTitle": "Confirmation de la banque en attente",
-    "bankConfirmationDesc": "Les quantités en coffre et les ratios de couverture seront publiés ici dès que la banque les aura confirmés par écrit.",
+    "storageTitle": "Dépositaire : BullionStar",
+    "storageDesc": "Le dépositaire d'Auxite est BullionStar, à Singapour, compte de coffre numéro 121916. Les lingots figurent dans le Live Audit Report public de BullionStar au fur et à mesure de leur livraison.",
+    "bankConfirmationTitle": "Chiffres du coffre en attente",
+    "bankConfirmationDesc": "Les quantités en coffre et les ratios de couverture seront publiés ici dès que des lingots figureront dans le Live Audit Report de BullionStar.",
     "viewSupply": "Voir l'offre de jetons (JSON)"
   },
   "riskFramework": {
@@ -529,7 +529,7 @@
     "q3": "Que se passe-t-il si Auxite fait défaut ?",
     "a3": "Il n'existe ni trust ni autre structure protégée contre la faillite. En cas de défaillance de l'émetteur, les détenteurs pourraient n'avoir aucun droit direct sur le métal.",
     "q4": "Où le métal est-il stocké ?",
-    "a4": "Le métal est détenu dans des coffres bancaires assurés.",
+    "a4": "Le dépositaire d'Auxite est BullionStar, à Singapour. BullionStar indique que Bureau Veritas audite deux fois par an les lingots conservés pour ses clients.",
     "q5": "Comment les prix sont-ils établis ?",
     "a5": "Par l'intermédiaire de fournisseurs de liquidité institutionnels OTC et de participants reconnus des marchés mondiaux de lingots.",
     "q6": "La garde est-elle indépendante ?",
@@ -685,7 +685,7 @@
     "rateEcb": "Taux de référence de la Banque centrale européenne du {date}.",
     "rateCbr": "Taux officiel de la Banque de Russie du {date}.",
     "ctaTitle": "Détenez du métal physique dès 1 gramme",
-    "ctaBody": "Chaque token représente 1 gramme de métal physique détenu dans des coffres bancaires assurés.",
+    "ctaBody": "Un token représente un gramme de métal physique. Dépositaire : BullionStar, Singapour.",
     "ctaButton": "Commencer sur Auxite",
     "otherCurrencies": "Dans d'autres devises",
     "otherMetals": "Autres métaux {currencyIn}",

@@ -6,7 +6,7 @@ import MarketingPixels from '@/components/MarketingPixels';
 
 export const metadata: Metadata = {
   title: "Auxite – On-Chain Tokenized Precious Metals",
-  description: "Buy, sell and hold tokenized gold, silver, platinum and palladium. One token represents one gram of physical metal held in insured bank vaults.",
+  description: "Buy, sell and hold tokenized gold, silver, platinum and palladium. One token represents one gram of physical metal. Custodian: BullionStar, Singapore.",
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },
@@ -61,7 +61,7 @@ const jsonLd = {
       '@type': 'FinancialProduct',
       '@id': 'https://auxite.io/#auxg',
       name: 'Auxite Gold (AUXG)',
-      description: 'Tokenized gold sourced from LBMA-approved refineries. Each AUXG token represents 1 gram of physical gold held in insured bank vaults.',
+      description: 'Tokenized gold sourced from LBMA-approved refineries. Each AUXG token represents 1 gram of physical gold. Custodian: BullionStar, Singapore.',
       provider: { '@id': 'https://auxite.io/#organization' },
       url: 'https://auxite.io/en/metals/auxg',
       category: 'Tokenized Precious Metals',
@@ -71,7 +71,7 @@ const jsonLd = {
       '@type': 'FinancialProduct',
       '@id': 'https://auxite.io/#auxs',
       name: 'Auxite Silver (AUXS)',
-      description: 'Tokenized silver. Each AUXS token represents 1 gram of physical silver held in insured bank vaults.',
+      description: 'Tokenized silver. Each AUXS token represents 1 gram of physical silver. Custodian: BullionStar, Singapore.',
       provider: { '@id': 'https://auxite.io/#organization' },
       url: 'https://auxite.io/en/metals/auxs',
       category: 'Tokenized Precious Metals',
@@ -80,7 +80,7 @@ const jsonLd = {
       '@type': 'FinancialProduct',
       '@id': 'https://auxite.io/#auxpt',
       name: 'Auxite Platinum (AUXPT)',
-      description: 'Tokenized platinum. Each AUXPT token represents 1 gram of physical platinum held in insured bank vaults.',
+      description: 'Tokenized platinum. Each AUXPT token represents 1 gram of physical platinum. Custodian: BullionStar, Singapore.',
       provider: { '@id': 'https://auxite.io/#organization' },
       url: 'https://auxite.io/en/metals/auxpt',
       category: 'Tokenized Precious Metals',
@@ -89,7 +89,7 @@ const jsonLd = {
       '@type': 'FinancialProduct',
       '@id': 'https://auxite.io/#auxpd',
       name: 'Auxite Palladium (AUXPD)',
-      description: 'Tokenized palladium. Each AUXPD token represents 1 gram of physical palladium held in insured bank vaults.',
+      description: 'Tokenized palladium. Each AUXPD token represents 1 gram of physical palladium. Custodian: BullionStar, Singapore.',
       provider: { '@id': 'https://auxite.io/#organization' },
       url: 'https://auxite.io/en/metals/auxpd',
       category: 'Tokenized Precious Metals',
