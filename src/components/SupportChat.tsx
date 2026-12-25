@@ -6,7 +6,7 @@ import { useLocale } from "next-intl";
 // The support API lives in the wallet app; the key stays there. CORS on that
 // route allows https://auxite.io to call it.
 const API_URL = "https://vault.auxite.io/api/support-chat";
-const TELEGRAM_URL = "https://t.me/AuxiteSupportbot";
+const TELEGRAM_URL = "https://t.me/auxite_support_bot";
 
 type Msg = { role: "user" | "assistant"; content: string };
 
@@ -199,7 +199,7 @@ export default function SupportChat() {
 
           <div className="border-t border-[#1c2533] px-4 py-2">
             <a href={TELEGRAM_URL} target="_blank" rel="noopener noreferrer" className="text-xs font-medium text-[#C6A15B] hover:opacity-80">
-              {t.human}: Telegram @AuxiteSupportbot
+              {t.human}: Telegram @auxite_support_bot
             </a>
           </div>
 
