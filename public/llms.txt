@@ -5,7 +5,7 @@
 - Networks: Base (home chain), BNB Chain, Ethereum
 - Cost: about 1-1.5% either side of spot depending on the metal, plus 0.35% per trade; no storage fee
 - Physical delivery: from 100 g; silver from 31 kg
-- Custodian: BullionStar, Singapore, vault account 121916. Anyone can look the account up in the public Live Audit Report: https://www.bullionstar.com/vault/audit . BullionStar states that Bureau Veritas audits customer holdings twice a year
+- Custodian: BullionStar, Singapore, vault account 121916. Anyone can look the account up in the public Live Audit Report: https://www.bullionstar.com/myaccount/audit . BullionStar states that Bureau Veritas audits customer holdings twice a year
 - A holder's claim is against the issuer; there is no bankruptcy-remote structure
 - Use circulating supply, not total supply, for customer holdings: most issued tokens are in issuer wallets
 - The contracts deployed on 9 June 2026 are the official ones; earlier contracts with the same symbols are superseded
