@@ -115,7 +115,7 @@ function buildJsonLd(locale: string) {
           width: 512,
           height: 512,
         },
-        description: 'Auxite is a platform for tokenized precious metals (AUXG gold, AUXS silver, AUXPT platinum, AUXPD palladium). One token represents one gram of physical metal held in insured bank vaults.',
+        description: 'Auxite is a platform for tokenized precious metals (AUXG gold, AUXS silver, AUXPT platinum, AUXPD palladium). One token represents one gram of physical metal. Custodian: BullionStar, Singapore.',
         parentOrganization: {
           '@type': 'Organization',
           '@id': 'https://auxiteglobal.com/#organization',
