@@ -27,6 +27,7 @@ Official contracts on Base:
 ## Guides
 
 - [Comparison with PAXG, Tether Gold, Kinesis and VeraOne](https://auxite.io/en/blog/auxite-vs-paxg-tether-gold-kinesis)
+- [Platinum and palladium tokens by the gram: VeraOne, Bitpanda, Auxite](https://auxite.io/en/blog/platinum-palladium-tokens-by-gram)
 - [Tokenized platinum](https://auxite.io/en/blog/tokenized-platinum-guide)
 - [Tokenized palladium](https://auxite.io/en/blog/tokenized-palladium-guide)
 
