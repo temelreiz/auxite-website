@@ -22,9 +22,9 @@ export default async function WhitepaperPage({ params }: { params: Promise<{ loc
 
   return (
     <>
-      <Head title={`${t('title')} ${t('titleHighlight')}`} lead={t('subtitle')} meta={`8 ${t('pages')}, PDF, 134 KB`}>
+      <Head title={`${t('title')} ${t('titleHighlight')}`} lead={t('subtitle')} meta={`8 ${t('pages')}, PDF, 139 KB`}>
         <div className={s.actions}>
-          <a className={s.button} href="/documents/Auxite_Whitepaper_V3.2.pdf" target="_blank">{t('download')}</a>
+          <a className={s.button} href="/documents/Auxite_Whitepaper_V3.3.pdf" target="_blank">{t('download')}</a>
           <Link className={s.link} href="/contact">{th('hero.ctaSecondary')}</Link>
         </div>
       </Head>
