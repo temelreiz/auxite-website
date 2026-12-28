@@ -2,10 +2,11 @@
 
 > Auxite is a platform for buying, selling and holding gold, silver, platinum and palladium by the gram. Each metal has its own token (AUXG, AUXS, AUXPT, AUXPD) and one token represents one gram. The issuer is Aurum Ledger Limited, Hong Kong. Available on the web, iOS and Android.
 
-- Networks: Base (home chain), BNB Chain, Ethereum
+- Networks: Ethereum, BNB Chain and Base. Tokens on Ethereum and BNB Chain are bridged from Base and backed by the tokens locked there, so they do not add to the supply
 - Cost: about 1-1.5% either side of spot depending on the metal, plus 0.35% per trade; no storage fee
 - Physical delivery: from 100 g; silver from 31 kg
-- Custodian: BullionStar, Singapore, vault account 121916. Bars are listed under this account in BullionStar's Live Audit Report as they are delivered: https://www.bullionstar.com/myaccount/audit . Viewing the report requires signing in with a BullionStar account. BullionStar states that Bureau Veritas audits customer holdings twice a year
+- Custody: the issuer has chosen BullionStar and Silver Bullion vaults in Singapore. They are two separate companies and are not affiliated with the issuer. The BullionStar vault account, number 121916, is in the name of Auxite Kıymetli Madenler Ticaret A.Ş., a company affiliated with the issuer. Bars are recorded at each vault as they are delivered
+- BullionStar's Live Audit Report lists the bars in an account and requires signing in with a BullionStar account: https://www.bullionstar.com/myaccount/audit . BullionStar states that Bureau Veritas audits customer holdings twice a year
 - A holder's claim is against the issuer; there is no bankruptcy-remote structure
 - Use circulating supply, not total supply, for customer holdings: most issued tokens are in issuer wallets
 - The contracts deployed on 9 June 2026 are the official ones; earlier contracts with the same symbols are superseded
@@ -15,6 +16,12 @@ Official contracts on Base:
 - AUXS (silver): 0xB0aC63aeD12b5A0Ee710618D99444bf126068c1a
 - AUXPT (platinum): 0x39F314fb20668997A2ADDaB1eA9236e0072D5E2D
 - AUXPD (palladium): 0x6e4837fCf158D15ABFdf90b3954D041D452BE832
+
+Official contracts on Ethereum and BNB Chain (the same address on both):
+- AUXG (gold): 0xaDf8834bE3D1542E0fAe4e0687b58AafAd7a3070
+- AUXS (silver): 0xcC94E23a2796F2E60075BE419724175F817eFFeB
+- AUXPT (platinum): 0xc128a93B34F97417CADa40b4C81BF6AEF0A8c3E2
+- AUXPD (palladium): 0x29c4A10C60246b6D95Afb4EC8A1079FeADC5001C
 
 ## Key pages
 
