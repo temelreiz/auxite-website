@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import RadioWidget from "@/components/RadioWidget";
 import CookieConsent from '@/components/CookieConsent';
 import MarketingPixels from '@/components/MarketingPixels';
 
@@ -193,7 +192,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <CookieConsent />
         {/* Meta + X pixels — mounted here so they only load after consent. */}
         <MarketingPixels />
-        <RadioWidget />
       </body>
     </html>
   );

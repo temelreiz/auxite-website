@@ -3,8 +3,8 @@
 //
 //   auxite.io/app  →  device-aware:
 //     • Android → Google Play (install)
-//     • iOS     → App Store when IOS_LIVE, else the web radio (app not live yet)
-//     • desktop / other → web radio
+//     • iOS     → App Store when IOS_LIVE, else the website (app not live yet)
+//     • desktop / other → the website
 //
 // The link itself is PERMANENT: post it once in the IG bio / story / ads. When
 // the iOS App Store listing goes live, flip IOS_LIVE to true here — nothing

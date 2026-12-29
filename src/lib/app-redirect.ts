@@ -7,7 +7,7 @@ import { NextRequest, NextResponse } from 'next/server';
 
 const PLAY_STORE = 'https://play.google.com/store/apps/details?id=io.auxite.vault';
 const APP_STORE = 'https://apps.apple.com/app/id6779338404';
-const WEB = 'https://auxite.io/?radio=1';
+const WEB = 'https://auxite.io/';
 
 // Flip to true once the iOS app is live on the App Store (then iOS → App Store).
 const IOS_LIVE = true;
@@ -36,7 +36,7 @@ export function appRedirect(req: NextRequest, preset: Record<string, string> = {
     return NextResponse.redirect(APP_STORE, 302);
   }
 
-  // iOS (app not live) + desktop/other → web radio, keeping UTM (+ radio=1).
+  // iOS (app not live) + desktop/other → web, keeping UTM.
   const web = new URL(WEB);
   utm.forEach((v, k) => web.searchParams.set(k, v));
   return NextResponse.redirect(web.toString(), 302);
