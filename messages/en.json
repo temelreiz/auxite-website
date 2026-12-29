@@ -74,7 +74,7 @@
       "bullet1": "One token represents one gram of physical metal.",
       "bullet2": "Auxite's custodian is BullionStar in Singapore, vault account number 121916. Bars are listed in BullionStar's Live Audit Report as they are delivered. Viewing the report requires signing in with a BullionStar account.",
       "bullet3": "Token supply is visible on-chain.",
-      "bullet4": "Independent reserve report planned for Q1 2027.",
+      "bullet4": "BullionStar and Silver Bullion vaults are checked by outside auditors.",
       "cta": "Learn About Our Custody Framework"
     },
     "execution": {
@@ -303,7 +303,7 @@
     "q2": "How does tokenization work?",
     "a2": "When you buy, the grams are recorded in your account. One token represents one gram of physical metal, and your claim is against the issuer.",
     "q3": "Is my investment safe?",
-    "a3": "Metal prices go up and down, so you can lose money. A holder's claim is against the issuer. Token supply is visible on-chain; the Reserve Verification page shows what has and has not been verified.",
+    "a3": "Metal prices go up and down, so you can lose money. A holder's claim is against the issuer. Token supply is visible on-chain; the Reserve Verification page explains where the metal is stored and who checks it.",
     "tradingTitle": "Trading",
     "q4": "How do I buy tokens?",
     "a4": "Create an account, complete verification, fund your wallet, and purchase tokens directly on our platform.",
@@ -315,7 +315,7 @@
     "q7": "How are the vaults secured?",
     "a7": "Auxite's custodian is BullionStar in Singapore. BullionStar states that Bureau Veritas audits its customers' stored bars twice a year. Holders may have no direct claim under the vault's insurance.",
     "q8": "How can I verify my holdings?",
-    "a8": "The issuer reconciles token supply with its own vault records. No independent reserve report has been issued yet; one is planned for Q1 2027.",
+    "a8": "The issuer reconciles token supply with its own vault records. The metal is to be stored with BullionStar and Silver Bullion in Singapore, whose vaults are checked by outside auditors. Auxite bars are covered by those audits once they have been delivered.",
     "q9": "What happens if Auxite shuts down?",
     "a9": "There is no trust or other bankruptcy-remote structure. If the issuer fails, holders may have no direct claim on the metal.",
     "contactTitle": "Still have questions?",
@@ -336,7 +336,7 @@
       "limits": "Soft launch limits?",
       "limitsAnswer": "$10,000/day buy/sell.",
       "verify": "How to verify reserves?",
-      "verifyAnswer": "The issuer reconciles token supply with its own vault records. No independent reserve report has been issued yet; one is planned for Q1 2027."
+      "verifyAnswer": "The issuer reconciles token supply with its own vault records. The metal is to be stored with BullionStar and Silver Bullion in Singapore, whose vaults are checked by outside auditors. Auxite bars are covered by those audits once they have been delivered."
     }
   },
   "contact": {
@@ -559,9 +559,9 @@
     "backToTrustCenter": "Back to Trust Center",
     "title": "Reserve",
     "titleHighlight": "Verification",
-    "subtitle": "Where the metal is stored, and what has and has not been verified.",
-    "thirdPartyTitle": "Independent Verification",
-    "thirdPartyDesc": "No independent reserve audit or attestation has been issued to date. Independent third-party verification is planned.",
+    "subtitle": "Where the metal is stored, and who checks it.",
+    "thirdPartyTitle": "Independent Audits",
+    "thirdPartyDesc": "Both vault companies have the metal they store checked by outside auditors. At BullionStar, Bureau Veritas checks customer metal in the Singapore vault twice a year. At Silver Bullion, vault audits take place every quarter. These audits cover metal held in the vaults on the audit date. Auxite bars are included once they have been delivered.",
     "gold": "Gold",
     "silver": "Silver",
     "platinum": "Platinum",
@@ -571,10 +571,12 @@
     "howVerificationWorksDesc": "The figures above are the number of tokens issued on the blockchain (1 token = 1 gram). They show token supply only and are not proof of reserves.",
     "ctaPrimary": "Speak With Our Institutional Desk",
     "viewAuxrReserves": "AUXR reserves (reported separately)",
-    "storageTitle": "Custodian: BullionStar",
-    "storageDesc": "Auxite's custodian is BullionStar in Singapore, vault account number 121916. Bars are listed in BullionStar's Live Audit Report as they are delivered. Viewing the report requires signing in with a BullionStar account.",
-    "bankConfirmationTitle": "Vault Figures Pending",
-    "bankConfirmationDesc": "Vault quantities and coverage ratios will be published here once bars are listed in BullionStar's Live Audit Report.",
+    "storageTitle": "Vaults: BullionStar and Silver Bullion",
+    "storageDesc": "Auxite has chosen two vault companies in Singapore: BullionStar and Silver Bullion. They are separate companies and are not affiliated with Auxite. Bars are recorded at each vault as they are delivered.",
+    "bankConfirmationTitle": "Vault Figures",
+    "bankConfirmationDesc": "We will publish quantities here once our bars are listed at the vaults.",
+    "viewBullionStarAudits": "BullionStar audit reports",
+    "viewSilverBullionAudits": "Silver Bullion audit reports",
     "viewSupply": "View token supply (JSON)"
   },
   "riskFramework": {
@@ -587,7 +589,7 @@
     "counterpartyRiskTitle": "Counterparty Risk",
     "counterpartyRiskDesc": "Holders rely on the issuer to redeem.",
     "operationalRiskTitle": "Operational Risk",
-    "operationalRiskDesc": "The issuer reconciles token supply with its own vault records. No independent reserve report has been issued yet; one is planned for Q1 2027.",
+    "operationalRiskDesc": "The issuer reconciles token supply with its own vault records. The metal is to be stored with BullionStar and Silver Bullion in Singapore, whose vaults are checked by outside auditors. Auxite bars are covered by those audits once they have been delivered.",
     "liquidityRiskTitle": "Liquidity Risk",
     "liquidityRiskDesc": "Decentralised exchange pools are small and funded mainly by the issuer.",
     "executionTitle": "Execution Venues",
@@ -629,7 +631,7 @@
     "q6": "Is custody independent?",
     "a6": "Auxite's custodian is BullionStar in Singapore, vault account number 121916. Bars are listed in BullionStar's Live Audit Report as they are delivered. Viewing the report requires signing in with a BullionStar account.",
     "q7": "How are reserves verified?",
-    "a7": "The issuer reconciles token supply with its own vault records. No independent reserve report has been issued yet; one is planned for Q1 2027.",
+    "a7": "The issuer reconciles token supply with its own vault records. The metal is to be stored with BullionStar and Silver Bullion in Singapore, whose vaults are checked by outside auditors. Auxite bars are covered by those audits once they have been delivered.",
     "q8": "What is the minimum allocation?",
     "a8": "Contact our institutional desk for minimum allocation requirements and onboarding details.",
     "ctaPrimary": "Speak With Our Institutional Desk"

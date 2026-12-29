@@ -74,7 +74,7 @@
       "bullet1": "Bir token, bir gram fiziksel metali temsil eder.",
       "bullet2": "Auxite'ın saklama kuruluşu Singapur'daki BullionStar'dır, kasa hesap numarası 121916'dır. Külçeler teslim edildikçe BullionStar'ın Live Audit Report sayfasında listelenir. Raporu görmek için BullionStar hesabıyla giriş yapmak gerekir.",
       "bullet3": "Token arzı zincirde görülebilir.",
-      "bullet4": "Bağımsız rezerv raporu 2027'nin ilk çeyreği için planlanıyor.",
+      "bullet4": "BullionStar ve Silver Bullion kasaları dış denetçiler tarafından kontrol edilir.",
       "cta": "Saklama Çerçevemizi İnceleyin"
     },
     "execution": {
@@ -303,7 +303,7 @@
     "q2": "Tokenizasyon nasıl çalışır?",
     "a2": "Alım yaptığınızda gramlar hesabınıza kaydedilir. Bir token bir gram fiziksel metali temsil eder; talebiniz ihraççıya yöneliktir.",
     "q3": "Yatırımım güvende mi?",
-    "a3": "Metal fiyatları yükselebilir de düşebilir de, para kaybedebilirsiniz. Token sahibinin alacağı ihraççıdandır. Token arzı zincir üzerinde görünür; neyin doğrulandığını, neyin doğrulanmadığını Rezerv Doğrulama sayfası gösterir.",
+    "a3": "Metal fiyatları yükselebilir de düşebilir de, para kaybedebilirsiniz. Token sahibinin alacağı ihraççıdandır. Token arzı zincir üzerinde görünür; metalin nerede saklandığını ve kimin kontrol ettiğini Rezerv Doğrulama sayfası anlatır.",
     "tradingTitle": "İşlem",
     "q4": "Token nasıl satın alırım?",
     "a4": "Hesap oluşturun, doğrulamayı tamamlayın, cüzdanınızı fonlayın ve platformumuzda doğrudan token satın alın.",
@@ -315,7 +315,7 @@
     "q7": "Kasalar nasıl güvence altına alınıyor?",
     "a7": "Auxite'ın saklama kuruluşu Singapur'daki BullionStar'dır. BullionStar, müşterilerinin sakladığı külçeleri Bureau Veritas'ın yılda iki kez denetlediğini belirtir. Token sahiplerinin kasanın sigortasından doğrudan talep hakkı olmayabilir.",
     "q8": "Varlıklarımı nasıl doğrularım?",
-    "a8": "İhraççı, token arzını kendi kasa kayıtlarıyla karşılaştırır. Henüz bağımsız bir rezerv raporu yayımlanmadı; 2027'nin ilk çeyreği için planlanıyor.",
+    "a8": "İhraççı, token arzını kendi kasa kayıtlarıyla karşılaştırır. Metal, kasaları dış denetçiler tarafından kontrol edilen BullionStar ve Silver Bullion'da, Singapur'da saklanacaktır. Auxite külçeleri teslim edildikten sonra bu denetimlere girer.",
     "q9": "Auxite kapanırsa ne olur?",
     "a9": "Trust veya iflastan korunan başka bir yapı yoktur. İhraççı iflas ederse token sahiplerinin metal üzerinde doğrudan hakkı olmayabilir.",
     "contactTitle": "Hala sorularınız mı var?",
@@ -336,7 +336,7 @@
       "limits": "Soft launch limitleri?",
       "limitsAnswer": "Günlük $10.000 al/sat.",
       "verify": "Rezervleri nasıl doğrularım?",
-      "verifyAnswer": "İhraççı, token arzını kendi kasa kayıtlarıyla karşılaştırır. Henüz bağımsız bir rezerv raporu yayımlanmadı; 2027'nin ilk çeyreği için planlanıyor."
+      "verifyAnswer": "İhraççı, token arzını kendi kasa kayıtlarıyla karşılaştırır. Metal, kasaları dış denetçiler tarafından kontrol edilen BullionStar ve Silver Bullion'da, Singapur'da saklanacaktır. Auxite külçeleri teslim edildikten sonra bu denetimlere girer."
     }
   },
   "contact": {
@@ -559,9 +559,9 @@
     "backToTrustCenter": "Güven Merkezine Dön",
     "title": "Rezerv",
     "titleHighlight": "Doğrulama",
-    "subtitle": "Metalin nerede saklandığı, neyin doğrulandığı ve neyin henüz doğrulanmadığı.",
-    "thirdPartyTitle": "Bağımsız Doğrulama",
-    "thirdPartyDesc": "Bugüne kadar bağımsız bir rezerv denetimi veya doğrulama raporu yayımlanmamıştır. Bağımsız üçüncü taraf doğrulaması planlanmaktadır.",
+    "subtitle": "Metalin nerede saklandığı ve kimin kontrol ettiği.",
+    "thirdPartyTitle": "Bağımsız Denetim",
+    "thirdPartyDesc": "İki kasa şirketi de sakladığı metali dış denetçilere kontrol ettirir. BullionStar'da Bureau Veritas, Singapur kasasındaki müşteri metallerini yılda iki kez kontrol eder. Silver Bullion'da kasa denetimi üç ayda bir yapılır. Bu denetimler, denetim günü kasada bulunan metali kapsar. Auxite külçeleri teslim edildikten sonra denetime girer.",
     "gold": "Altın",
     "silver": "Gümüş",
     "platinum": "Platin",
@@ -571,10 +571,12 @@
     "howVerificationWorksDesc": "Yukarıdaki rakamlar blokzincirde ihraç edilen token sayısıdır (1 token = 1 gram). Yalnızca token arzını gösterir, rezerv kanıtı değildir.",
     "ctaPrimary": "Kurumsal Masamızla Görüşün",
     "viewAuxrReserves": "AUXR rezervleri (ayrı raporlanır)",
-    "storageTitle": "Saklama: BullionStar",
-    "storageDesc": "Auxite'ın saklama kuruluşu Singapur'daki BullionStar'dır, kasa hesap numarası 121916'dır. Külçeler teslim edildikçe BullionStar'ın Live Audit Report sayfasında listelenir. Raporu görmek için BullionStar hesabıyla giriş yapmak gerekir.",
-    "bankConfirmationTitle": "Kasa Rakamları Bekleniyor",
-    "bankConfirmationDesc": "Kasa miktarları ve karşılık oranları, külçeler BullionStar'ın Live Audit Report sayfasında listelendiğinde burada yayımlanacaktır.",
+    "storageTitle": "Kasalar: BullionStar ve Silver Bullion",
+    "storageDesc": "Auxite, Singapur'da iki kasa şirketi seçti: BullionStar ve Silver Bullion. İkisi ayrı şirkettir ve Auxite ile bağlantıları yoktur. Külçeler teslim edildikçe kasalarda kaydedilir.",
+    "bankConfirmationTitle": "Kasa Rakamları",
+    "bankConfirmationDesc": "Külçelerimiz kasalarda listelenince miktarları burada yayınlayacağız.",
+    "viewBullionStarAudits": "BullionStar denetim raporları",
+    "viewSilverBullionAudits": "Silver Bullion denetim raporları",
     "viewSupply": "Token arzını görüntüle (JSON)"
   },
   "riskFramework": {
@@ -587,7 +589,7 @@
     "counterpartyRiskTitle": "Karşı Taraf Riski",
     "counterpartyRiskDesc": "Token sahipleri itfa için ihraççıya bağlıdır.",
     "operationalRiskTitle": "Operasyonel Risk",
-    "operationalRiskDesc": "İhraççı, token arzını kendi kasa kayıtlarıyla karşılaştırır. Henüz bağımsız bir rezerv raporu yayımlanmadı; 2027'nin ilk çeyreği için planlanıyor.",
+    "operationalRiskDesc": "İhraççı, token arzını kendi kasa kayıtlarıyla karşılaştırır. Metal, kasaları dış denetçiler tarafından kontrol edilen BullionStar ve Silver Bullion'da, Singapur'da saklanacaktır. Auxite külçeleri teslim edildikten sonra bu denetimlere girer.",
     "liquidityRiskTitle": "Likidite Riski",
     "liquidityRiskDesc": "Merkeziyetsiz borsa havuzları küçüktür ve büyük ölçüde ihraççı tarafından fonlanır.",
     "executionTitle": "Yürütme Kanalları",
@@ -629,7 +631,7 @@
     "q6": "Saklama bağımsız mı?",
     "a6": "Auxite'ın saklama kuruluşu Singapur'daki BullionStar'dır, kasa hesap numarası 121916'dır. Külçeler teslim edildikçe BullionStar'ın Live Audit Report sayfasında listelenir. Raporu görmek için BullionStar hesabıyla giriş yapmak gerekir.",
     "q7": "Rezervler nasıl doğrulanır?",
-    "a7": "İhraççı, token arzını kendi kasa kayıtlarıyla karşılaştırır. Henüz bağımsız bir rezerv raporu yayımlanmadı; 2027'nin ilk çeyreği için planlanıyor.",
+    "a7": "İhraççı, token arzını kendi kasa kayıtlarıyla karşılaştırır. Metal, kasaları dış denetçiler tarafından kontrol edilen BullionStar ve Silver Bullion'da, Singapur'da saklanacaktır. Auxite külçeleri teslim edildikten sonra bu denetimlere girer.",
     "q8": "Minimum tahsis tutarı nedir?",
     "a8": "Minimum tahsis gereksinimleri ve katılım detayları için kurumsal masamızla iletişime geçin.",
     "ctaPrimary": "Kurumsal Masamızla Görüşün"
