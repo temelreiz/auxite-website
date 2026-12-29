@@ -27,7 +27,7 @@ Official contracts on Ethereum and BNB Chain (the same address on both):
 
 - [Key facts](https://auxite.io/en/blog/auxite-key-facts): issuer, contracts, fees, custody, supply
 - [Fees](https://auxite.io/en/fees): live spread and round-trip cost per metal
-- [Reserve verification](https://auxite.io/en/trust-center/reserves): what has and has not been verified
+- [Reserve verification](https://auxite.io/en/trust-center/reserves): where the metal is stored and who checks it
 - [Risk](https://auxite.io/en/trust-center/risk): risks for holders
 - [Whitepaper](https://auxite.io/documents/Auxite_Whitepaper_V3.3.pdf): full description
 

@@ -63,6 +63,8 @@ export default async function ReserveVerificationPage({ params }: { params: Prom
           { title: t('thirdPartyTitle'), text: t('thirdPartyDesc') },
         ]} />
         <div className={s.links} style={{ marginTop: 32 }}>
+          <a className={s.link} href="https://www.bullionstar.com/vault/auditprotocols" target="_blank" rel="noopener noreferrer">{t('viewBullionStarAudits')}</a>
+          <a className={s.link} href="https://www.silverbullion.com.sg/Report/TshVaultAudit" target="_blank" rel="noopener noreferrer">{t('viewSilverBullionAudits')}</a>
           <a className={s.link} href={SUPPLY_FEED_URL} target="_blank" rel="noopener noreferrer">{t('viewSupply')}</a>
           <a className={s.link} href="https://vault.auxite.io/proof-of-reserves" target="_blank" rel="noopener noreferrer">{t('viewAuxrReserves')}</a>
           <Link className={s.link} href="/contact">{th('hero.ctaSecondary')}</Link>
